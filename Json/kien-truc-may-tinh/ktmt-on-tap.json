@@ -1,0 +1,5115 @@
+{
+  "chapter_id": "ktmt-on-tap",
+  "title": "Đề ôn tập Kiến trúc máy tính (300 câu)",
+  "source_file": "KTMT_On_tap (2).pdf",
+  "language": "vi",
+  "math_format": {
+    "type": "latex",
+    "inline_delimiter": "$",
+    "block_delimiter": "$$",
+    "renderer_hint": "KaTeX"
+  },
+  "question_type": "single_choice",
+  "questions": [
+    {
+      "id": "ktmt-001",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 1. Số nhị phân 1011₂ tương ứng với số thập phân nào?",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "12",
+        "D": "11"
+      },
+      "correct_answer": "D",
+      "explanation": "1011₂ = 8 + 2 + 1 = 11₁₀."
+    },
+    {
+      "id": "ktmt-002",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 2. Máy IAS được xây dựng dựa trên ý tưởng quan trọng nào?",
+      "options": {
+        "A": "Chương trình được mã hóa bằng vị trí công tắc cố định",
+        "B": "Chương trình được thực hiện bằng hệ thống rơ-le cơ điện",
+        "C": "Chương trình được lưu trữ",
+        "D": "Chương trình chỉ được cấp vào bằng dây nối cứng"
+      },
+      "correct_answer": "C",
+      "explanation": "IAS hiện thực nguyên lý chương trình lưu trữ. Lệnh được lưu trong bộ nhớ để CPU đọc và thực hiện."
+    },
+    {
+      "id": "ktmt-003",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 3. Khi mở rộng số âm bù hai từ 8 bit lên 16 bit, cần thêm gì vào phía trái?",
+      "options": {
+        "A": "Tám bit tùy ý",
+        "B": "Tám bit xen kẽ 0 và 1",
+        "C": "Tám bit 0",
+        "D": "Tám bit 1"
+      },
+      "correct_answer": "D",
+      "explanation": "Mở rộng dấu bằng cách sao chép bit cao nhất. Số âm có bit dấu 1 nên thêm tám bit 1."
+    },
+    {
+      "id": "ktmt-004",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 4. Tổ chức máy tính (Computer Organization) mô tả điều gì?",
+      "options": {
+        "A": "Các quy tắc lập trình ở mức ngôn ngữ bậc cao",
+        "B": "Các đặc tả tập lệnh mà lập trình viên quan sát được",
+        "C": "Các đơn vị vận hành và cách kết nối để hiện thực kiến trúc",
+        "D": "Cú pháp và ngữ nghĩa của một ngôn ngữ lập trình"
+      },
+      "correct_answer": "C",
+      "explanation": "Tổ chức máy tính mô tả các khối vận hành và cách nối chúng để hiện thực kiến trúc."
+    },
+    {
+      "id": "ktmt-005",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 5. Công nghệ nào đặc trưng cho thế hệ máy tính thứ ba theo bài giảng?",
+      "options": {
+        "A": "SSI và MSI",
+        "B": "Đèn điện tử",
+        "C": "LSI và VLSI",
+        "D": "Rơ-le cơ điện"
+      },
+      "correct_answer": "A",
+      "explanation": "Thế hệ thứ ba dùng vi mạch tích hợp SSI và MSI, với quy mô tích hợp nhỏ và vừa."
+    },
+    {
+      "id": "ktmt-006",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 6. Một chữ số hệ Hexa tương ứng với nhóm bao nhiêu bit?",
+      "options": {
+        "A": "4",
+        "B": "16",
+        "C": "8",
+        "D": "2"
+      },
+      "correct_answer": "A",
+      "explanation": "Một chữ số hexa có 16 giá trị, tương ứng 2⁴ tổ hợp của 4 bit."
+    },
+    {
+      "id": "ktmt-007",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 7. Khi mật độ tích hợp tăng, đường dẫn giữa các phần tử có xu hướng thế nào theo bài giảng?",
+      "options": {
+        "A": "Tăng theo số transistor trên chip",
+        "B": "Không đổi bất kể bố trí phần tử",
+        "C": "Dài hơn do mật độ tích hợp tăng",
+        "D": "Ngắn hơn"
+      },
+      "correct_answer": "D",
+      "explanation": "Tích hợp nhiều phần tử trên cùng chip giúp đặt chúng gần nhau và rút ngắn đường kết nối."
+    },
+    {
+      "id": "ktmt-008",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 8. So với UNIVAC I, UNIVAC II có cải tiến nào theo bài giảng?",
+      "options": {
+        "A": "Nhanh hơn nhưng bộ nhớ nhỏ hơn",
+        "B": "Chậm hơn nhưng bộ nhớ lớn hơn",
+        "C": "Chậm hơn và bộ nhớ nhỏ hơn",
+        "D": "Nhanh hơn và bộ nhớ lớn hơn"
+      },
+      "correct_answer": "D",
+      "explanation": "UNIVAC II cải tiến UNIVAC I về tốc độ xử lý và dung lượng bộ nhớ."
+    },
+    {
+      "id": "ktmt-009",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 9. Công thức xác định giá trị lớn nhất của số nguyên không dấu n bit là gì?",
+      "options": {
+        "A": "n^2 − 1",
+        "B": "2^(n−1) − 1",
+        "C": "2^n",
+        "D": "2^n − 1"
+      },
+      "correct_answer": "D",
+      "explanation": "Giá trị lớn nhất có n bit đều bằng 1, bằng 1 + 2 + … + 2^(n−1) = 2^n − 1."
+    },
+    {
+      "id": "ktmt-010",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 10. Đặc điểm cơ bản của kiến trúc Harvard là gì?",
+      "options": {
+        "A": "Dùng bộ nhớ chung, nhưng chia đường đọc và đường ghi thành hai bus riêng.",
+        "B": "Có không gian bộ nhớ và đường truy cập riêng cho lệnh và dữ liệu",
+        "C": "Tách bộ nhớ theo chế độ người dùng và chế độ đặc quyền.",
+        "D": "Dùng hai bus riêng cho dữ liệu số nguyên và dữ liệu dấu chấm động."
+      },
+      "correct_answer": "B",
+      "explanation": "Harvard tách bộ nhớ và đường truy cập lệnh với dữ liệu, cho phép truy cập độc lập."
+    },
+    {
+      "id": "ktmt-011",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 11. Số thập lục phân 2F₁₆ tương ứng với số thập phân nào?",
+      "options": {
+        "A": "43",
+        "B": "49",
+        "C": "47",
+        "D": "57"
+      },
+      "correct_answer": "C",
+      "explanation": "F có giá trị 15, nên 2F₁₆ = 2 × 16 + 15 = 47₁₀."
+    },
+    {
+      "id": "ktmt-012",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 12. Một số IEEE 754 32 bit chuẩn hóa có S = 0, e = 129, m = 0100...0. Giá trị thập phân là bao nhiêu?",
+      "options": {
+        "A": "2,5",
+        "B": "10",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "explanation": "Mũ thật là 129 − 127 = 2. Định trị là 1.01₂ = 1,25, nên giá trị là 1,25 × 2² = 5."
+    },
+    {
+      "id": "ktmt-013",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 13. Osborne 1 được giới thiệu trong bài giảng như loại máy tính nào?",
+      "options": {
+        "A": "Máy tính khả chuyển",
+        "B": "Máy tính nhúng một chip",
+        "C": "Máy tính dùng đèn chân không",
+        "D": "Siêu máy tính vector"
+      },
+      "correct_answer": "A",
+      "explanation": "Osborne 1 là máy tính khả chuyển, được thiết kế để người dùng có thể mang theo."
+    },
+    {
+      "id": "ktmt-014",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 14. Với 6 bit, có bao nhiêu tổ hợp bit khác nhau?",
+      "options": {
+        "A": "128",
+        "B": "63",
+        "C": "64",
+        "D": "32"
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi bit có hai trạng thái, nên 6 bit tạo ra 2⁶ = 64 tổ hợp."
+    },
+    {
+      "id": "ktmt-015",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 15. Ưu điểm của Unicode được nêu trong bài giảng là gì?",
+      "options": {
+        "A": "Chỉ chuẩn hóa 128 ký tự ASCII",
+        "B": "Chỉ hỗ trợ chữ số và ký hiệu toán học",
+        "C": "Chỉ mã hóa các ký tự thuộc một bảng chữ cái Latin",
+        "D": "Hỗ trợ nhiều ngôn ngữ, gồm tiếng Việt"
+      },
+      "correct_answer": "D",
+      "explanation": "Unicode gán mã cho ký tự của nhiều hệ chữ viết, gồm các ký tự dùng trong tiếng Việt."
+    },
+    {
+      "id": "ktmt-016",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 16. Để thu được mã bù hai từ mã bù một, cần làm gì?",
+      "options": {
+        "A": "Dịch phải 2 bit",
+        "B": "Trừ 1",
+        "C": "Nhân 2",
+        "D": "Cộng 1"
+      },
+      "correct_answer": "D",
+      "explanation": "Để biểu diễn số âm, đảo các bit của trị tuyệt đối để có mã bù một, rồi cộng 1 để được mã bù hai."
+    },
+    {
+      "id": "ktmt-017",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 17. Trường phần lẻ định trị của IEEE 754 dạng 32 bit dài bao nhiêu bit?",
+      "options": {
+        "A": "23",
+        "B": "8",
+        "C": "52",
+        "D": "11"
+      },
+      "correct_answer": "A",
+      "explanation": "Binary32 gồm 1 bit dấu, 8 bit số mũ và 23 bit phần lẻ."
+    },
+    {
+      "id": "ktmt-018",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 18. Khi lưu theo Little-endian, byte thấp của một từ nhiều byte nằm ở đâu?",
+      "options": {
+        "A": "Địa chỉ nhỏ hơn",
+        "B": "Địa chỉ lớn hơn",
+        "C": "Luôn ở địa chỉ lẻ",
+        "D": "Luôn ở địa chỉ 0"
+      },
+      "correct_answer": "A",
+      "explanation": "Little-endian đặt byte có trọng số thấp nhất ở địa chỉ nhỏ nhất của từ."
+    },
+    {
+      "id": "ktmt-019",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 19. Trong biểu thức dấu chấm động X = M × R^E, E biểu thị gì?",
+      "options": {
+        "A": "Phần mũ",
+        "B": "Phần định trị",
+        "C": "Độ dài từ nhớ",
+        "D": "Cơ số"
+      },
+      "correct_answer": "A",
+      "explanation": "E là số mũ của cơ số R. M là phần định trị."
+    },
+    {
+      "id": "ktmt-020",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 20. Khi lưu theo Big-endian, byte cao của một từ nhiều byte nằm ở đâu?",
+      "options": {
+        "A": "Luôn ở địa chỉ chẵn",
+        "B": "Địa chỉ lớn hơn",
+        "C": "Địa chỉ nhỏ hơn",
+        "D": "Luôn ở địa chỉ bằng 0"
+      },
+      "correct_answer": "C",
+      "explanation": "Big-endian đặt byte có trọng số cao nhất ở địa chỉ nhỏ nhất của từ."
+    },
+    {
+      "id": "ktmt-021",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 21. Hoạt động lưu giữ thông tin để sử dụng về sau thuộc nhóm chức năng nào?",
+      "options": {
+        "A": "Điều khiển",
+        "B": "Di chuyển dữ liệu",
+        "C": "Xử lý dữ liệu",
+        "D": "Lưu trữ dữ liệu"
+      },
+      "correct_answer": "D",
+      "explanation": "Lưu giữ thông tin để truy xuất và sử dụng sau là chức năng lưu trữ dữ liệu."
+    },
+    {
+      "id": "ktmt-022",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 22. PDP-1 của DEC được xếp vào loại máy tính nào trong bài giảng?",
+      "options": {
+        "A": "Máy tính lớn (mainframe)",
+        "B": "Siêu máy tính vector",
+        "C": "Máy tính cá nhân",
+        "D": "Máy tính mini"
+      },
+      "correct_answer": "D",
+      "explanation": "Theo cách phân loại của bài giảng, PDP-1 là máy tính mini của DEC, thường được xem là một tiền thân của dòng máy mini."
+    },
+    {
+      "id": "ktmt-023",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 23. Khi chia số nguyên âm cho số nguyên dương theo quy tắc chia hướng về 0, nếu thương và phần dư đều khác 0 thì dấu của chúng là gì?",
+      "options": {
+        "A": "Thương dương, dư dương",
+        "B": "Thương dương, dư âm",
+        "C": "Thương âm, dư dương",
+        "D": "Thương âm, dư âm"
+      },
+      "correct_answer": "D",
+      "explanation": "Chia hướng về 0 cho thương âm và dư cùng dấu với số bị chia. Chẳng hạn −7 = (−2) × 3 + (−1)."
+    },
+    {
+      "id": "ktmt-024",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 24. Tần số xung nhịp là chỉ số đánh giá tốc độ xử lý theo cách nào?",
+      "options": {
+        "A": "Đo trực tiếp thời gian chạy của mọi chương trình",
+        "B": "Đo trực tiếp số lệnh hoàn thành trong mỗi chu kỳ",
+        "C": "Đo trực tiếp số lệnh thực hiện trong mỗi giây",
+        "D": "Gián tiếp"
+      },
+      "correct_answer": "D",
+      "explanation": "Tần số cho biết số chu kỳ mỗi giây. Tốc độ chạy còn phụ thuộc số lệnh và số chu kỳ mỗi lệnh."
+    },
+    {
+      "id": "ktmt-025",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 25. Microcontroller được mô tả như thế nào trong bài giảng?",
+      "options": {
+        "A": "Máy tính chuyên dụng trên một chip",
+        "B": "Máy tính lớn gồm nhiều tủ thiết bị",
+        "C": "Bộ nhớ bán dẫn độc lập chỉ dùng lưu chương trình",
+        "D": "Bộ vi xử lý chỉ gồm CPU và không tích hợp chức năng ngoại vi"
+      },
+      "correct_answer": "A",
+      "explanation": "Vi điều khiển tích hợp CPU, bộ nhớ và các ngoại vi trên một chip cho nhiệm vụ điều khiển."
+    },
+    {
+      "id": "ktmt-026",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 26. ENIAC được thiết kế bởi cặp tác giả nào?",
+      "options": {
+        "A": "Mauchly và Eckert",
+        "B": "Von Neumann và Turing",
+        "C": "Eckert và Von Neumann",
+        "D": "Mauchly và Moore"
+      },
+      "correct_answer": "A",
+      "explanation": "John Mauchly và J. Presper Eckert là hai nhà thiết kế chính của ENIAC."
+    },
+    {
+      "id": "ktmt-027",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 27. Trong cộng số nguyên không dấu n bit, Cout = 1 báo hiệu điều gì?",
+      "options": {
+        "A": "Có nhớ ra ngoài bit cao nhất",
+        "B": "Kết quả luôn đúng trong n bit",
+        "C": "Hai số hạng có dấu khác nhau",
+        "D": "Tổng bằng 0 về mặt toán học"
+      },
+      "correct_answer": "A",
+      "explanation": "Cout = 1 nghĩa là có bit nhớ vượt khỏi bit cao nhất, nên tổng không dấu cần hơn n bit."
+    },
+    {
+      "id": "ktmt-028",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 28. Biểu diễn chính xác 0,375 ở hệ nhị phân là gì?",
+      "options": {
+        "A": "0.101₂",
+        "B": "0.111₂",
+        "C": "0.011₂",
+        "D": "0.110₂"
+      },
+      "correct_answer": "C",
+      "explanation": "0.011₂ = 0 × 1/2 + 1/4 + 1/8 = 0,375."
+    },
+    {
+      "id": "ktmt-029",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 29. Dải biểu diễn số nguyên có dấu bù hai 8 bit là gì?",
+      "options": {
+        "A": "−255 đến 255",
+        "B": "−127 đến 128",
+        "C": "0 đến 255",
+        "D": "−128 đến 127"
+      },
+      "correct_answer": "D",
+      "explanation": "Bù hai n bit có miền từ −2^(n−1) đến 2^(n−1) − 1. Với n = 8, miền là −128 đến 127."
+    },
+    {
+      "id": "ktmt-030",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 30. Kiến trúc máy tính (Computer Architecture) chủ yếu đề cập đến nội dung nào sau đây?",
+      "options": {
+        "A": "Cấu tạo vi mạch và đặc tính điện của từng transistor.",
+        "B": "Những đặc tả của hệ thống mà lập trình viên có thể quan sát được",
+        "C": "Cách hiện thực các đường dữ liệu và tín hiệu điều khiển bên trong CPU.",
+        "D": "Cách sắp xếp các tầng cache và mạch kết nối vật lý."
+      },
+      "correct_answer": "B",
+      "explanation": "Kiến trúc gồm các đặc tả lập trình viên có thể quan sát, chẳng hạn tập lệnh và các chế độ địa chỉ."
+    },
+    {
+      "id": "ktmt-031",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 31. Biểu diễn −23 bằng mã bù hai 8 bit là gì?",
+      "options": {
+        "A": "10010111",
+        "B": "00010111",
+        "C": "11101001",
+        "D": "11101000"
+      },
+      "correct_answer": "C",
+      "explanation": "23 = 00010111₂. Đảo bit thành 11101000₂, rồi cộng 1 được 11101001₂."
+    },
+    {
+      "id": "ktmt-032",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 32. CRAY-1 nổi bật với phương thức xử lý dữ liệu nào?",
+      "options": {
+        "A": "Xử lý theo từng ký tự",
+        "B": "Xử lý theo từng bit nối tiếp",
+        "C": "Xử lý vector",
+        "D": "Xử lý theo từng bản ghi tuần tự"
+      },
+      "correct_answer": "C",
+      "explanation": "CRAY-1 nổi bật với các thanh ghi và lệnh vector, xử lý nhiều phần tử dữ liệu trong một lệnh."
+    },
+    {
+      "id": "ktmt-033",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 33. Khi xét chức năng của một thành phần, nội dung nào cần được mô tả?",
+      "options": {
+        "A": "Cách bố trí vật lý của các thành phần",
+        "B": "Hoạt động của thành phần trong cấu trúc chung",
+        "C": "Mối liên kết giữa các thành phần",
+        "D": "Công nghệ chế tạo thành phần"
+      },
+      "correct_answer": "B",
+      "explanation": "Chức năng mô tả thành phần làm gì trong hệ thống. Cấu trúc mô tả cách các thành phần liên kết."
+    },
+    {
+      "id": "ktmt-034",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 34. Số thập phân 25₁₀ được biểu diễn dưới dạng nhị phân là:",
+      "options": {
+        "A": "10011₂",
+        "B": "11011₂",
+        "C": "11001₂",
+        "D": "10001₂"
+      },
+      "correct_answer": "C",
+      "explanation": "25 = 16 + 8 + 1 = 11001₂."
+    },
+    {
+      "id": "ktmt-035",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 35. ENIAC được lập trình ban đầu bằng cách nào?",
+      "options": {
+        "A": "Nạp chương trình từ bộ nhớ bán dẫn",
+        "B": "Đọc trực tiếp chương trình từ bộ nhớ lưu trữ chung",
+        "C": "Nạp lệnh từ ROM đã được lập trình",
+        "D": "Đấu nối thủ công và thiết lập công tắc"
+      },
+      "correct_answer": "D",
+      "explanation": "ENIAC ban đầu được lập trình bằng bảng cắm dây và thiết lập công tắc."
+    },
+    {
+      "id": "ktmt-036",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 36. Theo cách phát biểu luật Moore trong bài giảng, số transistor trên chip tăng gấp đôi sau khoảng thời gian nào?",
+      "options": {
+        "A": "6 tháng",
+        "B": "12 tháng",
+        "C": "36 tháng",
+        "D": "18 tháng"
+      },
+      "correct_answer": "D",
+      "explanation": "Chọn 18 tháng theo cách diễn đạt của đề. Moore từng dự báo chu kỳ một năm, rồi điều chỉnh thành khoảng hai năm. Mốc 18 tháng là cách diễn đạt phổ biến."
+    },
+    {
+      "id": "ktmt-037",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 37. Thực hiện phép cộng hai số nhị phân 1010₂ + 0011₂. Kết quả là:",
+      "options": {
+        "A": "1111₂",
+        "B": "1000₂",
+        "C": "1001₂",
+        "D": "1101₂"
+      },
+      "correct_answer": "D",
+      "explanation": "1010₂ = 10 và 0011₂ = 3. Tổng 13 viết là 1101₂."
+    },
+    {
+      "id": "ktmt-038",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 38. Số nguyên và ký tự thuộc loại dữ liệu nào trong phân loại của bài giảng?",
+      "options": {
+        "A": "Dữ liệu tự nhiên không mã hóa",
+        "B": "Dữ liệu nhân tạo",
+        "C": "Dữ liệu điều khiển bus",
+        "D": "Dữ liệu chỉ có dạng tương tự"
+      },
+      "correct_answer": "B",
+      "explanation": "Theo phân loại trong đề, số nguyên và ký tự là dữ liệu nhân tạo, được biểu diễn theo quy ước mã hóa."
+    },
+    {
+      "id": "ktmt-039",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 39. Trong Packed BCD, mỗi byte chứa bao nhiêu chữ số thập phân?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "4",
+        "D": "8"
+      },
+      "correct_answer": "A",
+      "explanation": "Một chữ số BCD chiếm 4 bit. Một byte 8 bit chứa hai chữ số."
+    },
+    {
+      "id": "ktmt-040",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 40. Hệ thập lục phân thường được sử dụng để làm gì trong biểu diễn dữ liệu?",
+      "options": {
+        "A": "Tăng số bit thực tế của dữ liệu",
+        "B": "Thay đổi giá trị số khi chuyển cơ số",
+        "C": "Viết gọn số nhị phân",
+        "D": "Giảm số giá trị có thể biểu diễn bằng n bit"
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi chữ số hexa thay cho một nhóm bốn bit, giúp viết gọn cùng một giá trị nhị phân."
+    },
+    {
+      "id": "ktmt-041",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 41. Linh kiện nào đặc trưng cho máy tính thế hệ thứ hai?",
+      "options": {
+        "A": "Transistor",
+        "B": "Vi mạch VLSI",
+        "C": "Đèn điện tử chân không",
+        "D": "Vi mạch LSI"
+      },
+      "correct_answer": "A",
+      "explanation": "Máy tính thế hệ thứ hai dùng transistor thay cho đèn chân không."
+    },
+    {
+      "id": "ktmt-042",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 42. Trong phép trừ 8 bit 53 − 19, giá trị kết quả không dấu là bao nhiêu?",
+      "options": {
+        "A": "35",
+        "B": "72",
+        "C": "32",
+        "D": "34"
+      },
+      "correct_answer": "D",
+      "explanation": "53 − 19 = 34. Kết quả nằm trong miền không dấu 8 bit."
+    },
+    {
+      "id": "ktmt-043",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 43. Khi đổi phần lẻ thập phân sang nhị phân bằng phép nhân liên tiếp, hệ số nhân là bao nhiêu?",
+      "options": {
+        "A": "10",
+        "B": "8",
+        "C": "2",
+        "D": "16"
+      },
+      "correct_answer": "C",
+      "explanation": "Nhân phần lẻ với 2, ghi lại phần nguyên 0 hoặc 1, rồi lặp với phần lẻ còn lại."
+    },
+    {
+      "id": "ktmt-044",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 44. IBM 701 được giới thiệu chủ yếu cho ứng dụng nào?",
+      "options": {
+        "A": "Xử lý dữ liệu thương mại",
+        "B": "Điều khiển quá trình công nghiệp",
+        "C": "Tính toán khoa học",
+        "D": "Xử lý văn bản văn phòng"
+      },
+      "correct_answer": "C",
+      "explanation": "IBM 701 được hướng đến các phép tính khoa học và kỹ thuật."
+    },
+    {
+      "id": "ktmt-045",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 45. Trong biểu diễn số nguyên có dấu bằng mã bù hai, bit cao nhất thường được sử dụng để xác định điều gì?",
+      "options": {
+        "A": "Trọng số nhỏ nhất của biểu diễn số.",
+        "B": "Vị trí bắt đầu của phần lẻ trong biểu diễn cố định.",
+        "C": "Dấu của số",
+        "D": "Số lần dịch bit cần để chuẩn hóa số."
+      },
+      "correct_answer": "C",
+      "explanation": "Bit cao nhất bằng 1 đối với số âm, bằng 0 đối với số 0 hoặc số dương."
+    },
+    {
+      "id": "ktmt-046",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 46. Máy tính thế hệ thứ nhất sử dụng linh kiện chủ yếu nào?",
+      "options": {
+        "A": "Vi mạch MSI",
+        "B": "Vi mạch VLSI",
+        "C": "Đèn điện tử chân không",
+        "D": "Transistor"
+      },
+      "correct_answer": "C",
+      "explanation": "Đèn điện tử chân không là linh kiện đóng cắt chủ yếu của thế hệ thứ nhất."
+    },
+    {
+      "id": "ktmt-047",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 47. Muốn tạo mã bù một của một dãy bit, cần thực hiện thao tác nào?",
+      "options": {
+        "A": "Chỉ đảo bit cao nhất",
+        "B": "Đảo tất cả bit",
+        "C": "Dịch toàn bộ sang trái một vị trí",
+        "D": "Cộng thêm 1 mà không đảo bit"
+      },
+      "correct_answer": "B",
+      "explanation": "Bù một được tạo bằng cách đổi mỗi bit 0 thành 1 và mỗi bit 1 thành 0."
+    },
+    {
+      "id": "ktmt-048",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 48. Thuật toán Booth được dùng cho phép toán nào?",
+      "options": {
+        "A": "Cộng số nguyên không dấu",
+        "B": "Chia số nguyên có dấu",
+        "C": "Nhân số nguyên có dấu",
+        "D": "Chuyển đổi số nguyên sang BCD"
+      },
+      "correct_answer": "C",
+      "explanation": "Booth là thuật toán nhân nhị phân có dấu, thường dùng với toán hạng bù hai."
+    },
+    {
+      "id": "ktmt-049",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 49. Mã BCD của số thập phân 482 là gì?",
+      "options": {
+        "A": "1000 0100 0010",
+        "B": "0100 0010 1000",
+        "C": "0101 1000 0010",
+        "D": "0100 1000 0010"
+      },
+      "correct_answer": "D",
+      "explanation": "Mã hóa riêng từng chữ số: 4 → 0100, 8 → 1000, 2 → 0010."
+    },
+    {
+      "id": "ktmt-050",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 50. Trong IEEE 754, trường số mũ toàn bit 1 và trường phần lẻ toàn bit 0 biểu diễn gì?",
+      "options": {
+        "A": "NaN",
+        "B": "Vô cực có dấu",
+        "C": "Số 0 có dấu",
+        "D": "Số hữu hạn nhỏ nhất"
+      },
+      "correct_answer": "B",
+      "explanation": "Mũ toàn 1 và phần lẻ toàn 0 mã hóa vô cực. Bit dấu phân biệt +∞ và −∞."
+    },
+    {
+      "id": "ktmt-051",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 51. Phần ASCII chuẩn có bao nhiêu mã ký tự?",
+      "options": {
+        "A": "256",
+        "B": "64",
+        "C": "512",
+        "D": "128"
+      },
+      "correct_answer": "D",
+      "explanation": "ASCII chuẩn dùng 7 bit, tạo ra 2⁷ = 128 mã."
+    },
+    {
+      "id": "ktmt-052",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 52. Dạng IEEE 754 64 bit có trường số mũ dài bao nhiêu bit?",
+      "options": {
+        "A": "52",
+        "B": "11",
+        "C": "8",
+        "D": "15"
+      },
+      "correct_answer": "B",
+      "explanation": "Binary64 gồm 1 bit dấu, 11 bit số mũ và 52 bit phần lẻ."
+    },
+    {
+      "id": "ktmt-053",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 53. IBM 702 hướng đến nhóm ứng dụng nào?",
+      "options": {
+        "A": "Ứng dụng thương mại",
+        "B": "Tính toán khoa học",
+        "C": "Điều khiển thiết bị công nghiệp",
+        "D": "Xử lý vector khoa học"
+      },
+      "correct_answer": "A",
+      "explanation": "IBM 702 được phát triển cho xử lý dữ liệu thương mại."
+    },
+    {
+      "id": "ktmt-054",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 54. Trong IEEE 754, trường số mũ toàn bit 1 và phần lẻ khác 0 biểu diễn gì?",
+      "options": {
+        "A": "Số 0",
+        "B": "Vô cực có dấu",
+        "C": "NaN",
+        "D": "Số nguyên không dấu"
+      },
+      "correct_answer": "C",
+      "explanation": "Tổ hợp mũ toàn 1 và phần lẻ khác 0 là mã của NaN."
+    },
+    {
+      "id": "ktmt-055",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 55. Trong phép trừ n bit X − Y bằng phép cộng, thao tác nào trên dãy n bit của Y tạo ra toán hạng cần cộng với X?",
+      "options": {
+        "A": "Giữ nguyên Y, không đổi bit nào",
+        "B": "Đảo tất cả bit của Y, không cộng 1",
+        "C": "Đảo tất cả bit của X rồi cộng 1, giữ n bit",
+        "D": "Đảo tất cả bit của Y rồi cộng 1, giữ n bit"
+      },
+      "correct_answer": "D",
+      "explanation": "Đảo bit của Y rồi cộng 1 để tạo −Y theo modulo 2^n. Sau đó thực hiện X + (−Y)."
+    },
+    {
+      "id": "ktmt-056",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 56. Vi mạch tích hợp (IC) có đặc điểm gì?",
+      "options": {
+        "A": "Tạo một transistor riêng biệt trên mỗi chip",
+        "B": "Tích hợp nhiều transistor và phần tử trên chip bán dẫn",
+        "C": "Chứa các đèn điện tử nối dây rời",
+        "D": "Ghép linh kiện rời trên nhiều bảng mạch mà không tích hợp trên chip"
+      },
+      "correct_answer": "B",
+      "explanation": "IC tích hợp nhiều phần tử như transistor trên cùng một chip bán dẫn."
+    },
+    {
+      "id": "ktmt-057",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 57. Khi cộng hai số bù hai cùng dấu, dấu kết quả ngược lại báo hiệu gì?",
+      "options": {
+        "A": "Carry out luôn bằng 1",
+        "B": "Overflow",
+        "C": "Kết quả luôn nằm trong miền biểu diễn",
+        "D": "Phép cộng có hai toán hạng trái dấu"
+      },
+      "correct_answer": "B",
+      "explanation": "Hai toán hạng cùng dấu mà tổng mang dấu ngược thì tổng toán học đã ra ngoài miền bù hai."
+    },
+    {
+      "id": "ktmt-058",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 58. Bit ở vị trí thứ −3 (sau dấu chấm nhị phân) có trọng số bao nhiêu?",
+      "options": {
+        "A": "1/16",
+        "B": "1/4",
+        "C": "1/8",
+        "D": "8"
+      },
+      "correct_answer": "C",
+      "explanation": "Vị trí −3 có trọng số 2⁻³ = 1/8."
+    },
+    {
+      "id": "ktmt-059",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 59. Dãy nhị phân 1100 0111 được viết gọn trong hệ Hexa như thế nào?",
+      "options": {
+        "A": "C6H",
+        "B": "B7H",
+        "C": "7CH",
+        "D": "C7H"
+      },
+      "correct_answer": "D",
+      "explanation": "Nhóm 1100₂ tương ứng C và 0111₂ tương ứng 7, nên kết quả là C7H."
+    },
+    {
+      "id": "ktmt-060",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 60. Độ lệch (bias) của trường số mũ ở dạng IEEE 754 32 bit bằng bao nhiêu?",
+      "options": {
+        "A": "128",
+        "B": "127",
+        "C": "255",
+        "D": "1023"
+      },
+      "correct_answer": "B",
+      "explanation": "Trường mũ 8 bit dùng bias 2⁷ − 1 = 127."
+    },
+    {
+      "id": "ktmt-061",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 61. Trong mô hình phân lớp, lớp nào nằm ngay trên phần cứng máy tính?",
+      "options": {
+        "A": "Hệ điều hành",
+        "B": "Trình soạn thảo văn bản",
+        "C": "Người sử dụng",
+        "D": "Chương trình ứng dụng"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong mô hình phân lớp nêu trong đề, hệ điều hành nằm trên phần cứng và quản lý tài nguyên cho ứng dụng."
+    },
+    {
+      "id": "ktmt-062",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 62. Trong BCD, tổ hợp 1010 có phải mã hợp lệ cho một chữ số thập phân không?",
+      "options": {
+        "A": "Không, vì nó vượt quá mã của chữ số 9",
+        "B": "Có, vì mọi tổ hợp 4 bit đều dùng",
+        "C": "Có, vì nó biểu diễn chữ số 10",
+        "D": "Có, vì nó biểu diễn chữ số 0"
+      },
+      "correct_answer": "A",
+      "explanation": "BCD 8421 chỉ dùng 0000 đến 1001 cho các chữ số 0 đến 9. Mã 1010 nằm ngoài dải."
+    },
+    {
+      "id": "ktmt-063",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 63. Bốn chữ số thập phân, cho phép số 0 ở đầu, biểu diễn được bao nhiêu giá trị khác nhau?",
+      "options": {
+        "A": "9999",
+        "B": "1000",
+        "C": "4000",
+        "D": "10000"
+      },
+      "correct_answer": "D",
+      "explanation": "Mỗi vị trí có 10 lựa chọn, nên bốn vị trí cho 10⁴ = 10.000 giá trị từ 0000 đến 9999."
+    },
+    {
+      "id": "ktmt-064",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 64. Chipset đảm nhiệm nhóm chức năng nào?",
+      "options": {
+        "A": "Chỉ thực hiện các phép toán số học và logic",
+        "B": "Chỉ lưu giữ lệnh máy đang được giải mã",
+        "C": "Điều khiển và nối ghép nhiều thành phần",
+        "D": "Chỉ đảm nhiệm việc lưu trữ dữ liệu dài hạn"
+      },
+      "correct_answer": "C",
+      "explanation": "Chipset điều phối giao tiếp giữa nhiều thành phần, chẳng hạn bộ xử lý, bộ nhớ và thiết bị vào-ra, tùy thiết kế."
+    },
+    {
+      "id": "ktmt-065",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 65. Kiến trúc Intel 80x86 được bài giảng xếp vào cách lưu byte nào?",
+      "options": {
+        "A": "Big-endian",
+        "B": "Lưu bit theo thứ tự Gray",
+        "C": "Lưu theo mã BCD gói",
+        "D": "Little-endian"
+      },
+      "correct_answer": "D",
+      "explanation": "Intel 80x86 dùng Little-endian cho dữ liệu nhiều byte trong bộ nhớ."
+    },
+    {
+      "id": "ktmt-066",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 66. Một số gồm 5 chữ số thập phân cần tối thiểu bao nhiêu byte khi lưu Packed BCD?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_answer": "D",
+      "explanation": "Năm chữ số cần 20 bit. Phải dành ⌈20/8⌉ = 3 byte."
+    },
+    {
+      "id": "ktmt-067",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 67. Đơn vị MIPS mô tả đại lượng nào?",
+      "options": {
+        "A": "Triệu byte lưu trữ trên một chip",
+        "B": "Triệu lệnh thực hiện trong một giây",
+        "C": "Triệu thanh ghi truy cập trong một giây",
+        "D": "Triệu bit truyền trong một chu kỳ"
+      },
+      "correct_answer": "B",
+      "explanation": "MIPS là Millions of Instructions Per Second, tức triệu lệnh thực hiện mỗi giây."
+    },
+    {
+      "id": "ktmt-068",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 68. Từ 16 bit 3A7CH lưu tại hai địa chỉ liên tiếp 200H và 201H theo Little-endian. Byte tại 201H là gì?",
+      "options": {
+        "A": "7CH",
+        "B": "C3H",
+        "C": "3AH",
+        "D": "A7H"
+      },
+      "correct_answer": "C",
+      "explanation": "Byte thấp 7CH đặt ở 200H, còn byte cao 3AH ở 201H."
+    },
+    {
+      "id": "ktmt-069",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 69. IBM 360/67 hỗ trợ tính năng bộ nhớ nào bằng phần cứng?",
+      "options": {
+        "A": "Virtual memory",
+        "B": "Cache L1 chia riêng lệnh và dữ liệu trên chip",
+        "C": "Bộ nhớ Flash tích hợp",
+        "D": "Bộ nhớ quang truy cập trực tiếp"
+      },
+      "correct_answer": "A",
+      "explanation": "System/360 Model 67 có phần cứng dịch địa chỉ động để hỗ trợ bộ nhớ ảo."
+    },
+    {
+      "id": "ktmt-070",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 70. Cặp nào là ví dụ về dữ liệu vật lý được đề cập trong bài giảng?",
+      "options": {
+        "A": "Mã lệnh và opcode",
+        "B": "Tag và cache line",
+        "C": "Âm thanh và hình ảnh",
+        "D": "Địa chỉ và thanh ghi"
+      },
+      "correct_answer": "C",
+      "explanation": "Âm thanh và hình ảnh là thông tin từ các hiện tượng vật lý, có thể được số hóa."
+    },
+    {
+      "id": "ktmt-071",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 71. Trong phương pháp chia liên tiếp cho 2, các số dư phải được đọc theo thứ tự nào để tạo số nhị phân?",
+      "options": {
+        "A": "Bỏ qua số dư đầu tiên",
+        "B": "Sắp xếp tất cả số dư tăng dần",
+        "C": "Từ số dư đầu đến số dư cuối",
+        "D": "Từ số dư cuối đến số dư đầu"
+      },
+      "correct_answer": "D",
+      "explanation": "Số dư đầu tiên là bit thấp nhất. Đọc các số dư từ cuối về đầu để viết số từ bit cao đến bit thấp."
+    },
+    {
+      "id": "ktmt-072",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 72. Khái niệm cấu trúc của máy tính nhấn mạnh yếu tố nào?",
+      "options": {
+        "A": "Thứ tự các phép toán trong một chương trình",
+        "B": "Mối liên hệ giữa các thành phần hệ thống",
+        "C": "Hoạt động riêng của từng thành phần",
+        "D": "Cách mã hóa các toán hạng của tập lệnh"
+      },
+      "correct_answer": "B",
+      "explanation": "Cấu trúc mô tả các thành phần của hệ thống và cách chúng liên kết với nhau."
+    },
+    {
+      "id": "ktmt-073",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 73. Theo kiến trúc von Neumann, chương trình và dữ liệu được lưu trữ như thế nào?",
+      "options": {
+        "A": "Trong một không gian bộ nhớ chung",
+        "B": "Trong bộ nhớ phân chia theo kiểu dữ liệu số nguyên và số thực.",
+        "C": "Trong hai không gian địa chỉ dành cho các mức đặc quyền.",
+        "D": "Trong thanh ghi đệm của bộ điều khiển I/O."
+      },
+      "correct_answer": "A",
+      "explanation": "Theo mô hình von Neumann, lệnh chương trình và dữ liệu cùng nằm trong một không gian bộ nhớ."
+    },
+    {
+      "id": "ktmt-074",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 74. Để lưu tích của hai số nguyên không dấu n bit mà không bị mất bit trong trường hợp tổng quát, cần dành bao nhiêu bit?",
+      "options": {
+        "A": "n+1 trong mọi trường hợp",
+        "B": "2n",
+        "C": "n−1",
+        "D": "n/2"
+      },
+      "correct_answer": "B",
+      "explanation": "Tích lớn nhất là (2^n − 1)² < 2^(2n). Với n ≥ 2, có tích cần đủ 2n bit."
+    },
+    {
+      "id": "ktmt-075",
+      "topic": "Chương 1. Tổng quan về kiến trúc máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 75. Trường số mũ của IEEE 754 dạng 32 bit dài bao nhiêu bit?",
+      "options": {
+        "A": "8",
+        "B": "32",
+        "C": "11",
+        "D": "23"
+      },
+      "correct_answer": "A",
+      "explanation": "Trường số mũ của binary32 chiếm 8 bit."
+    },
+    {
+      "id": "ktmt-076",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 76. Thanh ghi nào là thanh ghi đoạn mã của 8086?",
+      "options": {
+        "A": "SS",
+        "B": "DS",
+        "C": "CS",
+        "D": "ES"
+      },
+      "correct_answer": "C",
+      "explanation": "CS là Code Segment, thanh ghi đoạn mã của 8086."
+    },
+    {
+      "id": "ktmt-077",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 77. Kết quả chính của giai đoạn Decode là xác định được gì?",
+      "options": {
+        "A": "Địa chỉ toán hạng đã tính xong",
+        "B": "Giá trị kết quả sau khi thực hiện",
+        "C": "Thao tác mà mã lệnh yêu cầu",
+        "D": "Nội dung dữ liệu đã được ghi vào đích"
+      },
+      "correct_answer": "C",
+      "explanation": "Decode giải mã opcode để xác định thao tác mà lệnh yêu cầu."
+    },
+    {
+      "id": "ktmt-078",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 78. CMP khác SUB ở điểm nào về toán hạng đích?",
+      "options": {
+        "A": "CMP luôn xóa toán hạng đích",
+        "B": "CMP chỉ lập cờ, không ghi kết quả phép trừ vào đích",
+        "C": "CMP không làm thay đổi bất kỳ cờ nào",
+        "D": "CMP luôn cộng hai toán hạng"
+      },
+      "correct_answer": "B",
+      "explanation": "CMP thực hiện phép trừ để cập nhật cờ, rồi bỏ kết quả. SUB ghi kết quả vào đích."
+    },
+    {
+      "id": "ktmt-079",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 79. Nếu điều kiện rẽ nhánh không thỏa mãn, luồng thực thi thông thường đi đâu?",
+      "options": {
+        "A": "Lệnh đầu tiên của chương trình",
+        "B": "Chương trình ngắt có ưu tiên cao nhất",
+        "C": "Lệnh đích của nhánh",
+        "D": "Lệnh kế tiếp theo thứ tự"
+      },
+      "correct_answer": "D",
+      "explanation": "Nhánh không được lấy thì CPU tiếp tục ở lệnh kế tiếp theo thứ tự."
+    },
+    {
+      "id": "ktmt-080",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 80. Trong chế độ địa chỉ thực của 8086, địa chỉ vật lý bằng địa chỉ đoạn nhân 16 rồi cộng độ lệch. Với địa chỉ đoạn 1000H và độ lệch 0020H, địa chỉ vật lý là:",
+      "options": {
+        "A": "10040H",
+        "B": "10020H",
+        "C": "01020H",
+        "D": "10100H"
+      },
+      "correct_answer": "B",
+      "explanation": "1000H × 10H + 0020H = 10000H + 0020H = 10020H."
+    },
+    {
+      "id": "ktmt-081",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 81. Cờ TF = 1 đặt 8086 vào chế độ nào?",
+      "options": {
+        "A": "Cho phép mọi ngắt che được",
+        "B": "Đặt chế độ truyền chuỗi theo hướng giảm địa chỉ",
+        "C": "Chạy từng lệnh",
+        "D": "Báo tràn số nguyên có dấu"
+      },
+      "correct_answer": "C",
+      "explanation": "TF là Trap Flag. Khi bật, CPU hỗ trợ gỡ lỗi bằng cách chạy từng lệnh."
+    },
+    {
+      "id": "ktmt-082",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 82. Toán hạng nguồn có vai trò gì trong thao tác máy?",
+      "options": {
+        "A": "Chỉ ra nơi ghi kết quả của thao tác",
+        "B": "Mã hóa loại thao tác",
+        "C": "Cung cấp dữ liệu đầu vào",
+        "D": "Chứa thông tin điều khiển định thời"
+      },
+      "correct_answer": "C",
+      "explanation": "Toán hạng nguồn cung cấp giá trị đầu vào cho thao tác."
+    },
+    {
+      "id": "ktmt-083",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 83. Trong 8086, cho AX = 001DH, CL = 06H. Sau DIV CL, thương trong AL là bao nhiêu?",
+      "options": {
+        "A": "03H",
+        "B": "06H",
+        "C": "04H",
+        "D": "05H"
+      },
+      "correct_answer": "C",
+      "explanation": "DIV CL chia AX cho CL dưới dạng không dấu. 001DH = 29, chia 6 được thương 4 trong AL và dư 5 trong AH."
+    },
+    {
+      "id": "ktmt-084",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 84. Thông tin trạng thái đưa vào CU từ thanh ghi nào?",
+      "options": {
+        "A": "Thanh ghi chứa địa chỉ lệnh",
+        "B": "Thanh ghi đệm dữ liệu bộ nhớ",
+        "C": "Thanh ghi đếm vòng lặp",
+        "D": "Thanh ghi cờ"
+      },
+      "correct_answer": "D",
+      "explanation": "Thanh ghi cờ chứa thông tin trạng thái như ZF, CF và SF để CU sử dụng khi điều khiển."
+    },
+    {
+      "id": "ktmt-085",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 85. Nếu lệnh chứa trực tiếp địa chỉ ngăn nhớ chứa toán hạng, đó là phương pháp nào?",
+      "options": {
+        "A": "Định địa chỉ trực tiếp",
+        "B": "Định địa chỉ thanh ghi",
+        "C": "Định địa chỉ gián tiếp qua ngăn nhớ",
+        "D": "Định địa chỉ tức thì"
+      },
+      "correct_answer": "A",
+      "explanation": "Địa chỉ trực tiếp đặt địa chỉ ô nhớ của toán hạng ngay trong lệnh. Định địa chỉ tức thì đặt chính giá trị toán hạng trong lệnh."
+    },
+    {
+      "id": "ktmt-086",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 86. Stack ban đầu rỗng. Lần lượt PUSH 12, PUSH 27, PUSH 35 rồi POP một lần. Giá trị lấy ra là gì?",
+      "options": {
+        "A": "27",
+        "B": "35",
+        "C": "74",
+        "D": "12"
+      },
+      "correct_answer": "B",
+      "explanation": "Stack theo LIFO. Giá trị 35 được đưa vào sau cùng nên được lấy ra trước."
+    },
+    {
+      "id": "ktmt-087",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 87. TEST tác động thế nào đến giá trị hai toán hạng?",
+      "options": {
+        "A": "Không làm thay đổi giá trị hai toán hạng",
+        "B": "Ghi kết quả phép AND vào đích",
+        "C": "Hoán đổi hai toán hạng",
+        "D": "Ghi kết quả phép OR vào nguồn"
+      },
+      "correct_answer": "A",
+      "explanation": "TEST tính AND để cập nhật cờ rồi bỏ kết quả, nên giữ nguyên cả hai toán hạng."
+    },
+    {
+      "id": "ktmt-088",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 88. Trong mô hình stack tăng trưởng về phía địa chỉ thấp, PUSH làm SP thay đổi thế nào?",
+      "options": {
+        "A": "Luôn bằng 0",
+        "B": "Tăng",
+        "C": "Giảm",
+        "D": "Không đổi"
+      },
+      "correct_answer": "C",
+      "explanation": "Stack tăng trưởng về phía địa chỉ thấp, nên PUSH giảm SP trước khi ghi. Trên 8086, PUSH một word giảm SP đi 2."
+    },
+    {
+      "id": "ktmt-089",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 89. Khi xử lý đa ngắt theo phương pháp tuần tự, ngắt mới được xử lý khi nào?",
+      "options": {
+        "A": "Chỉ sau khi khởi động lại hệ thống",
+        "B": "Luôn trước ngắt hiện tại",
+        "C": "Sau khi hoàn tất phục vụ ngắt hiện tại",
+        "D": "Cùng lúc bằng một CU duy nhất"
+      },
+      "correct_answer": "C",
+      "explanation": "Xử lý tuần tự hoàn tất trình phục vụ ngắt hiện tại trước khi chuyển sang ngắt đang chờ."
+    },
+    {
+      "id": "ktmt-090",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 90. Lệnh sau cần kết quả mà lệnh trước chưa tạo ra. Đây là loại xung đột nào?",
+      "options": {
+        "A": "Xung đột dữ liệu",
+        "B": "Xung đột cấu trúc",
+        "C": "Xung đột điều khiển",
+        "D": "Xung đột địa chỉ I/O"
+      },
+      "correct_answer": "A",
+      "explanation": "Lệnh sau đọc kết quả lệnh trước chưa tạo xong, tạo phụ thuộc đọc sau ghi (RAW)."
+    },
+    {
+      "id": "ktmt-091",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 91. Cho AL = 00110101. Sau SHL AL, 1, giá trị AL là gì?",
+      "options": {
+        "A": "01101010",
+        "B": "00011010",
+        "C": "01101011",
+        "D": "10110101"
+      },
+      "correct_answer": "A",
+      "explanation": "SHL dịch các bit sang trái một vị trí và chèn 0 ở bên phải, cho 01101010."
+    },
+    {
+      "id": "ktmt-092",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 92. Thanh ghi đa năng có thể lưu những loại thông tin nào?",
+      "options": {
+        "A": "Địa chỉ hoặc dữ liệu",
+        "B": "Chỉ mã thao tác đang giải mã",
+        "C": "Chỉ địa chỉ lệnh kế tiếp",
+        "D": "Chỉ các cờ trạng thái"
+      },
+      "correct_answer": "A",
+      "explanation": "Thanh ghi đa năng có thể chứa dữ liệu hoặc giá trị địa chỉ, tùy lệnh và kiến trúc."
+    },
+    {
+      "id": "ktmt-093",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 93. Kết quả của OR giữa 0101 và 1010 là gì?",
+      "options": {
+        "A": "0000",
+        "B": "1010",
+        "C": "1111",
+        "D": "0101"
+      },
+      "correct_answer": "C",
+      "explanation": "OR cho 1 khi ít nhất một bit đầu vào là 1, nên 0101 OR 1010 = 1111."
+    },
+    {
+      "id": "ktmt-094",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 94. Trong pipeline sáu công đoạn, FO biểu thị hoạt động nào?",
+      "options": {
+        "A": "Tính địa chỉ toán hạng",
+        "B": "Nhận toán hạng",
+        "C": "Thực hiện lệnh",
+        "D": "Ghi toán hạng"
+      },
+      "correct_answer": "B",
+      "explanation": "FO là Fetch Operands, bước lấy toán hạng."
+    },
+    {
+      "id": "ktmt-095",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 95. Cho AL = 12H, BL = 12H. Sau CMP AL, BL, giá trị của ZF là gì?",
+      "options": {
+        "A": "12H",
+        "B": "0",
+        "C": "24H",
+        "D": "1"
+      },
+      "correct_answer": "D",
+      "explanation": "CMP tính 12H − 12H = 0 để đặt ZF = 1."
+    },
+    {
+      "id": "ktmt-096",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 96. Ký hiệu gợi nhớ như MOV hay ADD được dùng trong ngôn ngữ nào?",
+      "options": {
+        "A": "Ngôn ngữ máy dạng mã nhị phân",
+        "B": "Ngôn ngữ mô tả phần cứng",
+        "C": "Ngôn ngữ truy vấn cơ sở dữ liệu",
+        "D": "Hợp ngữ"
+      },
+      "correct_answer": "D",
+      "explanation": "Hợp ngữ dùng các mã gợi nhớ như MOV và ADD để biểu diễn lệnh máy."
+    },
+    {
+      "id": "ktmt-097",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 97. Nếu giá trị thanh ghi cơ sở là 300H và giá trị thanh ghi chỉ số là 24H, độ lệch hiệu dụng theo phép cộng cơ sở–chỉ số là gì?",
+      "options": {
+        "A": "540H",
+        "B": "276H",
+        "C": "302H",
+        "D": "324H"
+      },
+      "correct_answer": "D",
+      "explanation": "Cộng hai giá trị hexa cho 300H + 24H = 324H."
+    },
+    {
+      "id": "ktmt-098",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 98. Cho BL = 08H. Sau INC BL rồi DEC BL hai lần, BL bằng bao nhiêu?",
+      "options": {
+        "A": "08H",
+        "B": "06H",
+        "C": "07H",
+        "D": "09H"
+      },
+      "correct_answer": "C",
+      "explanation": "Chuỗi giá trị của BL là 08H → 09H → 08H → 07H."
+    },
+    {
+      "id": "ktmt-099",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 99. Bộ phận nào của CPU chịu trách nhiệm điều khiển hoạt động thực hiện lệnh?",
+      "options": {
+        "A": "Khối giải mã địa chỉ bộ nhớ.",
+        "B": "Khối thanh ghi đa năng.",
+        "C": "Đơn vị điều khiển (CU)",
+        "D": "Đơn vị giao tiếp bus (BIU)."
+      },
+      "correct_answer": "C",
+      "explanation": "CU phát các tín hiệu điều khiển để phối hợp các bước thực hiện lệnh."
+    },
+    {
+      "id": "ktmt-100",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 100. Cho AX = 1234H, BX = 5678H. Sau MOV AX, BX, AX bằng bao nhiêu?",
+      "options": {
+        "A": "68ACH",
+        "B": "0000H",
+        "C": "1234H",
+        "D": "5678H"
+      },
+      "correct_answer": "D",
+      "explanation": "MOV AX, BX sao chép giá trị BX vào AX, nên AX nhận 5678H."
+    },
+    {
+      "id": "ktmt-101",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 101. Thanh ghi MAR (Memory Address Register) lưu thông tin gì?",
+      "options": {
+        "A": "Mã cờ trạng thái",
+        "B": "Số lần lặp của chương trình",
+        "C": "Dữ liệu vừa đọc từ bộ nhớ",
+        "D": "Địa chỉ ngăn nhớ cần truy cập"
+      },
+      "correct_answer": "D",
+      "explanation": "MAR giữ địa chỉ ô nhớ mà CPU chuẩn bị đọc hoặc ghi."
+    },
+    {
+      "id": "ktmt-102",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 102. Trong lệnh 8086 MOV AL, [BX], BX giữ vai trò gì?",
+      "options": {
+        "A": "Thanh ghi chứa trực tiếp dữ liệu cần chép",
+        "B": "Thanh ghi chứa độ lệch hiệu dụng của toán hạng",
+        "C": "Thanh ghi chứa mã thao tác MOV",
+        "D": "Thanh ghi chứa cờ Zero"
+      },
+      "correct_answer": "B",
+      "explanation": "Dấu ngoặc vuông chỉ toán hạng bộ nhớ. Giá trị BX là độ lệch hiệu dụng, với DS làm đoạn mặc định."
+    },
+    {
+      "id": "ktmt-103",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 103. Khi xảy ra một ngắt (Interrupt) được chấp nhận, CPU thường thực hiện thao tác nào?",
+      "options": {
+        "A": "Giữ nguyên luồng lệnh và chỉ cập nhật cờ nhớ.",
+        "B": "Lưu ngữ cảnh cần thiết và chuyển đến chương trình phục vụ ngắt",
+        "C": "Chuyển đến lệnh ở địa chỉ 0 mà không lưu ngữ cảnh.",
+        "D": "Chuyển trực tiếp đến chương trình khởi động BIOS."
+      },
+      "correct_answer": "B",
+      "explanation": "CPU lưu ngữ cảnh tối thiểu cần để quay lại, rồi chuyển điều khiển đến trình phục vụ ngắt."
+    },
+    {
+      "id": "ktmt-104",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 104. Trong ADD R1, 5, số 5 được cung cấp theo phương pháp định địa chỉ nào?",
+      "options": {
+        "A": "Gián tiếp qua ngăn nhớ",
+        "B": "Tức thì",
+        "C": "Thanh ghi",
+        "D": "Trực tiếp bộ nhớ"
+      },
+      "correct_answer": "B",
+      "explanation": "Số 5 là hằng số ghi ngay trong lệnh, nên dùng định địa chỉ tức thì."
+    },
+    {
+      "id": "ktmt-105",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 105. Trong nhận dữ liệu gián tiếp, CPU cần tìm thông tin trung gian nào trước khi lấy toán hạng?",
+      "options": {
+        "A": "Mã thao tác của lệnh",
+        "B": "Kết quả cuối cùng của phép toán",
+        "C": "Địa chỉ của lệnh tiếp theo",
+        "D": "Địa chỉ thực sự của toán hạng"
+      },
+      "correct_answer": "D",
+      "explanation": "Định địa chỉ gián tiếp trước hết lấy địa chỉ thật rồi dùng địa chỉ đó để lấy toán hạng."
+    },
+    {
+      "id": "ktmt-106",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 106. Trường opcode của lệnh máy dùng để mã hóa điều gì?",
+      "options": {
+        "A": "Địa chỉ toán hạng nguồn",
+        "B": "Địa chỉ toán hạng đích",
+        "C": "Thao tác bộ xử lý phải thực hiện",
+        "D": "Giá trị của toán hạng tức thì"
+      },
+      "correct_answer": "C",
+      "explanation": "Opcode mã hóa thao tác mà bộ xử lý cần thực hiện, chẳng hạn cộng hoặc chép dữ liệu."
+    },
+    {
+      "id": "ktmt-107",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 107. Thanh ghi MBR (Memory Buffer Register) có nhiệm vụ gì?",
+      "options": {
+        "A": "Giữ địa chỉ ô nhớ cần truy cập",
+        "B": "Giữ địa chỉ lệnh kế tiếp",
+        "C": "Giữ địa chỉ đỉnh stack",
+        "D": "Giữ tạm dữ liệu hoặc lệnh trao đổi với bộ nhớ"
+      },
+      "correct_answer": "D",
+      "explanation": "MBR đệm nội dung đang trao đổi với bộ nhớ, gồm dữ liệu hoặc lệnh tùy lần truy cập."
+    },
+    {
+      "id": "ktmt-108",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 108. Hai công đoạn đồng thời cần cùng một tài nguyên phần cứng. Đây là loại xung đột nào?",
+      "options": {
+        "A": "Xung đột điều khiển",
+        "B": "Xung đột dữ liệu",
+        "C": "Xung đột do mã BCD",
+        "D": "Xung đột cấu trúc"
+      },
+      "correct_answer": "D",
+      "explanation": "Hai công đoạn tranh cùng tài nguyên phần cứng, nên đây là xung đột cấu trúc."
+    },
+    {
+      "id": "ktmt-109",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 109. Trong chu kỳ thực hiện lệnh, thao tác nào thường diễn ra trước bước giải mã lệnh (Decode)?",
+      "options": {
+        "A": "Nạp lệnh (Fetch)",
+        "B": "Thực hiện phép toán theo opcode đã giải mã.",
+        "C": "Tính địa chỉ toán hạng sau khi đã giải mã.",
+        "D": "Chuyển kết quả của phép toán vào thanh ghi đích."
+      },
+      "correct_answer": "A",
+      "explanation": "CPU phải nạp mã lệnh từ bộ nhớ trước khi giải mã được nó."
+    },
+    {
+      "id": "ktmt-110",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 110. Tập thanh ghi được phân loại theo khả năng lập trình thành hai nhóm nào?",
+      "options": {
+        "A": "Lập trình được và không lập trình được",
+        "B": "Thanh ghi lệnh và thanh ghi địa chỉ",
+        "C": "Thanh ghi dữ liệu và thanh ghi trạng thái",
+        "D": "Thanh ghi đoạn và thanh ghi chỉ số"
+      },
+      "correct_answer": "A",
+      "explanation": "Theo khả năng lập trình, phân biệt thanh ghi lập trình viên có thể dùng và thanh ghi nội bộ phục vụ điều khiển."
+    },
+    {
+      "id": "ktmt-111",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 111. Cho hai dãy bit A = 1010 và B = 1100. Kết quả của phép AND từng bit giữa A và B là gì?",
+      "options": {
+        "A": "1010",
+        "B": "1000",
+        "C": "1100",
+        "D": "1111"
+      },
+      "correct_answer": "B",
+      "explanation": "AND chỉ cho 1 khi cả hai bit tương ứng đều là 1. 1010 AND 1100 = 1000."
+    },
+    {
+      "id": "ktmt-112",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 112. Thanh ghi IR (Instruction Register) dùng để làm gì?",
+      "options": {
+        "A": "Lưu địa chỉ hiệu dụng của toán hạng.",
+        "B": "Lưu kết quả trung gian của phép tính.",
+        "C": "Lưu lệnh đang được xử lý",
+        "D": "Lưu địa chỉ đỉnh ngăn xếp."
+      },
+      "correct_answer": "C",
+      "explanation": "IR giữ lệnh hiện tại để CU giải mã và điều khiển quá trình thực hiện."
+    },
+    {
+      "id": "ktmt-113",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 113. Instruction Pipelining tổ chức quá trình thực thi nhiều lệnh theo nguyên tắc nào?",
+      "options": {
+        "A": "Chia thành công đoạn và cho phép thực hiện gối lên nhau",
+        "B": "Thực hiện tuần tự tất cả các công đoạn của từng lệnh, không chồng lấp",
+        "C": "Gộp tất cả công đoạn vào một thao tác không phân giai đoạn",
+        "D": "Thực hiện nhiều lệnh độc lập nhưng không phân chia thành công đoạn"
+      },
+      "correct_answer": "A",
+      "explanation": "Pipeline chia lệnh thành các công đoạn để những lệnh khác nhau có thể đồng thời ở các công đoạn khác nhau."
+    },
+    {
+      "id": "ktmt-114",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 114. Cờ AF của 8086 phản ánh hiện tượng nhớ hoặc mượn qua ranh giới nào trong byte thấp của kết quả?",
+      "options": {
+        "A": "Giữa bit 0 và bit 1 (đánh số từ 0)",
+        "B": "Giữa bit 2 và bit 3 (đánh số từ 0)",
+        "C": "Giữa bit 3 và bit 4 (đánh số từ 0)",
+        "D": "Giữa bit 6 và bit 7 (đánh số từ 0)"
+      },
+      "correct_answer": "C",
+      "explanation": "AF báo bit nhớ hoặc mượn qua ranh giới giữa bit 3 và bit 4, tức giữa hai nửa byte thấp."
+    },
+    {
+      "id": "ktmt-115",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 115. Lệnh LEA nạp thông tin nào vào thanh ghi đích?",
+      "options": {
+        "A": "Nội dung cờ Carry",
+        "B": "Mã máy của lệnh kế tiếp",
+        "C": "Địa chỉ hiệu dụng của toán hạng",
+        "D": "Nội dung dữ liệu ở địa chỉ đó"
+      },
+      "correct_answer": "C",
+      "explanation": "LEA tính địa chỉ hiệu dụng rồi ghi giá trị địa chỉ vào thanh ghi đích."
+    },
+    {
+      "id": "ktmt-116",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 116. Data Pointer (DP) chỉ đến đối tượng nào?",
+      "options": {
+        "A": "Ngăn nhớ chứa lệnh kế tiếp",
+        "B": "Ngăn nhớ lưu địa chỉ trở về của chương trình con",
+        "C": "Ngăn nhớ dữ liệu cần truy nhập",
+        "D": "Ngăn nhớ đỉnh stack"
+      },
+      "correct_answer": "C",
+      "explanation": "Data Pointer giữ địa chỉ của ô nhớ dữ liệu cần truy cập."
+    },
+    {
+      "id": "ktmt-117",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 117. Cho AX = 002AH, BX = 0009H. Sau SUB AX, BX, AX là gì?",
+      "options": {
+        "A": "0029H",
+        "B": "0033H",
+        "C": "001BH",
+        "D": "0021H"
+      },
+      "correct_answer": "D",
+      "explanation": "SUB ghi hiệu vào AX. 002AH − 0009H = 0021H."
+    },
+    {
+      "id": "ktmt-118",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 118. Cờ DF của 8086 điều khiển khía cạnh nào khi xử lý chuỗi?",
+      "options": {
+        "A": "Cờ tràn của phép cộng",
+        "B": "Khả năng che yêu cầu ngắt",
+        "C": "Hướng xử lý chuỗi",
+        "D": "Chế độ chạy từng lệnh"
+      },
+      "correct_answer": "C",
+      "explanation": "DF quy định hướng cập nhật chỉ số chuỗi. DF = 0 tăng chỉ số và DF = 1 giảm chỉ số."
+    },
+    {
+      "id": "ktmt-119",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 119. I/O AR được sử dụng để lưu loại thông tin nào?",
+      "options": {
+        "A": "Địa chỉ ngăn nhớ chính",
+        "B": "Dữ liệu trao đổi với cổng I/O",
+        "C": "Địa chỉ lệnh tiếp theo",
+        "D": "Địa chỉ vào-ra"
+      },
+      "correct_answer": "D",
+      "explanation": "I/O AR là thanh ghi địa chỉ vào-ra, giữ địa chỉ cổng hoặc thiết bị cần truy cập."
+    },
+    {
+      "id": "ktmt-120",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 120. Stack sử dụng nguyên tắc truy xuất nào?",
+      "options": {
+        "A": "FIFO",
+        "B": "Random",
+        "C": "LFU",
+        "D": "LIFO"
+      },
+      "correct_answer": "D",
+      "explanation": "LIFO nghĩa là phần tử đưa vào cuối cùng sẽ được lấy ra đầu tiên."
+    },
+    {
+      "id": "ktmt-121",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 121. Thanh ghi PC (Program Counter) trong mô hình CPU tổng quát có chức năng gì?",
+      "options": {
+        "A": "Lưu địa chỉ ngăn nhớ chứa toán hạng.",
+        "B": "Lưu mã lệnh vừa được giải mã.",
+        "C": "Lưu địa chỉ đỉnh ngăn xếp.",
+        "D": "Lưu địa chỉ của lệnh tiếp theo cần được nạp"
+      },
+      "correct_answer": "D",
+      "explanation": "PC thường chỉ địa chỉ lệnh kế tiếp cần nạp."
+    },
+    {
+      "id": "ktmt-122",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 122. Trong pipeline sáu công đoạn của bài giảng, CO có nhiệm vụ gì?",
+      "options": {
+        "A": "Ghi toán hạng",
+        "B": "Giải mã lệnh",
+        "C": "Nhận lệnh",
+        "D": "Tính địa chỉ toán hạng"
+      },
+      "correct_answer": "D",
+      "explanation": "CO là Calculate Operands, bước tính địa chỉ hiệu dụng của toán hạng."
+    },
+    {
+      "id": "ktmt-123",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 123. Tín hiệu điều khiển đi ra bên trong CPU có thể tác động đến đối tượng nào?",
+      "options": {
+        "A": "Thiết bị ngoại vi qua đường truyền bên ngoài CPU",
+        "B": "Mô-đun bộ nhớ ngoài qua bus hệ thống",
+        "C": "Các mô-đun I/O nằm ngoài CPU",
+        "D": "Các thanh ghi"
+      },
+      "correct_answer": "D",
+      "explanation": "Tín hiệu nội bộ của CU có thể cho phép đọc, ghi hoặc chuyển dữ liệu giữa các thanh ghi."
+    },
+    {
+      "id": "ktmt-124",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 124. Trong 8086, SP = 1000H trước lệnh PUSH AX (toán hạng 16 bit). SP sau lệnh bằng bao nhiêu?",
+      "options": {
+        "A": "1002H",
+        "B": "1000H",
+        "C": "0FFEH",
+        "D": "0FFFH"
+      },
+      "correct_answer": "C",
+      "explanation": "PUSH một từ 16 bit giảm SP đi 2 byte. 1000H − 2 = 0FFEH."
+    },
+    {
+      "id": "ktmt-125",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 125. Trong 8086, thanh ghi nào được dùng làm bộ đếm cho lệnh LOOP?",
+      "options": {
+        "A": "BX",
+        "B": "CX",
+        "C": "DX",
+        "D": "AX"
+      },
+      "correct_answer": "B",
+      "explanation": "Trên 8086, LOOP giảm CX rồi rẽ nhánh nếu CX vẫn khác 0."
+    },
+    {
+      "id": "ktmt-126",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 126. Khi phép cộng không dấu sinh ra bit nhớ ngoài bit cao nhất, cờ nào được đặt?",
+      "options": {
+        "A": "DF",
+        "B": "CF",
+        "C": "IF",
+        "D": "TF"
+      },
+      "correct_answer": "B",
+      "explanation": "CF là Carry Flag. Với phép cộng không dấu, CF báo nhớ ra khỏi bit cao nhất."
+    },
+    {
+      "id": "ktmt-127",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 127. Cặp thanh ghi nào xác định địa chỉ đỉnh stack trong 8086?",
+      "options": {
+        "A": "SS:SP",
+        "B": "DS:SI",
+        "C": "CS:IP",
+        "D": "ES:DI"
+      },
+      "correct_answer": "A",
+      "explanation": "SS xác định đoạn stack, còn SP là độ lệch của đỉnh stack trong đoạn đó."
+    },
+    {
+      "id": "ktmt-128",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 128. Trong ADD R1, R2, cả hai toán hạng được lấy theo phương pháp nào?",
+      "options": {
+        "A": "Định địa chỉ trực tiếp bộ nhớ",
+        "B": "Định địa chỉ gián tiếp qua ngăn nhớ",
+        "C": "Định địa chỉ thanh ghi",
+        "D": "Định địa chỉ tức thì"
+      },
+      "correct_answer": "C",
+      "explanation": "Cả R1 lẫn R2 là tên thanh ghi ghi trong lệnh, nên đều dùng định địa chỉ thanh ghi."
+    },
+    {
+      "id": "ktmt-129",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 129. Cho AL = 10010110. Sau ROL AL, 1, giá trị AL là gì?",
+      "options": {
+        "A": "00101100",
+        "B": "11001011",
+        "C": "01001011",
+        "D": "00101101"
+      },
+      "correct_answer": "D",
+      "explanation": "ROL đưa bit cao nhất 1 về bit thấp nhất, nên 10010110 → 00101101."
+    },
+    {
+      "id": "ktmt-130",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 130. Lệnh CALL thường cất thông tin nào lên stack để có thể quay về?",
+      "options": {
+        "A": "Địa chỉ toán hạng nguồn của lệnh kế tiếp",
+        "B": "Địa chỉ chương trình con đang được gọi",
+        "C": "Địa chỉ trở về",
+        "D": "Địa chỉ đáy của stack"
+      },
+      "correct_answer": "C",
+      "explanation": "CALL lưu địa chỉ trở về, thường là địa chỉ lệnh ngay sau CALL, để RET tiếp tục ở đúng chỗ."
+    },
+    {
+      "id": "ktmt-131",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 131. Tín hiệu đồng hồ của hệ thống được truyền cùng nhóm tín hiệu nào?",
+      "options": {
+        "A": "Tín hiệu âm thanh",
+        "B": "Tín hiệu điều khiển",
+        "C": "Tín hiệu dữ liệu",
+        "D": "Tín hiệu địa chỉ"
+      },
+      "correct_answer": "B",
+      "explanation": "Tín hiệu đồng hồ đồng bộ hoạt động hệ thống và được xếp vào nhóm tín hiệu điều khiển."
+    },
+    {
+      "id": "ktmt-132",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 132. Trong 8086, sau một phép toán có cập nhật cờ trạng thái, nếu kết quả bằng 0 thì cờ nào được đặt thành 1?",
+      "options": {
+        "A": "CF",
+        "B": "IF",
+        "C": "ZF",
+        "D": "DF"
+      },
+      "correct_answer": "C",
+      "explanation": "ZF là Zero Flag. Một lệnh có cập nhật ZF sẽ đặt cờ này khi kết quả bằng 0."
+    },
+    {
+      "id": "ktmt-133",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 133. Cộng hai số có dấu 8 bit 100 và 50, giữ 8 bit kết quả. Cờ nào báo lỗi vượt miền có dấu?",
+      "options": {
+        "A": "DF",
+        "B": "IF",
+        "C": "OF",
+        "D": "TF"
+      },
+      "correct_answer": "C",
+      "explanation": "Tổng 150 vượt giới hạn +127 của số có dấu 8 bit, nên cờ tràn OF được đặt."
+    },
+    {
+      "id": "ktmt-134",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 134. Lệnh nhảy không điều kiện chuyển điều khiển đến đâu?",
+      "options": {
+        "A": "Luôn đến chương trình phục vụ ngắt",
+        "B": "Luôn đến lệnh ngay sau nó",
+        "C": "Luôn đến đầu chương trình",
+        "D": "Địa chỉ đích đã xác định bởi lệnh"
+      },
+      "correct_answer": "D",
+      "explanation": "Lệnh nhảy không điều kiện nạp địa chỉ đích do lệnh xác định vào bộ đếm chương trình."
+    },
+    {
+      "id": "ktmt-135",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 135. Lệnh OUT DX, AX thực hiện hoạt động nào?",
+      "options": {
+        "A": "Gửi dữ liệu từ AX đến cổng có địa chỉ trong DX",
+        "B": "Đổi chỗ DX và AX",
+        "C": "Đẩy AX vào stack",
+        "D": "Đọc cổng DX vào AX"
+      },
+      "correct_answer": "A",
+      "explanation": "Với OUT DX, AX, DX giữ địa chỉ cổng I/O và AX cung cấp dữ liệu 16 bit ghi ra cổng."
+    },
+    {
+      "id": "ktmt-136",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 136. Trong xử lý ngắt lồng, điều kiện điển hình để ngắt mới chen vào là gì?",
+      "options": {
+        "A": "Ngắt mới có mức ưu tiên cao hơn và được phép",
+        "B": "Ngắt mới luôn có mức ưu tiên thấp nhất",
+        "C": "CPU không có stack",
+        "D": "Tất cả ngắt đều bị cấm"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong xử lý ngắt lồng theo ưu tiên, ngắt mới thường được quyền chen vào khi ưu tiên cao hơn và đang được cho phép."
+    },
+    {
+      "id": "ktmt-137",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 137. Trong định địa chỉ dịch chuyển, địa chỉ hiệu dụng được tính từ những thành phần nào?",
+      "options": {
+        "A": "Nội dung hai ô nhớ liên tiếp",
+        "B": "Nội dung thanh ghi và hằng số dịch chuyển",
+        "C": "Chỉ hằng số ghi trong opcode",
+        "D": "Chỉ nội dung thanh ghi cờ"
+      },
+      "correct_answer": "B",
+      "explanation": "Địa chỉ hiệu dụng bằng nội dung thanh ghi cơ sở hoặc chỉ số cộng hằng số dịch chuyển."
+    },
+    {
+      "id": "ktmt-138",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 138. Lệnh NO OPERATION thực hiện thao tác chính nào?",
+      "options": {
+        "A": "Đọc một sector đĩa",
+        "B": "Xóa thanh ghi AX",
+        "C": "Không thực hiện thao tác dữ liệu nào",
+        "D": "Đặt lại toàn bộ hệ thống"
+      },
+      "correct_answer": "C",
+      "explanation": "NOP được CPU thực hiện mà không làm phép toán dữ liệu. Luồng lệnh tiếp tục sau NOP."
+    },
+    {
+      "id": "ktmt-139",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 139. Cờ nào cho phép các yêu cầu ngắt che được tác động khi bằng 1?",
+      "options": {
+        "A": "IF",
+        "B": "SF",
+        "C": "OF",
+        "D": "AF"
+      },
+      "correct_answer": "A",
+      "explanation": "IF là Interrupt Flag. IF = 1 cho phép CPU nhận ngắt phần cứng che được."
+    },
+    {
+      "id": "ktmt-140",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 140. Một lệnh rẽ nhánh làm chưa xác định được lệnh kế tiếp trong pipeline. Đây là loại xung đột nào?",
+      "options": {
+        "A": "Xung đột parity",
+        "B": "Xung đột dữ liệu",
+        "C": "Xung đột cấu trúc",
+        "D": "Xung đột điều khiển"
+      },
+      "correct_answer": "D",
+      "explanation": "Lệnh nhánh làm đường đi tiếp theo của luồng lệnh chưa xác định, tạo xung đột điều khiển."
+    },
+    {
+      "id": "ktmt-141",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 141. Thanh ghi dữ liệu thường chứa loại thông tin nào?",
+      "options": {
+        "A": "Mã lệnh đang được giải mã",
+        "B": "Địa chỉ lệnh kế tiếp",
+        "C": "Địa chỉ ô nhớ cần truy cập",
+        "D": "Dữ liệu tạm thời hoặc kết quả trung gian"
+      },
+      "correct_answer": "D",
+      "explanation": "Thanh ghi dữ liệu giữ toán hạng, giá trị tạm hoặc kết quả trung gian."
+    },
+    {
+      "id": "ktmt-142",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 142. Nhóm cờ phép toán trong thanh ghi trạng thái báo hiệu điều gì?",
+      "options": {
+        "A": "Trạng thái của kết quả phép toán",
+        "B": "Tốc độ truyền của PCI",
+        "C": "Dung lượng đĩa cứng",
+        "D": "Vị trí vật lý của khe RAM"
+      },
+      "correct_answer": "A",
+      "explanation": "Các cờ mô tả tính chất kết quả, chẳng hạn bằng 0, âm, có nhớ hoặc bị tràn."
+    },
+    {
+      "id": "ktmt-143",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 143. Trong 8086, thanh ghi CL thường chứa tham số nào cho lệnh dịch hoặc quay nhiều bit?",
+      "options": {
+        "A": "Địa chỉ đoạn mã",
+        "B": "Địa chỉ đỉnh stack",
+        "C": "Kết quả phép chia 16 bit",
+        "D": "Số lần dịch hoặc quay"
+      },
+      "correct_answer": "D",
+      "explanation": "8086 hỗ trợ số lần dịch hoặc quay lấy từ CL, bên cạnh dạng dịch hoặc quay một bit."
+    },
+    {
+      "id": "ktmt-144",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 144. Trong giai đoạn ghi toán hạng, CPU làm gì với kết quả cần lưu?",
+      "options": {
+        "A": "Nạp lệnh đầu tiên của chương trình",
+        "B": "Xóa tất cả các thanh ghi",
+        "C": "Tăng dung lượng bộ nhớ vật lý",
+        "D": "Ghi kết quả đến đích được xác định"
+      },
+      "correct_answer": "D",
+      "explanation": "Công đoạn ghi đưa kết quả về đích của lệnh, thường là thanh ghi hoặc ô nhớ."
+    },
+    {
+      "id": "ktmt-145",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 145. Cho AL = 09H, AH = 04H. Sau XCHG AL, AH, AL và AH lần lượt là gì?",
+      "options": {
+        "A": "09H và 04H",
+        "B": "0DH và 00H",
+        "C": "00H và 0DH",
+        "D": "04H và 09H"
+      },
+      "correct_answer": "D",
+      "explanation": "XCHG hoán đổi hai giá trị, nên AL = 04H và AH = 09H."
+    },
+    {
+      "id": "ktmt-146",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 146. Sau một phép toán 8086 có cập nhật PF, byte thấp của kết quả chứa đúng 4 bit 1. Trạng thái của PF là gì?",
+      "options": {
+        "A": "Không được cập nhật",
+        "B": "Bằng 1",
+        "C": "Không xác định",
+        "D": "Bằng 0"
+      },
+      "correct_answer": "B",
+      "explanation": "Bốn bit 1 là số chẵn, nên cờ parity PF được đặt bằng 1."
+    },
+    {
+      "id": "ktmt-147",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 147. Cho AL = 07H, CL = 05H. Sau MUL CL, AX nhận giá trị nào?",
+      "options": {
+        "A": "000CH",
+        "B": "0035H",
+        "C": "0023H",
+        "D": "0002H"
+      },
+      "correct_answer": "C",
+      "explanation": "MUL CL tính AL × CL và ghi tích vào AX. 7 × 5 = 35₁₀ = 0023H."
+    },
+    {
+      "id": "ktmt-148",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 148. Kết quả của XOR giữa 1101 và 1001 là gì?",
+      "options": {
+        "A": "1111",
+        "B": "1101",
+        "C": "1001",
+        "D": "0100"
+      },
+      "correct_answer": "D",
+      "explanation": "XOR cho 1 tại các vị trí có hai bit khác nhau. 1101 XOR 1001 = 0100."
+    },
+    {
+      "id": "ktmt-149",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 149. Một yêu cầu ngắt từ thiết bị vào-ra được xếp vào nhóm nguyên nhân ngắt nào?",
+      "options": {
+        "A": "Ngắt do lỗi phần cứng CPU",
+        "B": "Ngắt I/O",
+        "C": "Ngắt do chia cho 0",
+        "D": "Ngắt do tràn số học"
+      },
+      "correct_answer": "B",
+      "explanation": "Ngắt do thiết bị hoặc bộ điều khiển vào-ra phát sinh được xếp vào nhóm ngắt I/O."
+    },
+    {
+      "id": "ktmt-150",
+      "topic": "Chương 2. Khối xử lý trung tâm (CPU)",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 150. Cho AL = 10110010. Sau SAR AL, 1, giá trị AL là gì?",
+      "options": {
+        "A": "11011001",
+        "B": "01100100",
+        "C": "10110001",
+        "D": "01011001"
+      },
+      "correct_answer": "A",
+      "explanation": "SAR dịch phải và lặp lại bit dấu 1 ở bên trái, nên 10110010 → 11011001."
+    },
+    {
+      "id": "ktmt-151",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 151. Loại đĩa CD nào hỗ trợ ghi lại nhiều lần?",
+      "options": {
+        "A": "CD-RW",
+        "B": "CD-ROM",
+        "C": "CD chỉ đọc",
+        "D": "CD-R"
+      },
+      "correct_answer": "A",
+      "explanation": "CD-RW có thể xóa và ghi lại nhiều lần. CD-R chỉ ghi một lần trên mỗi vùng."
+    },
+    {
+      "id": "ktmt-152",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 152. Cylinder trong ổ đĩa nhiều bề mặt gồm những track nào?",
+      "options": {
+        "A": "Tất cả sector của riêng một track",
+        "B": "Các khối cache thuộc cùng set",
+        "C": "Các track có cùng vị trí bán kính trên các bề mặt",
+        "D": "Các track ở các bán kính khác nhau trên một mặt"
+      },
+      "correct_answer": "C",
+      "explanation": "Cylinder là tập hợp các track cùng bán kính trên các bề mặt đĩa."
+    },
+    {
+      "id": "ktmt-153",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 153. Hai loại RAM bán dẫn cơ bản được giới thiệu là gì?",
+      "options": {
+        "A": "PROM và EPROM",
+        "B": "SRAM và DRAM",
+        "C": "RAID 0 và RAID 1",
+        "D": "CD-R và CD-RW"
+      },
+      "correct_answer": "B",
+      "explanation": "Hai loại RAM bán dẫn khả biến cơ bản được xét là SRAM (tĩnh) và DRAM (động)."
+    },
+    {
+      "id": "ktmt-154",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 154. Tổ chức bộ nhớ xét đặc trưng vật lý nào?",
+      "options": {
+        "A": "Kiểu giao diện bàn phím",
+        "B": "Tên của tập lệnh CPU",
+        "C": "Số lượng thiết bị mạng",
+        "D": "Cách sắp xếp các bit thành từ nhớ"
+      },
+      "correct_answer": "D",
+      "explanation": "Tổ chức bộ nhớ xem xét cách bố trí các bit thành từ nhớ và cách truy cập các từ đó."
+    },
+    {
+      "id": "ktmt-155",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 155. Chi phí trên mỗi bit thường thay đổi thế nào khi đi từ trên xuống dưới hệ thống phân cấp bộ nhớ?",
+      "options": {
+        "A": "Tăng",
+        "B": "Luôn tăng gấp đôi",
+        "C": "Luôn bằng nhau",
+        "D": "Giảm"
+      },
+      "correct_answer": "D",
+      "explanation": "Các tầng thấp ưu tiên dung lượng lớn, dùng công nghệ có chi phí lưu trữ trên mỗi bit thấp hơn."
+    },
+    {
+      "id": "ktmt-156",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 156. Trong mô hình tổ chức bộ nhớ đan xen của bài giảng, giả sử mỗi băng cung cấp 8 bit và cần cung cấp đồng thời một từ 32 bit. Cần bao nhiêu băng?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "2",
+        "D": "32"
+      },
+      "correct_answer": "A",
+      "explanation": "Bốn băng, mỗi băng cung cấp 8 bit, cho tổng cộng 4 × 8 = 32 bit đồng thời."
+    },
+    {
+      "id": "ktmt-157",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 157. Cache 4-way gồm 128 line, có bao nhiêu set?",
+      "options": {
+        "A": "128",
+        "B": "64",
+        "C": "32",
+        "D": "512"
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi set có 4 line, nên số set là 128/4 = 32."
+    },
+    {
+      "id": "ktmt-158",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 158. Giả sử thời gian kiểm tra cache là 2 ns, khi miss cần thêm 50 ns để lấy dữ liệu, tỷ lệ hit 90%. Thời gian truy cập trung bình là bao nhiêu?",
+      "options": {
+        "A": "7 ns",
+        "B": "5 ns",
+        "C": "52 ns",
+        "D": "4,5 ns"
+      },
+      "correct_answer": "A",
+      "explanation": "Chi phí kiểm tra 2 ns áp dụng cho mọi lượt. Miss thêm 50 ns với xác suất 10%, nên trung bình là 2 + 0,10 × 50 = 7 ns."
+    },
+    {
+      "id": "ktmt-159",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 159. Flash Memory trong bài giảng sử dụng phương thức nào để xóa nội dung đã lưu?",
+      "options": {
+        "A": "Xóa bằng điện",
+        "B": "Xóa bằng tia cực tím",
+        "C": "Xóa bằng cách ngắt nguồn cấp",
+        "D": "Xóa bằng từ trường như đĩa từ"
+      },
+      "correct_answer": "A",
+      "explanation": "Flash xóa nội dung bằng điện, thường theo khối xóa."
+    },
+    {
+      "id": "ktmt-160",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 160. Rotational latency của đĩa từ biểu thị khoảng thời gian nào?",
+      "options": {
+        "A": "Thời gian chờ sector quay đến vị trí đầu đọc",
+        "B": "Thời gian di chuyển đầu đọc đến track",
+        "C": "Thời gian làm tươi DRAM",
+        "D": "Thời gian ghi dữ liệu vào PC"
+      },
+      "correct_answer": "A",
+      "explanation": "Độ trễ quay là thời gian chờ sector đích quay đến dưới đầu đọc."
+    },
+    {
+      "id": "ktmt-161",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 161. Thành phần nào được dùng để đọc dữ liệu trên CD dựa vào phản xạ ánh sáng?",
+      "options": {
+        "A": "Laser và hệ thống thấu kính, cảm biến quang",
+        "B": "Đầu từ và tụ điện",
+        "C": "Bộ điều khiển ngắt PIC",
+        "D": "Mạch Flip-Flop và thanh ghi"
+      },
+      "correct_answer": "A",
+      "explanation": "Laser chiếu lên bề mặt đĩa, còn hệ thấu kính và cảm biến thu tín hiệu ánh sáng phản xạ."
+    },
+    {
+      "id": "ktmt-162",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 162. RAID 5 khắc phục nút thắt parity disk của RAID 4 bằng cách nào?",
+      "options": {
+        "A": "Loại bỏ toàn bộ parity",
+        "B": "Phân bố parity trên các đĩa",
+        "C": "Chỉ lưu parity trên một đĩa duy nhất",
+        "D": "Chỉ lưu parity trong thanh ghi CPU"
+      },
+      "correct_answer": "B",
+      "explanation": "RAID 5 phân bố các khối parity giữa các đĩa, giúp tránh dồn các lần ghi parity vào một đĩa riêng."
+    },
+    {
+      "id": "ktmt-163",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 163. Truy nhập liên kết định vị dữ liệu bằng phương thức nào?",
+      "options": {
+        "A": "Đọc mọi bản ghi theo thứ tự vật lý",
+        "B": "Quay đĩa đến đúng góc",
+        "C": "So sánh với một phần nội dung được lưu",
+        "D": "Chuyển địa chỉ sang CHS"
+      },
+      "correct_answer": "C",
+      "explanation": "Truy nhập liên kết tìm mục theo nội dung hoặc khóa lưu trong mục."
+    },
+    {
+      "id": "ktmt-164",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 164. Trong write-back, khối cache đã bị sửa đổi phải được ghi trả về bộ nhớ chính muộn nhất khi nào trong mô hình thay thế?",
+      "options": {
+        "A": "Khi khối đó bị thay thế",
+        "B": "Ngay sau mỗi lần ghi vào khối",
+        "C": "Chỉ khi xảy ra lỗi đọc đĩa",
+        "D": "Chỉ khi CPU khởi động lại"
+      },
+      "correct_answer": "A",
+      "explanation": "Một khối đã sửa phải được ghi về bộ nhớ trước khi dòng chứa khối đó được dùng để thay thế."
+    },
+    {
+      "id": "ktmt-165",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 165. EPROM được xóa bằng phương thức nào trước khi lập trình lại?",
+      "options": {
+        "A": "Sóng âm",
+        "B": "Tia cực tím",
+        "C": "Từ trường của đầu đọc đĩa",
+        "D": "Tín hiệu đồng hồ CPU"
+      },
+      "correct_answer": "B",
+      "explanation": "EPROM thông thường được chiếu tia cực tím qua cửa sổ trên vỏ chip để xóa nội dung."
+    },
+    {
+      "id": "ktmt-166",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 166. Loại RAM nào thường dùng để xây dựng cache trong mô hình bộ nhớ được giảng dạy?",
+      "options": {
+        "A": "PROM",
+        "B": "DRAM thông thường",
+        "C": "SRAM",
+        "D": "EPROM"
+      },
+      "correct_answer": "C",
+      "explanation": "SRAM có độ trễ thấp và không cần làm tươi, phù hợp để xây dựng cache."
+    },
+    {
+      "id": "ktmt-167",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 167. Địa chỉ theo byte dài 20 bit, cache 2-way có 64 set, mỗi line 16 byte. Trường Tag có bao nhiêu bit?",
+      "options": {
+        "A": "4",
+        "B": "10",
+        "C": "14",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "explanation": "Offset cần log₂16 = 4 bit, chỉ số set cần log₂64 = 6 bit. Tag còn 20 − 4 − 6 = 10 bit."
+    },
+    {
+      "id": "ktmt-168",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 168. Trong cache liên kết tập hợp 4-way, mỗi set chứa bao nhiêu line?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "4",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi way cung cấp một line trong mỗi set, nên cache 4-way có 4 line mỗi set."
+    },
+    {
+      "id": "ktmt-169",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 169. Nếu so sánh cùng thế hệ công nghệ, loại RAM nào thường rẻ hơn và có mật độ lưu trữ cao hơn?",
+      "options": {
+        "A": "SRAM",
+        "B": "PROM",
+        "C": "EPROM",
+        "D": "DRAM"
+      },
+      "correct_answer": "D",
+      "explanation": "Ô DRAM thường dùng một transistor và một tụ điện nên có mật độ cao và chi phí mỗi bit thấp hơn SRAM."
+    },
+    {
+      "id": "ktmt-170",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 170. Trong mô hình SAN của bài giảng, hệ thống tập tin được quản lý bởi thành phần nào?",
+      "options": {
+        "A": "Bộ điều khiển bus ISA",
+        "B": "Thiết bị NAS",
+        "C": "Máy chủ",
+        "D": "Bộ giải mã địa chỉ RAM"
+      },
+      "correct_answer": "C",
+      "explanation": "SAN cung cấp lưu trữ mức khối. Máy chủ dùng các khối đó để tổ chức và quản lý hệ thống tập tin."
+    },
+    {
+      "id": "ktmt-171",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 171. Một chương trình thực hiện 100 lần truy cập bộ nhớ, trong đó có 80 lần Cache Hit. Tỷ lệ Cache Hit là:",
+      "options": {
+        "A": "85%",
+        "B": "80%",
+        "C": "70%",
+        "D": "95%"
+      },
+      "correct_answer": "B",
+      "explanation": "Tỷ lệ hit là số lần hit chia tổng số lần truy cập: 80/100 = 80%."
+    },
+    {
+      "id": "ktmt-172",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 172. Cho thời gian truy cập trung bình 2 ms, tốc độ truyền 2 Mbit/s. Theo TN = TA + N/R, đọc 8000 bit cần bao lâu?",
+      "options": {
+        "A": "2 ms",
+        "B": "4 ms",
+        "C": "10 ms",
+        "D": "6 ms"
+      },
+      "correct_answer": "D",
+      "explanation": "Truyền 8.000 bit ở 2.000.000 bit/s mất 4 ms. Cộng 2 ms truy cập được 6 ms."
+    },
+    {
+      "id": "ktmt-173",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 173. Trong kỹ thuật ghi cảm ứng, dòng điện qua cuộn dây tạo ra tác động nào?",
+      "options": {
+        "A": "Tia cực tím xóa ROM",
+        "B": "Từ trường làm thay đổi hướng từ hóa",
+        "C": "Điện tích làm tươi tụ DRAM",
+        "D": "Ánh sáng laser tạo pit"
+      },
+      "correct_answer": "B",
+      "explanation": "Dòng điện qua cuộn dây tạo từ trường, làm đổi hướng từ hóa của vùng cần ghi trên đĩa."
+    },
+    {
+      "id": "ktmt-174",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 174. Chi phí phần cứng của ánh xạ liên kết toàn phần tăng vì thao tác nào?",
+      "options": {
+        "A": "So sánh tag của các dòng đồng thời",
+        "B": "Dịch bit trên thanh ghi đoạn",
+        "C": "Làm tươi tụ của mọi ô DRAM",
+        "D": "Tính địa chỉ CHS của đĩa từ"
+      },
+      "correct_answer": "A",
+      "explanation": "Khối có thể nằm ở bất kỳ dòng nào, nên tra cứu nhanh thường đòi hỏi so sánh song song các tag."
+    },
+    {
+      "id": "ktmt-175",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 175. Tín hiệu OE trên chip nhớ có vai trò gì?",
+      "options": {
+        "A": "Cho phép xuất dữ liệu khi đọc",
+        "B": "Cho phép ghi dữ liệu",
+        "C": "Điều khiển phép nhân",
+        "D": "Chọn chip thay cho CS"
+      },
+      "correct_answer": "A",
+      "explanation": "OE là Output Enable. Khi đọc chip, tín hiệu này cho phép chip đưa dữ liệu ra các chân đầu ra."
+    },
+    {
+      "id": "ktmt-176",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 176. Khi chỉ tăng độ dài từ nhớ bằng cách ghép chip, các chip cần nhận địa chỉ như thế nào?",
+      "options": {
+        "A": "Nối nối tiếp các chân dữ liệu làm địa chỉ",
+        "B": "Không nối đường địa chỉ",
+        "C": "Dùng chung các đường địa chỉ",
+        "D": "Mỗi chip có một không gian địa chỉ hoàn toàn khác nhau"
+      },
+      "correct_answer": "C",
+      "explanation": "Các chip nhận chung địa chỉ để cung cấp những nhóm bit khác nhau của cùng một từ nhớ."
+    },
+    {
+      "id": "ktmt-177",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 177. FIFO lựa chọn thay khối nào khi cần thay thế?",
+      "options": {
+        "A": "Khối có tag lớn nhất",
+        "B": "Khối vừa được truy cập gần nhất",
+        "C": "Khối có số lần truy cập lớn nhất",
+        "D": "Khối được đưa vào sớm nhất trong phạm vi xét"
+      },
+      "correct_answer": "D",
+      "explanation": "FIFO chọn khối vào sớm nhất trong tập hoặc phạm vi đang xét, theo thứ tự nạp."
+    },
+    {
+      "id": "ktmt-178",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 178. Enhanced DRAM được mô tả là DRAM kết hợp thêm thành phần nào?",
+      "options": {
+        "A": "Một phần nhỏ SRAM",
+        "B": "Một cuộn băng từ",
+        "C": "Một bộ điều khiển RAID 5",
+        "D": "Một ổ đĩa quang"
+      },
+      "correct_answer": "A",
+      "explanation": "Enhanced DRAM theo mô tả của đề bổ sung một vùng SRAM nhỏ làm bộ đệm nhanh cho DRAM."
+    },
+    {
+      "id": "ktmt-179",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 179. Flash disk thuộc loại công nghệ lưu trữ nào?",
+      "options": {
+        "A": "Băng từ cuộn",
+        "B": "Đĩa quang đọc bằng laser",
+        "C": "Bộ nhớ bán dẫn Flash",
+        "D": "Đĩa từ quay"
+      },
+      "correct_answer": "C",
+      "explanation": "Flash disk lưu dữ liệu trong bộ nhớ bán dẫn Flash, có thể giữ dữ liệu khi mất nguồn."
+    },
+    {
+      "id": "ktmt-180",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 180. Khi đi từ mức trên xuống mức dưới trong hệ thống phân cấp bộ nhớ, dung lượng thường thay đổi thế nào?",
+      "options": {
+        "A": "Giảm",
+        "B": "Luôn giữ nguyên",
+        "C": "Tăng",
+        "D": "Luôn bằng 0"
+      },
+      "correct_answer": "C",
+      "explanation": "Các tầng thấp thường có chi phí mỗi bit thấp hơn nên có thể bố trí dung lượng lớn hơn."
+    },
+    {
+      "id": "ktmt-181",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 181. Seek time của ổ đĩa từ biểu thị khoảng thời gian nào?",
+      "options": {
+        "A": "Thời gian truyền một bit trên bus CPU",
+        "B": "Thời gian đợi sector quay đến đầu đọc",
+        "C": "Thời gian di chuyển đầu đọc đến track cần truy cập",
+        "D": "Thời gian xóa cache"
+      },
+      "correct_answer": "C",
+      "explanation": "Seek time là thời gian đầu đọc/ghi di chuyển đến track đích."
+    },
+    {
+      "id": "ktmt-182",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 182. Bề mặt đĩa từ có lớp phủ gì để lưu dữ liệu?",
+      "options": {
+        "A": "Lớp giấy cách điện",
+        "B": "Mực in",
+        "C": "Tinh thể lỏng",
+        "D": "Vật liệu có khả năng từ hóa"
+      },
+      "correct_answer": "D",
+      "explanation": "Lớp phủ có thể từ hóa cho phép lưu bit qua trạng thái từ của những vùng trên bề mặt."
+    },
+    {
+      "id": "ktmt-183",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 183. Trong phương pháp truy nhập trực tiếp của đĩa từ, sau khi đến vùng gần vị trí đích còn phải thực hiện gì?",
+      "options": {
+        "A": "Tìm đến vị trí dữ liệu hoặc chờ đĩa quay",
+        "B": "So sánh đồng thời mọi tag cache",
+        "C": "Chỉ kiểm tra thanh ghi cờ",
+        "D": "Đọc toàn bộ RAM"
+      },
+      "correct_answer": "A",
+      "explanation": "Truy nhập trực tiếp đưa đầu đọc đến vùng đích. Sau đó còn phải định vị chính xác dữ liệu, chẳng hạn chờ sector quay tới."
+    },
+    {
+      "id": "ktmt-184",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 184. Đối với cache liên kết tập hợp đã đầy ở set cần nạp, tại sao cần chính sách thay thế?",
+      "options": {
+        "A": "Để thay đổi cơ số của địa chỉ",
+        "B": "Để chọn line bị thay thế trong set",
+        "C": "Để xác định tần số CPU",
+        "D": "Để chọn dung lượng bộ nhớ chính"
+      },
+      "correct_answer": "B",
+      "explanation": "Khi mọi line trong set đã bận, chính sách thay thế chọn line bị đẩy ra để nạp khối mới."
+    },
+    {
+      "id": "ktmt-185",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 185. Một bộ nhớ truy cập ngẫu nhiên có chu kỳ nhớ 20 ns. Theo công thức trong bài giảng, tốc độ tối đa lý tưởng là bao nhiêu lần truyền mỗi giây?",
+      "options": {
+        "A": "50 triệu",
+        "B": "100 triệu",
+        "C": "5 triệu",
+        "D": "20 triệu"
+      },
+      "correct_answer": "A",
+      "explanation": "Nếu mỗi chu kỳ nhớ truyền một lần, tốc độ lý tưởng là 1/(20 × 10⁻⁹ s) = 50 triệu lần/s."
+    },
+    {
+      "id": "ktmt-186",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 186. Thành phần nào sau đây thường có tốc độ truy cập nhanh nhất?",
+      "options": {
+        "A": "Thanh ghi CPU",
+        "B": "Bộ nhớ cache L2.",
+        "C": "Bộ nhớ Flash.",
+        "D": "Băng từ."
+      },
+      "correct_answer": "A",
+      "explanation": "Thanh ghi nằm ngay trong CPU và cung cấp dữ liệu trực tiếp cho các đơn vị thực thi, nên thường nhanh nhất trong các lựa chọn."
+    },
+    {
+      "id": "ktmt-187",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 187. DRAM cần mạch làm tươi vì sao?",
+      "options": {
+        "A": "Trạng thái mạch flip-flop cần được đảo định kỳ",
+        "B": "Nội dung chip bị xóa mỗi lần chọn địa chỉ",
+        "C": "Các bit được lưu bằng từ tính cần tái từ hóa",
+        "D": "Điện tích trên tụ lưu bit suy giảm theo thời gian"
+      },
+      "correct_answer": "D",
+      "explanation": "Điện tích của tụ trong ô DRAM bị rò theo thời gian, nên phải làm tươi định kỳ."
+    },
+    {
+      "id": "ktmt-188",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 188. Địa chỉ theo byte dài 24 bit, cache ánh xạ trực tiếp có 256 line, mỗi line 16 byte. Trường Tag dài bao nhiêu bit?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "12",
+        "D": "16"
+      },
+      "correct_answer": "C",
+      "explanation": "Chỉ số dòng dùng log₂256 = 8 bit, offset dùng log₂16 = 4 bit. Tag có 24 − 8 − 4 = 12 bit."
+    },
+    {
+      "id": "ktmt-189",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 189. Chip nhớ có 12 đường địa chỉ và 16 đường dữ liệu, mỗi địa chỉ ứng với một từ. Dung lượng là bao nhiêu?",
+      "options": {
+        "A": "4 KiB",
+        "B": "32 KiB",
+        "C": "16 KiB",
+        "D": "8 KiB"
+      },
+      "correct_answer": "D",
+      "explanation": "Có 2¹² = 4.096 địa chỉ và mỗi địa chỉ chứa 16 bit = 2 byte. Tổng là 8.192 byte = 8 KiB."
+    },
+    {
+      "id": "ktmt-190",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 190. LRU thay thế khối nào?",
+      "options": {
+        "A": "Khối được đưa vào gần nhất",
+        "B": "Khối có chỉ số dòng lớn nhất",
+        "C": "Khối lâu nhất chưa được sử dụng",
+        "D": "Khối có số lần truy cập nhiều nhất"
+      },
+      "correct_answer": "C",
+      "explanation": "LRU chọn khối có lần truy cập gần nhất xảy ra lâu nhất so với các khối còn lại."
+    },
+    {
+      "id": "ktmt-191",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 191. Bộ giải mã 2 sang 4 có bao nhiêu đầu ra chọn?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "2"
+      },
+      "correct_answer": "A",
+      "explanation": "Hai bit đầu vào tạo 2² = 4 tổ hợp, tương ứng 4 đầu ra chọn."
+    },
+    {
+      "id": "ktmt-192",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 192. Loại RAM nào thường được dùng làm bộ nhớ chính?",
+      "options": {
+        "A": "Flash ROM",
+        "B": "DRAM",
+        "C": "PROM",
+        "D": "EPROM"
+      },
+      "correct_answer": "B",
+      "explanation": "DRAM có mật độ cao và chi phí mỗi bit thấp, phù hợp cho dung lượng lớn của bộ nhớ chính."
+    },
+    {
+      "id": "ktmt-193",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 193. Đặc điểm nào sau đây được nêu về RAM trong bài giảng?",
+      "options": {
+        "A": "Là bộ nhớ đọc–ghi, khả biến và lưu trữ thông tin tạm thời",
+        "B": "Là bộ nhớ bán dẫn lập trình một lần sau khi sản xuất.",
+        "C": "Là bộ nhớ bán dẫn ghi lại sau khi xóa bằng tia cực tím.",
+        "D": "Là bộ nhớ bán dẫn có thể lưu nội dung không cần nguồn điện."
+      },
+      "correct_answer": "A",
+      "explanation": "RAM trong mô hình bài giảng là bộ nhớ đọc–ghi dùng để lưu tạm dữ liệu, thường mất nội dung khi tắt nguồn."
+    },
+    {
+      "id": "ktmt-194",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 194. Tín hiệu WE trên chip nhớ liên quan đến thao tác nào?",
+      "options": {
+        "A": "Chọn sector đĩa",
+        "B": "Ghi dữ liệu",
+        "C": "Định thời ngắt CPU",
+        "D": "Đọc dữ liệu"
+      },
+      "correct_answer": "B",
+      "explanation": "WE là Write Enable, tín hiệu cho phép ghi dữ liệu."
+    },
+    {
+      "id": "ktmt-195",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 195. Loại thông tin nào được nêu là thường lưu trong ROM?",
+      "options": {
+        "A": "Mọi nội dung đang nhập từ bàn phím",
+        "B": "Tất cả kết quả trung gian của ALU",
+        "C": "Chương trình điều khiển hệ thống như BIOS",
+        "D": "Tất cả các gói tin đang truyền"
+      },
+      "correct_answer": "C",
+      "explanation": "ROM và các bộ nhớ không mất dữ liệu tương tự thường giữ firmware khởi động như BIOS."
+    },
+    {
+      "id": "ktmt-196",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 196. Trong ánh xạ liên kết toàn phần, một khối bộ nhớ chính có thể đặt ở đâu?",
+      "options": {
+        "A": "Chỉ một tập cố định có hai dòng",
+        "B": "Chỉ dòng đầu tiên của cache",
+        "C": "Chỉ dòng có chỉ số bằng số khối modulo số dòng",
+        "D": "Bất kỳ dòng cache nào"
+      },
+      "correct_answer": "D",
+      "explanation": "Ánh xạ liên kết toàn phần cho phép đặt mỗi khối bộ nhớ chính vào bất kỳ dòng cache nào."
+    },
+    {
+      "id": "ktmt-197",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 197. RAID 1 sử dụng kỹ thuật nào để bảo vệ dữ liệu?",
+      "options": {
+        "A": "Ghi một bản parity trên đĩa chuyên dụng.",
+        "B": "Dùng mã Hamming trên nhiều đĩa.",
+        "C": "Phân dải kết hợp parity phân tán.",
+        "D": "Sao chép dữ liệu giữa các đĩa (Mirroring)"
+      },
+      "correct_answer": "D",
+      "explanation": "RAID 1 lưu bản sao dữ liệu trên các đĩa, cho phép đọc bản còn lại khi một đĩa hỏng."
+    },
+    {
+      "id": "ktmt-198",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 198. Cần bao nhiêu chip 2K × 8 bit để tạo mô-đun 8K × 8 bit?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "16",
+        "D": "4"
+      },
+      "correct_answer": "D",
+      "explanation": "Mỗi chip có 2K từ 8 bit. Cần 8K/2K = 4 chip để tăng số từ và giữ độ rộng 8 bit."
+    },
+    {
+      "id": "ktmt-199",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 199. Cache đánh địa chỉ theo byte, mỗi line có 32 byte. Trường Byte (offset) trong địa chỉ cần bao nhiêu bit?",
+      "options": {
+        "A": "32",
+        "B": "5",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "explanation": "Cần 5 bit để chọn một trong 32 byte của dòng vì 2⁵ = 32."
+    },
+    {
+      "id": "ktmt-200",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 200. Đặc điểm lý tưởng của thời gian truy nhập ngẫu nhiên là gì?",
+      "options": {
+        "A": "Không phụ thuộc vào vị trí đích hay vị trí truy nhập trước",
+        "B": "Tăng tỷ lệ với địa chỉ của ô nhớ",
+        "C": "Luôn cần đọc tất cả ô trước đó",
+        "D": "Chỉ phụ thuộc vào thứ tự sector trên đĩa"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong mô hình lý tưởng, mọi vị trí truy cập ngẫu nhiên có cùng độ trễ, bất kể vị trí vừa truy cập."
+    },
+    {
+      "id": "ktmt-201",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 201. Giả sử một track có 120 sector dữ liệu, mỗi sector 512 byte. Dung lượng dữ liệu của track là bao nhiêu?",
+      "options": {
+        "A": "30 KiB",
+        "B": "512 KiB",
+        "C": "60 KiB",
+        "D": "120 KiB"
+      },
+      "correct_answer": "C",
+      "explanation": "Dung lượng là 120 × 512 = 61.440 byte. Chia cho 1.024 được 60 KiB."
+    },
+    {
+      "id": "ktmt-202",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 202. NAS xác định dữ liệu theo đơn vị nào trong so sánh với SAN ở bài giảng?",
+      "options": {
+        "A": "Địa chỉ khối logic trên đĩa",
+        "B": "Địa chỉ cylinder, head và sector",
+        "C": "Tên file và độ lệch byte",
+        "D": "Địa chỉ byte vật lý của mô-đun RAM"
+      },
+      "correct_answer": "C",
+      "explanation": "NAS cung cấp truy cập ở mức tệp. File được nhận diện bằng tên hoặc đường dẫn, còn độ lệch chỉ vị trí dữ liệu trong file."
+    },
+    {
+      "id": "ktmt-203",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 203. Write-through cập nhật dữ liệu tại đâu khi ghi trúng cache?",
+      "options": {
+        "A": "Chỉ cache",
+        "B": "Chỉ bộ nhớ ngoài",
+        "C": "Cả cache và bộ nhớ chính",
+        "D": "Chỉ thanh ghi PC"
+      },
+      "correct_answer": "C",
+      "explanation": "Với write-through, lần ghi trúng cache cập nhật dòng cache và gửi cùng thay đổi xuống bộ nhớ chính."
+    },
+    {
+      "id": "ktmt-204",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 204. Mục đích chính của bộ nhớ cache là gì?",
+      "options": {
+        "A": "Giảm thời gian truy cập trung bình của bộ nhớ ngoài qua mạng.",
+        "B": "Tăng số bit trong mỗi từ nhớ của DRAM.",
+        "C": "Giảm thời gian truy cập dữ liệu trung bình của CPU",
+        "D": "Tăng dung lượng vật lý của bộ nhớ chính."
+      },
+      "correct_answer": "C",
+      "explanation": "Cache giữ bản sao dữ liệu thường dùng ở mức nhanh hơn, giúp giảm thời gian truy cập trung bình của CPU."
+    },
+    {
+      "id": "ktmt-205",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 205. Cache liên kết tập hợp có 8 set đánh số 0–7. Theo công thức số khối modulo số set, khối 29 thuộc set nào?",
+      "options": {
+        "A": "3",
+        "B": "7",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "explanation": "Chỉ số set là 29 mod 8 = 5."
+    },
+    {
+      "id": "ktmt-206",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 206. PROM thông thường cho phép lập trình nội dung bao nhiêu lần?",
+      "options": {
+        "A": "Hai lần cố định",
+        "B": "Một lần",
+        "C": "Không giới hạn số lần",
+        "D": "Không lần nào"
+      },
+      "correct_answer": "B",
+      "explanation": "PROM thông thường là bộ nhớ lập trình một lần."
+    },
+    {
+      "id": "ktmt-207",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 207. Sector được tổ chức như thế nào trên đĩa từ?",
+      "options": {
+        "A": "Một track được chia thành nhiều sector",
+        "B": "Một platter chỉ có một sector",
+        "C": "Một cylinder gồm đúng một sector",
+        "D": "Một sector gồm nhiều platter"
+      },
+      "correct_answer": "A",
+      "explanation": "Track là rãnh tròn trên bề mặt đĩa và được chia thành nhiều sector."
+    },
+    {
+      "id": "ktmt-208",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 208. Băng từ là ví dụ điển hình của phương pháp truy nhập nào?",
+      "options": {
+        "A": "Liên kết",
+        "B": "Tuần tự",
+        "C": "Trực tiếp theo địa chỉ byte",
+        "D": "Ngẫu nhiên"
+      },
+      "correct_answer": "B",
+      "explanation": "Băng từ đi qua đầu đọc theo thứ tự dọc theo băng, nên truy nhập điển hình là tuần tự."
+    },
+    {
+      "id": "ktmt-209",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 209. Điểm đặc trưng của SDRAM được nêu trong bài giảng là gì?",
+      "options": {
+        "A": "Xóa bằng tia cực tím",
+        "B": "Lưu bit bằng đĩa quay",
+        "C": "Hoạt động đồng bộ với xung nhịp",
+        "D": "Chỉ có thể lập trình một lần"
+      },
+      "correct_answer": "C",
+      "explanation": "SDRAM đồng bộ lệnh và truyền dữ liệu với xung nhịp của giao diện bộ nhớ."
+    },
+    {
+      "id": "ktmt-210",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 210. SRAM lưu bit theo nguyên lý nào trong bài giảng?",
+      "options": {
+        "A": "Mạch Flip-Flop",
+        "B": "Các pit trên đĩa quang",
+        "C": "Điện tích trên tụ cần làm tươi",
+        "D": "Lớp vật liệu từ trên platter"
+      },
+      "correct_answer": "A",
+      "explanation": "Mạch hai trạng thái ổn định kiểu flip-flop giữ bit của SRAM trong khi còn cấp nguồn."
+    },
+    {
+      "id": "ktmt-211",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 211. Thành phần nào quản lý logic bộ nhớ chính theo bài giảng?",
+      "options": {
+        "A": "Bus dữ liệu tự quản lý",
+        "B": "Hệ điều hành",
+        "C": "Thiết bị bàn phím",
+        "D": "Đầu đọc quang"
+      },
+      "correct_answer": "B",
+      "explanation": "Hệ điều hành quản lý việc cấp phát, thu hồi và bảo vệ vùng nhớ. Phần cứng hỗ trợ các thao tác như dịch địa chỉ."
+    },
+    {
+      "id": "ktmt-212",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 212. EEPROM được xóa bằng phương thức nào?",
+      "options": {
+        "A": "Cơ học",
+        "B": "Nhiệt từ ma sát đĩa",
+        "C": "Tia cực tím",
+        "D": "Điện"
+      },
+      "correct_answer": "D",
+      "explanation": "EEPROM là bộ nhớ có thể xóa và lập trình lại bằng điện."
+    },
+    {
+      "id": "ktmt-213",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 213. Hiện tượng Cache Hit xảy ra khi nào?",
+      "options": {
+        "A": "Dòng được chọn có bit hợp lệ bằng 0.",
+        "B": "Tag không khớp với khối mà CPU yêu cầu.",
+        "C": "Khối vừa được đưa ra khỏi cache và chưa được nạp lại.",
+        "D": "Dữ liệu cần truy cập có trong cache"
+      },
+      "correct_answer": "D",
+      "explanation": "Cache hit xảy ra khi cache đã có khối hợp lệ mang tag khớp với địa chỉ yêu cầu."
+    },
+    {
+      "id": "ktmt-214",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 214. Tín hiệu CS trên chip nhớ dùng làm gì?",
+      "options": {
+        "A": "Cho phép xuất dữ liệu",
+        "B": "Chọn chip nhớ hoạt động",
+        "C": "Cho phép ghi dữ liệu",
+        "D": "Xác định dấu của toán hạng"
+      },
+      "correct_answer": "B",
+      "explanation": "CS là Chip Select, dùng để kích hoạt đúng chip nhớ trong số các chip cùng kết nối."
+    },
+    {
+      "id": "ktmt-215",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 215. Hai đại lượng nào xác định dung lượng bộ nhớ tính theo số bit?",
+      "options": {
+        "A": "Số từ nhớ và thời gian truy cập",
+        "B": "Số từ nhớ và độ dài mỗi từ nhớ",
+        "C": "Độ dài từ nhớ và tốc độ truyền",
+        "D": "Số cổng I/O và số lần truyền"
+      },
+      "correct_answer": "B",
+      "explanation": "Dung lượng bit bằng số từ nhớ nhân số bit trong mỗi từ nhớ."
+    },
+    {
+      "id": "ktmt-216",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 216. Cần bao nhiêu chip 2K × 4 bit để tạo mô-đun 2K × 16 bit?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "16",
+        "D": "4"
+      },
+      "correct_answer": "D",
+      "explanation": "Giữ nguyên 2K địa chỉ và ghép song song 16/4 = 4 chip để mỗi địa chỉ có 16 bit."
+    },
+    {
+      "id": "ktmt-217",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 217. Khi truy cập cache bị miss trong mô hình đọc ở bài giảng, đơn vị nào được lấy từ bộ nhớ chính vào cache?",
+      "options": {
+        "A": "Chỉ địa chỉ vật lý, không có dữ liệu",
+        "B": "Toàn bộ bộ nhớ chính",
+        "C": "Khối nhớ chứa dữ liệu yêu cầu",
+        "D": "Toàn bộ chương trình đang chạy"
+      },
+      "correct_answer": "C",
+      "explanation": "Một lần đọc miss thường nạp cả khối chứa địa chỉ cần đọc để khai thác tính cục bộ không gian."
+    },
+    {
+      "id": "ktmt-218",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 218. LFU dựa vào tiêu chí nào để chọn khối thay thế?",
+      "options": {
+        "A": "Số lần truy cập ít nhất",
+        "B": "Số bit 1 của dữ liệu nhiều nhất",
+        "C": "Thời điểm nạp gần nhất",
+        "D": "Địa chỉ vật lý lớn nhất"
+      },
+      "correct_answer": "A",
+      "explanation": "LFU là Least Frequently Used, chọn khối có bộ đếm số lần truy cập thấp nhất."
+    },
+    {
+      "id": "ktmt-219",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 219. Một bộ nhớ cache có 16 dòng (đánh số 0 đến 15). Theo ánh xạ trực tiếp, khối số 35 của bộ nhớ chính được ánh xạ vào dòng cache nào?",
+      "options": {
+        "A": "Dòng 0",
+        "B": "Dòng 3",
+        "C": "Dòng 11",
+        "D": "Dòng 7"
+      },
+      "correct_answer": "B",
+      "explanation": "Ánh xạ trực tiếp lấy số khối modulo số dòng. 35 mod 16 = 3."
+    },
+    {
+      "id": "ktmt-220",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "hard",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 220. Cần bao nhiêu chip 1K × 4 bit để tạo mô-đun 4K × 16 bit?",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "32",
+        "D": "4"
+      },
+      "correct_answer": "A",
+      "explanation": "Cần 4 nhóm để tăng từ 1K lên 4K từ và 4 chip mỗi nhóm để tăng độ rộng từ 4 lên 16 bit, tổng là 16 chip."
+    },
+    {
+      "id": "ktmt-221",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 221. RAID 6 bổ sung gì so với RAID 5?",
+      "options": {
+        "A": "Thêm một bản sao đầy đủ của mọi đĩa",
+        "B": "Thay parity phân tán bằng đĩa parity duy nhất",
+        "C": "Bỏ toàn bộ parity để tăng dung lượng",
+        "D": "Một parity độc lập thứ hai"
+      },
+      "correct_answer": "D",
+      "explanation": "RAID 6 bổ sung parity độc lập thứ hai, nhờ đó chịu được lỗi đồng thời của hai đĩa."
+    },
+    {
+      "id": "ktmt-222",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 222. RAID 0 có tính chất nào về phần dung lượng dư thừa để phục hồi dữ liệu?",
+      "options": {
+        "A": "Luôn có bản sao toàn bộ dữ liệu",
+        "B": "Có hai parity riêng biệt",
+        "C": "Có một đĩa parity chuyên dụng",
+        "D": "Không có dung lượng dư thừa"
+      },
+      "correct_answer": "D",
+      "explanation": "RAID 0 chỉ phân dải dữ liệu qua các đĩa và không dành dung lượng cho bản sao hay parity."
+    },
+    {
+      "id": "ktmt-223",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 223. Trường Tag trong một dòng cache dùng để nhận diện điều gì?",
+      "options": {
+        "A": "Khối bộ nhớ chính đang được chứa trong dòng",
+        "B": "Tần số truy cập bộ nhớ ngoài",
+        "C": "Độ rộng bus dữ liệu",
+        "D": "Số thứ tự của thanh ghi CPU"
+      },
+      "correct_answer": "A",
+      "explanation": "Tag phân biệt các khối bộ nhớ chính có thể nằm trong cùng dòng hoặc set cache."
+    },
+    {
+      "id": "ktmt-224",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 224. Trong phương pháp ánh xạ trực tiếp (Direct Mapping), một khối dữ liệu từ bộ nhớ chính có thể ánh xạ vào:",
+      "options": {
+        "A": "Một dòng được chọn ngẫu nhiên sau mỗi lần nạp.",
+        "B": "Một dòng được chọn theo thuật toán LRU trên toàn cache.",
+        "C": "Một dòng cache xác định",
+        "D": "Một dòng phụ thuộc vào giá trị dữ liệu của khối."
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi số khối quy về một dòng cố định, thường theo công thức số khối modulo số dòng cache."
+    },
+    {
+      "id": "ktmt-225",
+      "topic": "Chương 3. Bộ nhớ máy tính",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 225. Một bộ nhớ cache có dung lượng dữ liệu 8 KB, kích thước mỗi dòng cache là 64 byte. Số dòng cache là:",
+      "options": {
+        "A": "96 dòng",
+        "B": "32 dòng",
+        "C": "128 dòng",
+        "D": "1024 dòng"
+      },
+      "correct_answer": "C",
+      "explanation": "Theo quy ước dung lượng cache của đề, 8 KB = 8.192 byte. Số dòng là 8.192/64 = 128."
+    },
+    {
+      "id": "ktmt-226",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 226. Độ rộng của bus dữ liệu được xác định theo đại lượng nào?",
+      "options": {
+        "A": "Số đường dây có thể truyền bit đồng thời",
+        "B": "Tần số truyền dữ liệu của bus",
+        "C": "Số mô-đun cùng được nối vào bus",
+        "D": "Số giao dịch bus trong một giây"
+      },
+      "correct_answer": "A",
+      "explanation": "Độ rộng bus dữ liệu là số bit có thể truyền song song mỗi lần, tương ứng số đường dữ liệu."
+    },
+    {
+      "id": "ktmt-227",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 227. Khi ghép nối thiết bị nối tiếp với hệ thống dữ liệu song song, thành phần nào cần thiết?",
+      "options": {
+        "A": "Bộ giải mã địa chỉ cổng",
+        "B": "Bộ phân xử bus",
+        "C": "Bộ chuyển đổi song song–nối tiếp hoặc ngược lại",
+        "D": "Bộ điều khiển ngắt"
+      },
+      "correct_answer": "C",
+      "explanation": "Cần mạch chuyển đổi giữa dãy bit truyền lần lượt và nhóm bit truyền song song, tùy hướng truyền."
+    },
+    {
+      "id": "ktmt-228",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 228. DMA (Direct Memory Access) cho phép thực hiện hoạt động nào sau đây?",
+      "options": {
+        "A": "Mô-đun DMA truyền dữ liệu giữa thiết bị vào-ra và bộ nhớ chính mà không cần CPU trực tiếp chuyển từng đơn vị dữ liệu",
+        "B": "CPU chuyển từng khối qua thanh ghi đa năng rồi mới đến mô-đun I/O.",
+        "C": "DMAC chuyển lệnh máy từ IR vào đơn vị điều khiển.",
+        "D": "DMAC chỉ quản lý thứ tự ngắt mà không trao đổi dữ liệu."
+      },
+      "correct_answer": "A",
+      "explanation": "CPU thiết lập giao dịch, sau đó bộ điều khiển DMA chuyển dữ liệu giữa I/O và bộ nhớ mà CPU không phải chép từng đơn vị."
+    },
+    {
+      "id": "ktmt-229",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 229. Màn hình LCD điều chỉnh ánh sáng thông qua đặc tính nào của tinh thể lỏng?",
+      "options": {
+        "A": "Tạo từ trường để quay platter",
+        "B": "Thay đổi tính phân cực của ánh sáng",
+        "C": "Phun mực vào giấy",
+        "D": "Phát tia điện tử trực tiếp vào lớp huỳnh quang"
+      },
+      "correct_answer": "B",
+      "explanation": "Điện áp làm đổi hướng sắp xếp của tinh thể lỏng, điều chỉnh trạng thái phân cực và lượng ánh sáng qua các bộ lọc."
+    },
+    {
+      "id": "ktmt-230",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 230. Bộ xử lý vào-ra chuyên dụng khác DMAC đơn giản ở khả năng nào được nêu?",
+      "options": {
+        "A": "Hoạt động theo chương trình riêng",
+        "B": "Không thực hiện bất kỳ điều khiển nào",
+        "C": "Chỉ lưu một bit điều khiển",
+        "D": "Không thể giao tiếp bộ nhớ"
+      },
+      "correct_answer": "A",
+      "explanation": "Bộ xử lý I/O có thể thực hiện chương trình riêng để điều phối các tác vụ vào-ra."
+    },
+    {
+      "id": "ktmt-231",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 231. Khối logic điều khiển của thiết bị ngoại vi đáp ứng yêu cầu từ thành phần nào?",
+      "options": {
+        "A": "Thiết bị lưu trữ ngoài độc lập với mô-đun I/O",
+        "B": "Mô-đun vào-ra",
+        "C": "Bộ đếm chương trình của CPU trực tiếp",
+        "D": "Bộ nhớ cache trực tiếp"
+      },
+      "correct_answer": "B",
+      "explanation": "Mô-đun I/O gửi lệnh điều khiển, còn logic trên thiết bị diễn giải lệnh và thực hiện thao tác tương ứng."
+    },
+    {
+      "id": "ktmt-232",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 232. Phân xử bus phân tán khác phân xử tập trung ở điểm nào?",
+      "options": {
+        "A": "Logic phân xử được bố trí trên các mô-đun",
+        "B": "Không có logic kiểm soát quyền bus",
+        "C": "Chỉ cho phép bộ nhớ làm chủ bus",
+        "D": "Chỉ có một trọng tài duy nhất xử lý mọi yêu cầu"
+      },
+      "correct_answer": "A",
+      "explanation": "Các mô-đun tham gia phân xử bằng logic được phân bố trên nhiều mô-đun, cùng xác định bên được dùng bus."
+    },
+    {
+      "id": "ktmt-233",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 233. Bus địa chỉ (Address Bus) có chức năng chính là gì?",
+      "options": {
+        "A": "Truyền tín hiệu cấp quyền điều khiển bus.",
+        "B": "Truyền mã lệnh và toán hạng trong chu kỳ đọc.",
+        "C": "Truyền địa chỉ xác định ô nhớ hoặc cổng vào-ra",
+        "D": "Truyền tín hiệu yêu cầu ghi bộ nhớ."
+      },
+      "correct_answer": "C",
+      "explanation": "Bus địa chỉ xác định ô nhớ hoặc cổng I/O là đối tượng của giao dịch."
+    },
+    {
+      "id": "ktmt-234",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "hard",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 234. Đĩa có 4 head và 32 sector/track, C và H từ 0, S từ 1. LBA = 70 tương ứng CHS nào?",
+      "options": {
+        "A": "(0, 2, 7)",
+        "B": "(0, 3, 7)",
+        "C": "(1, 2, 7)",
+        "D": "(0, 2, 6)"
+      },
+      "correct_answer": "A",
+      "explanation": "Mỗi cylinder có 4 × 32 = 128 sector. LBA 70 cho C = 0, H = 70 chia nguyên cho 32 = 2, S = (70 mod 32) + 1 = 7."
+    },
+    {
+      "id": "ktmt-235",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 235. Card mạng NIC thuộc nhóm thiết bị ngoại vi nào?",
+      "options": {
+        "A": "Thiết bị chỉ thực hiện số học",
+        "B": "Thiết bị truyền thông",
+        "C": "Thiết bị lưu trữ quang",
+        "D": "Thiết bị giao tiếp người–máy dùng để in"
+      },
+      "correct_answer": "B",
+      "explanation": "NIC nối máy tính với mạng để gửi và nhận dữ liệu, nên là thiết bị truyền thông."
+    },
+    {
+      "id": "ktmt-236",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 236. So với truyền nối tiếp một bit mỗi lần, truyền song song cần gì để truyền nhiều bit đồng thời?",
+      "options": {
+        "A": "Nhiều chu kỳ trên cùng một đường dữ liệu duy nhất",
+        "B": "Chỉ một đường dữ liệu và một đường clock",
+        "C": "Nhiều đường dữ liệu song song",
+        "D": "Một đường truyền dùng chung cho từng bit theo thứ tự"
+      },
+      "correct_answer": "C",
+      "explanation": "Muốn gửi nhiều bit cùng thời điểm, truyền song song dùng nhiều đường dữ liệu song song."
+    },
+    {
+      "id": "ktmt-237",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 237. Bộ đệm của thiết bị ngoại vi có vai trò gì?",
+      "options": {
+        "A": "Lưu cấu hình cố định của thiết bị",
+        "B": "Lưu địa chỉ cổng I/O thay cho thanh ghi địa chỉ",
+        "C": "Giữ tạm dữ liệu khi trao đổi với mô-đun vào-ra",
+        "D": "Lưu mã điều khiển thay cho khối logic điều khiển"
+      },
+      "correct_answer": "C",
+      "explanation": "Bộ đệm giữ dữ liệu tạm thời, giúp bù chênh lệch tốc độ giữa thiết bị và mô-đun I/O."
+    },
+    {
+      "id": "ktmt-238",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 238. Theo bài giảng, thành phần nào mở rộng số lượng thiết bị có thể kết nối qua USB?",
+      "options": {
+        "A": "Bộ nhớ ROM",
+        "B": "Bộ giải mã BCD",
+        "C": "USB Hub",
+        "D": "Thanh ghi SP"
+      },
+      "correct_answer": "C",
+      "explanation": "USB hub tạo thêm các cổng USB hạ lưu từ một kết nối USB phía máy chủ."
+    },
+    {
+      "id": "ktmt-239",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 239. EISA theo bài giảng sử dụng bao nhiêu bit dữ liệu?",
+      "options": {
+        "A": "128",
+        "B": "32",
+        "C": "8",
+        "D": "16"
+      },
+      "correct_answer": "B",
+      "explanation": "EISA mở rộng bus ISA với đường dữ liệu rộng 32 bit."
+    },
+    {
+      "id": "ktmt-240",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 240. Khi bộ đếm dữ liệu của DMAC bằng 0, trong mô hình hoạt động DMA ở bài giảng, DMAC làm gì?",
+      "options": {
+        "A": "Gửi ngắt báo kết thúc cho CPU",
+        "B": "Tự chuyển sang ghi ROM",
+        "C": "Xóa tất cả dữ liệu vừa truyền",
+        "D": "Khởi động lại CPU"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong mô hình đếm số đơn vị còn lại của đề, bộ đếm về 0 khi truyền xong và DMAC gửi ngắt báo CPU."
+    },
+    {
+      "id": "ktmt-241",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 241. Với PCI 32 bit, xung 33 MHz, giả sử mỗi chu kỳ truyền đủ 32 bit và không có overhead. Băng thông lý tưởng là bao nhiêu?",
+      "options": {
+        "A": "33 MB/s",
+        "B": "132 MB/s",
+        "C": "66 MB/s",
+        "D": "264 MB/s"
+      },
+      "correct_answer": "B",
+      "explanation": "32 bit = 4 byte mỗi chu kỳ. Băng thông lý tưởng là 33 triệu × 4 = 132 MB/s."
+    },
+    {
+      "id": "ktmt-242",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 242. Tín hiệu Bus Request (BRQ) được dùng để làm gì?",
+      "options": {
+        "A": "Xác nhận đã cấp quyền điều khiển bus",
+        "B": "Xác nhận đã chấp nhận ngắt",
+        "C": "Yêu cầu đọc bộ nhớ",
+        "D": "Yêu cầu quyền điều khiển bus"
+      },
+      "correct_answer": "D",
+      "explanation": "BRQ là tín hiệu một mô-đun phát để xin quyền làm chủ bus."
+    },
+    {
+      "id": "ktmt-243",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 243. Tín hiệu Bus Grant (BGT) biểu thị điều gì?",
+      "options": {
+        "A": "Yêu cầu cấp quyền điều khiển bus",
+        "B": "Yêu cầu đọc dữ liệu từ cổng I/O",
+        "C": "Cấp quyền sử dụng bus",
+        "D": "Xác nhận đã chấp nhận ngắt"
+      },
+      "correct_answer": "C",
+      "explanation": "BGT là tín hiệu báo quyền sử dụng bus được cấp cho mô-đun yêu cầu."
+    },
+    {
+      "id": "ktmt-244",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 244. Tính năng Hot-plugging của SATA có ý nghĩa gì khi hệ thống hỗ trợ?",
+      "options": {
+        "A": "Chỉ cho phép ghi đĩa khi máy đã tắt",
+        "B": "Thay thế phương pháp định địa chỉ CHS bằng ASCII",
+        "C": "Cho phép gắn hoặc tháo thiết bị trong khi hệ thống hoạt động",
+        "D": "Tự động tăng dung lượng vật lý của đĩa"
+      },
+      "correct_answer": "C",
+      "explanation": "Hot-plugging cho phép gắn hoặc tháo thiết bị SATA khi hệ thống đang chạy, nếu phần cứng và phần mềm hỗ trợ."
+    },
+    {
+      "id": "ktmt-245",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 245. Khi dùng nhiều đường yêu cầu ngắt riêng, hạn chế chính được nêu là gì?",
+      "options": {
+        "A": "Không thể quy định ưu tiên",
+        "B": "Số mô-đun vào-ra bị giới hạn bởi số đường ngắt",
+        "C": "Không thể phát bất kỳ ngắt nào",
+        "D": "Mỗi mô-đun cần một bộ nhớ riêng 4 GB"
+      },
+      "correct_answer": "B",
+      "explanation": "Với một đường yêu cầu dành riêng cho mỗi mô-đun, số mô-đun bị giới hạn bởi số đường ngắt sẵn có."
+    },
+    {
+      "id": "ktmt-246",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 246. Trong sơ đồ cáp USB 4 dây của bài giảng, ngoài hai dây tín hiệu còn có hai dây nào?",
+      "options": {
+        "A": "Hai đường địa chỉ riêng của CPU",
+        "B": "Một dây nguồn và một dây mass",
+        "C": "Hai đường điều khiển cache",
+        "D": "Hai đường chọn sector"
+      },
+      "correct_answer": "B",
+      "explanation": "Cáp USB bốn dây kiểu này có cặp dữ liệu D+ và D−, dây nguồn VBUS và dây mass GND."
+    },
+    {
+      "id": "ktmt-247",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 247. Nếu DMA bắt đầu với bộ đếm 80 word và đã truyền 31 word, bộ đếm còn giá trị nào?",
+      "options": {
+        "A": "49",
+        "B": "80",
+        "C": "31",
+        "D": "111"
+      },
+      "correct_answer": "A",
+      "explanation": "Bộ đếm số word còn lại giảm từ 80 xuống 80 − 31 = 49."
+    },
+    {
+      "id": "ktmt-248",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 248. Phân xử bus tập trung sử dụng thành phần chuyên trách nào?",
+      "options": {
+        "A": "Bus Arbiter",
+        "B": "Bộ nhớ đệm dữ liệu",
+        "C": "Thanh ghi IR",
+        "D": "Bộ chuyển đổi D/A"
+      },
+      "correct_answer": "A",
+      "explanation": "Bộ phân xử bus (Bus Arbiter) nhận yêu cầu và quyết định mô-đun nào được cấp quyền dùng bus."
+    },
+    {
+      "id": "ktmt-249",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 249. Một cổng vào-ra chỉ nối với một thiết bị ngoại vi tương ứng cấu hình nào?",
+      "options": {
+        "A": "Point-to-point",
+        "B": "Point-to-multipoint",
+        "C": "Fully associative",
+        "D": "Memory interleaving"
+      },
+      "correct_answer": "A",
+      "explanation": "Một cổng nối trực tiếp với một thiết bị là kết nối điểm-điểm (point-to-point)."
+    },
+    {
+      "id": "ktmt-250",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 250. Trong bus đồng bộ, thời điểm của các sự kiện được xác định bằng gì?",
+      "options": {
+        "A": "Mã BCD của địa chỉ",
+        "B": "Cờ Zero của CPU",
+        "C": "Xung nhịp Clock",
+        "D": "Tốc độ quay đĩa"
+      },
+      "correct_answer": "C",
+      "explanation": "Bus đồng bộ quy định thời điểm truyền và lấy mẫu tín hiệu dựa trên các chu kỳ của xung nhịp chung."
+    },
+    {
+      "id": "ktmt-251",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 251. Trong bus bất đồng bộ, một sự kiện tiếp theo được kích hoạt theo nguyên tắc nào?",
+      "options": {
+        "A": "Luôn đợi một xung clock chung cố định",
+        "B": "Dựa vào dung lượng cache",
+        "C": "Dựa vào số chữ số Hexa",
+        "D": "Dựa vào việc hoàn tất sự kiện trước"
+      },
+      "correct_answer": "D",
+      "explanation": "Bus bất đồng bộ thường dùng bắt tay. Bên nhận xác nhận bước hiện tại để bên gửi có thể tiếp tục bước kế tiếp."
+    },
+    {
+      "id": "ktmt-252",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 252. Bộ chuyển đổi tín hiệu của thiết bị ngoại vi thực hiện chức năng gì?",
+      "options": {
+        "A": "Chuyển đổi dữ liệu giữa bên ngoài và bên trong thiết bị",
+        "B": "Lựa chọn thiết bị nào có quyền sử dụng bus",
+        "C": "Lưu tạm dữ liệu trước khi truyền đi",
+        "D": "Phân tích yêu cầu và điều khiển hoạt động thiết bị"
+      },
+      "correct_answer": "A",
+      "explanation": "Khối chuyển đổi tín hiệu biến đổi giữa dạng dữ liệu hoặc tín hiệu bên ngoài và dạng thiết bị xử lý bên trong."
+    },
+    {
+      "id": "ktmt-253",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 253. Loại card nào được nêu là có thể sử dụng PCI?",
+      "options": {
+        "A": "Đầu từ cơ học không có mạch điều khiển",
+        "B": "Chip DRAM rời không có giao diện",
+        "C": "Card âm thanh",
+        "D": "Thanh ghi AX"
+      },
+      "correct_answer": "C",
+      "explanation": "Card âm thanh có thể dùng PCI để giao tiếp với hệ thống."
+    },
+    {
+      "id": "ktmt-254",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 254. Cổng LPT truyền thống dùng cho máy in có kiểu truyền nào?",
+      "options": {
+        "A": "Truyền bằng tia laser không dây",
+        "B": "Song song",
+        "C": "Nối tiếp",
+        "D": "Truyền qua bus địa chỉ riêng của CPU"
+      },
+      "correct_answer": "B",
+      "explanation": "LPT là cổng máy in truyền thống dùng giao tiếp song song."
+    },
+    {
+      "id": "ktmt-255",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 255. Bộ đếm dữ liệu của DMAC chứa đại lượng nào?",
+      "options": {
+        "A": "Địa chỉ đầu của vùng nhớ cần truyền",
+        "B": "Số từ dữ liệu cần truyền",
+        "C": "Địa chỉ cổng I/O của thiết bị",
+        "D": "Mã xác định hướng truyền dữ liệu"
+      },
+      "correct_answer": "B",
+      "explanation": "Bộ đếm được nạp số word cần truyền và theo dõi số word còn lại trong mô hình của đề."
+    },
+    {
+      "id": "ktmt-256",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 256. Plug-and-Play của PCI hỗ trợ hoạt động nào?",
+      "options": {
+        "A": "Tự động nhân đôi mọi dữ liệu trên đĩa",
+        "B": "Tự động xóa EEPROM mỗi lần khởi động",
+        "C": "Tự động thay thế CPU",
+        "D": "Tự động thiết lập cấu hình thiết bị"
+      },
+      "correct_answer": "D",
+      "explanation": "PCI cung cấp không gian cấu hình, cho phép hệ thống nhận diện thiết bị và tự cấp tài nguyên."
+    },
+    {
+      "id": "ktmt-257",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 257. Máy in kim tạo dấu trên giấy theo cơ chế nào?",
+      "options": {
+        "A": "Chiếu laser lên trống từ",
+        "B": "Chiếu tia điện tử lên màn huỳnh quang",
+        "C": "Phun các giọt mực trực tiếp",
+        "D": "Kim tác động qua băng mực"
+      },
+      "correct_answer": "D",
+      "explanation": "Các kim gõ qua băng mực lên giấy, tạo những chấm ghép thành ký tự hoặc hình."
+    },
+    {
+      "id": "ktmt-258",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 258. Sau khi truyền một word bằng DMA, bộ đếm dữ liệu thay đổi như thế nào?",
+      "options": {
+        "A": "Không thay đổi",
+        "B": "Luôn đặt về giá trị tối đa",
+        "C": "Giảm một đơn vị",
+        "D": "Tăng một đơn vị"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong mô hình của đề, mỗi word truyền thành công làm số word còn lại giảm đi 1."
+    },
+    {
+      "id": "ktmt-259",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 259. Tín hiệu INTA biểu thị hoạt động nào?",
+      "options": {
+        "A": "Xác nhận chấp nhận ngắt",
+        "B": "Yêu cầu cấp quyền bus",
+        "C": "Yêu cầu đọc bộ nhớ",
+        "D": "Yêu cầu ghi I/O"
+      },
+      "correct_answer": "A",
+      "explanation": "INTA là Interrupt Acknowledge, tín hiệu CPU phát để xác nhận đã chấp nhận yêu cầu ngắt."
+    },
+    {
+      "id": "ktmt-260",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 260. Trong Daisy Chain, mô-đun không phát yêu cầu ngắt sẽ xử lý tín hiệu INTA như thế nào?",
+      "options": {
+        "A": "Chặn tín hiệu và báo đã nhận ngắt",
+        "B": "Tiêu thụ tín hiệu và gửi vector của chính mô-đun",
+        "C": "Gửi yêu cầu ngắt mới đến CPU thay vì truyền tiếp INTA",
+        "D": "Chuyển tín hiệu đến mô-đun kế tiếp"
+      },
+      "correct_answer": "D",
+      "explanation": "Mô-đun không yêu cầu ngắt chuyển INTA xuống thiết bị tiếp theo trong chuỗi."
+    },
+    {
+      "id": "ktmt-261",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 261. Bus dữ liệu 64 bit truyền tối đa bao nhiêu byte trong một lần truyền song song lý tưởng?",
+      "options": {
+        "A": "16 byte",
+        "B": "4 byte",
+        "C": "8 byte",
+        "D": "64 byte"
+      },
+      "correct_answer": "C",
+      "explanation": "64 bit chia 8 bit mỗi byte được 8 byte mỗi lần truyền lý tưởng."
+    },
+    {
+      "id": "ktmt-262",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 262. Trong màn hình CRT, bộ phận nào tạo ánh sáng hiển thị khi bị tia điện tử tác động?",
+      "options": {
+        "A": "Lớp từ trên platter",
+        "B": "Lớp huỳnh quang",
+        "C": "Tụ điện của RAM",
+        "D": "Màng băng mực"
+      },
+      "correct_answer": "B",
+      "explanation": "Tia điện tử kích thích lớp huỳnh quang trên mặt trong màn hình, làm lớp này phát sáng."
+    },
+    {
+      "id": "ktmt-263",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 263. Ba phương pháp điều khiển vào-ra chính được trình bày là nhóm nào?",
+      "options": {
+        "A": "Programmed I/O, Memory-mapped I/O, Isolated I/O",
+        "B": "Memory-mapped I/O, Isolated I/O, DMA",
+        "C": "Programmed I/O, Interrupt-driven I/O, DMA",
+        "D": "Polling, Daisy Chain, phân xử bus tập trung"
+      },
+      "correct_answer": "C",
+      "explanation": "Ba cách điều khiển truyền được xét là vào-ra bằng chương trình, vào-ra điều khiển bằng ngắt và DMA."
+    },
+    {
+      "id": "ktmt-264",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 264. Tín hiệu IOW yêu cầu thao tác nào?",
+      "options": {
+        "A": "Đọc bộ nhớ",
+        "B": "Ghi cổng vào-ra",
+        "C": "Ghi bộ nhớ",
+        "D": "Đọc cổng vào-ra"
+      },
+      "correct_answer": "B",
+      "explanation": "IOW là I/O Write, báo giao dịch ghi dữ liệu vào một cổng I/O."
+    },
+    {
+      "id": "ktmt-265",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 265. CPU sử dụng vector ngắt nhằm xác định thông tin nào?",
+      "options": {
+        "A": "Địa chỉ ô nhớ của toán hạng đang xử lý",
+        "B": "Địa chỉ cổng dữ liệu của thiết bị I/O",
+        "C": "Số lượng word cần truyền của DMAC",
+        "D": "Vị trí chương trình phục vụ ngắt tương ứng"
+      },
+      "correct_answer": "D",
+      "explanation": "Vector ngắt xác định vị trí trình phục vụ ngắt, chẳng hạn bằng cách chọn mục tương ứng trong bảng vector."
+    },
+    {
+      "id": "ktmt-266",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 266. Transparent DMA tận dụng những chu kỳ bus nào?",
+      "options": {
+        "A": "Các chu kỳ CPU đang truy cập bộ nhớ",
+        "B": "Các chu kỳ DMAC giữ bus liên tục hết một khối",
+        "C": "Các chu kỳ CPU đang trao đổi dữ liệu với I/O qua bus",
+        "D": "Chu kỳ CPU không sử dụng bus"
+      },
+      "correct_answer": "D",
+      "explanation": "Transparent DMA tận dụng các chu kỳ bus mà CPU không sử dụng."
+    },
+    {
+      "id": "ktmt-267",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 267. Ký hiệu PCIe x8 biểu thị gì?",
+      "options": {
+        "A": "Bus địa chỉ 8 bit",
+        "B": "Kết nối sử dụng 8 lane",
+        "C": "Thiết bị có 8 thanh ghi AX",
+        "D": "Xung nhịp 8 MHz bắt buộc"
+      },
+      "correct_answer": "B",
+      "explanation": "PCIe x8 gộp 8 làn truyền nối tiếp (lane) trong một liên kết."
+    },
+    {
+      "id": "ktmt-268",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 268. Điều kiện cần để dùng I/O riêng biệt theo bài giảng là gì?",
+      "options": {
+        "A": "Có không gian địa chỉ I/O riêng",
+        "B": "Mọi cổng dùng chung địa chỉ với RAM",
+        "C": "Không có thanh ghi trạng thái",
+        "D": "Không có bus điều khiển"
+      },
+      "correct_answer": "A",
+      "explanation": "Isolated I/O dành một không gian địa chỉ riêng cho các cổng, phân biệt với không gian địa chỉ bộ nhớ."
+    },
+    {
+      "id": "ktmt-269",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 269. PIC chọn yêu cầu ngắt nào để gửi đến CPU?",
+      "options": {
+        "A": "Yêu cầu bị cấm có mức ưu tiên thấp nhất",
+        "B": "Yêu cầu có địa chỉ bộ nhớ nhỏ nhất bất kể ưu tiên",
+        "C": "Yêu cầu không bị cấm có mức ưu tiên cao nhất",
+        "D": "Yêu cầu có số byte dữ liệu lớn nhất"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong các yêu cầu hợp lệ chưa bị che, PIC chọn yêu cầu ưu tiên cao nhất."
+    },
+    {
+      "id": "ktmt-270",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "hard",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 270. Trong cấu hình DMA một bus với DMAC và mô-đun I/O tách riêng ở trang 64, mỗi lần truyền dùng bus hệ thống bao nhiêu lần?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanation": "Ở cấu hình một bus với DMAC và I/O tách rời, dữ liệu đi qua DMAC. Một lần dùng bus cho chặng giữa thiết bị I/O và DMAC, một lần cho chặng giữa DMAC và bộ nhớ."
+    },
+    {
+      "id": "ktmt-271",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 271. Bus bộ nhớ chính kết nối trực tiếp với loại mô-đun nào trong sơ đồ PC của bài giảng?",
+      "options": {
+        "A": "Máy in kim",
+        "B": "Bàn phím PS/2",
+        "C": "Màn hình CRT",
+        "D": "RAM"
+      },
+      "correct_answer": "D",
+      "explanation": "Bus bộ nhớ chính nối tới mô-đun RAM để trao đổi địa chỉ, dữ liệu và tín hiệu điều khiển."
+    },
+    {
+      "id": "ktmt-272",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 272. Bus dữ liệu (Data Bus) có chức năng gì?",
+      "options": {
+        "A": "Truyền tín hiệu cấp quyền điều khiển bus.",
+        "B": "Truyền tín hiệu định thời giao dịch.",
+        "C": "Truyền dữ liệu giữa CPU, bộ nhớ và các mô-đun vào-ra",
+        "D": "Truyền thông tin lựa chọn vị trí đích của giao dịch."
+      },
+      "correct_answer": "C",
+      "explanation": "Bus dữ liệu mang nội dung trao đổi, gồm toán hạng hoặc lệnh, giữa CPU, bộ nhớ và các mô-đun I/O."
+    },
+    {
+      "id": "ktmt-273",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 273. Tên gọi khác của IDE trong bài giảng là gì?",
+      "options": {
+        "A": "ATA",
+        "B": "AGP",
+        "C": "EISA",
+        "D": "PCIe"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong cách gọi của đề, IDE là tên thường dùng cho giao diện ATA song song dùng với ổ đĩa."
+    },
+    {
+      "id": "ktmt-274",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 274. Trong phương pháp vào-ra bằng chương trình (Programmed I/O), CPU thường làm gì khi chờ thiết bị sẵn sàng?",
+      "options": {
+        "A": "Thiết lập bộ đếm của DMAC để chuyển một khối dữ liệu.",
+        "B": "Kiểm tra trạng thái thiết bị bằng cơ chế thăm dò (Polling)",
+        "C": "Thực hiện luồng công việc khác rồi nhận thông báo ngắt.",
+        "D": "Chỉ đọc thanh ghi dữ liệu mà không xác định trạng thái sẵn sàng."
+      },
+      "correct_answer": "B",
+      "explanation": "CPU đọc lặp lại thanh ghi trạng thái đến khi thiết bị báo sẵn sàng. Cơ chế này gọi là polling."
+    },
+    {
+      "id": "ktmt-275",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 275. Vì sao cần mô-đun vào-ra để nối ghép thiết bị ngoại vi với CPU và bộ nhớ?",
+      "options": {
+        "A": "Do dữ liệu ngoại vi không thể mã hóa",
+        "B": "Do khác biệt về tốc độ, nguyên tắc hoạt động và khuôn dạng dữ liệu",
+        "C": "Do mọi thiết bị đều có cùng tốc độ",
+        "D": "Do CPU không có bất kỳ bus nào"
+      },
+      "correct_answer": "B",
+      "explanation": "Mô-đun I/O nối ghép và điều phối các thành phần khác nhau về tốc độ, cách hoạt động và định dạng tín hiệu."
+    },
+    {
+      "id": "ktmt-276",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 276. Isolated I/O sử dụng loại lệnh nào để trao đổi dữ liệu với cổng I/O trên 8086?",
+      "options": {
+        "A": "PUSH và POP",
+        "B": "ROL và ROR",
+        "C": "ADD và SUB",
+        "D": "IN và OUT"
+      },
+      "correct_answer": "D",
+      "explanation": "Trên 8086, IN đọc từ cổng được định địa chỉ riêng và OUT ghi dữ liệu ra cổng."
+    },
+    {
+      "id": "ktmt-277",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 277. Thanh ghi địa chỉ của DMAC giữ thông tin nào?",
+      "options": {
+        "A": "Địa chỉ ngăn nhớ chứa dữ liệu",
+        "B": "Số từ dữ liệu còn phải truyền",
+        "C": "Mã điều khiển hướng truyền",
+        "D": "Địa chỉ lệnh tiếp theo của CPU"
+      },
+      "correct_answer": "A",
+      "explanation": "Thanh ghi địa chỉ của DMAC giữ địa chỉ bộ nhớ cho đơn vị dữ liệu hiện tại hoặc tiếp theo, tùy thời điểm quan sát."
+    },
+    {
+      "id": "ktmt-278",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 278. Cấu hình DMA ở trang 66 tách riêng loại bus nào khỏi bus hệ thống?",
+      "options": {
+        "A": "Bus nội bộ ALU",
+        "B": "Bus vào-ra",
+        "C": "Bus nội bộ PC",
+        "D": "Bus thanh ghi cờ"
+      },
+      "correct_answer": "B",
+      "explanation": "Cấu hình có bus I/O riêng đặt các thiết bị ngoại vi trên bus vào-ra tách khỏi bus hệ thống."
+    },
+    {
+      "id": "ktmt-279",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 279. Cycle Stealing DMA cho phép DMAC sử dụng bus theo cách nào?",
+      "options": {
+        "A": "Tạm chiếm từng chu kỳ bus để truyền một word",
+        "B": "Giữ bus liên tục cho đến hết toàn bộ khối",
+        "C": "Chỉ sử dụng bus khi CPU không cần bus",
+        "D": "Yêu cầu CPU trực tiếp chuyển từng word bằng lệnh vào-ra"
+      },
+      "correct_answer": "A",
+      "explanation": "Cycle stealing cấp bus cho DMA theo từng chu kỳ truyền, sau đó các bên khác có thể sử dụng bus."
+    },
+    {
+      "id": "ktmt-280",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 280. Trong địa chỉ CHS, chữ H viết tắt của thành phần nào?",
+      "options": {
+        "A": "Hub",
+        "B": "Header",
+        "C": "Hexadecimal",
+        "D": "Head"
+      },
+      "correct_answer": "D",
+      "explanation": "CHS là Cylinder–Head–Sector. H xác định đầu từ hoặc bề mặt tương ứng."
+    },
+    {
+      "id": "ktmt-281",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 281. Cấu hình Point-to-multipoint có đặc điểm nào?",
+      "options": {
+        "A": "Một cổng có thể nối với nhiều thiết bị",
+        "B": "Chỉ dùng trong thanh ghi CPU",
+        "C": "Không cần đường truyền vật lý",
+        "D": "Mỗi cổng bắt buộc nối đúng một thiết bị"
+      },
+      "correct_answer": "A",
+      "explanation": "Kết nối điểm-đa điểm cho phép nhiều thiết bị dùng chung một cổng hoặc một tuyến kết nối."
+    },
+    {
+      "id": "ktmt-282",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 282. Theo bài giảng, PCI Express sử dụng kiến trúc kết nối nào?",
+      "options": {
+        "A": "Kết nối nối tiếp đa điểm trên một bus dùng chung.",
+        "B": "Kết nối song song điểm–điểm với nhiều đường dữ liệu.",
+        "C": "Kết nối song song đa điểm theo chuẩn EISA.",
+        "D": "Point-to-Point Serial Links"
+      },
+      "correct_answer": "D",
+      "explanation": "PCIe dùng các liên kết nối tiếp điểm-điểm giữa từng cặp thiết bị hoặc với switch."
+    },
+    {
+      "id": "ktmt-283",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 283. CPU truy nhập cổng Memory-mapped I/O bằng nhóm lệnh nào?",
+      "options": {
+        "A": "Chỉ các lệnh vào-ra chuyên dụng IN và OUT",
+        "B": "Chỉ các lệnh điều khiển ngắt",
+        "C": "Lệnh truy nhập dữ liệu bộ nhớ",
+        "D": "Chỉ các lệnh nhảy và gọi chương trình con"
+      },
+      "correct_answer": "C",
+      "explanation": "Cổng nằm trong không gian địa chỉ bộ nhớ, nên CPU truy cập bằng lệnh đọc/ghi bộ nhớ thông thường."
+    },
+    {
+      "id": "ktmt-284",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 284. Chuột quang phát hiện thay đổi vị trí bằng nguyên lý nào?",
+      "options": {
+        "A": "Đếm sector của đĩa từ",
+        "B": "Đo điện tích trong tụ DRAM",
+        "C": "Đọc mã lệnh từ ROM",
+        "D": "Phát hiện sự thay đổi phản xạ ánh sáng"
+      },
+      "correct_answer": "D",
+      "explanation": "Cảm biến thu ảnh từ ánh sáng phản xạ và so sánh các khung hình kế tiếp để suy ra dịch chuyển trên bề mặt."
+    },
+    {
+      "id": "ktmt-285",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 285. Ưu điểm của phương pháp vào-ra điều khiển bằng ngắt (Interrupt-driven I/O) so với việc liên tục thăm dò trạng thái thiết bị là gì?",
+      "options": {
+        "A": "DMAC tự chuyển toàn bộ dữ liệu mà không dùng lệnh I/O của CPU.",
+        "B": "CPU có thể thực hiện công việc khác trong khi chờ thiết bị sẵn sàng",
+        "C": "CPU dành các chu kỳ chờ để đọc liên tục thanh ghi trạng thái.",
+        "D": "CPU giảm số lượng cổng I/O cần đánh địa chỉ."
+      },
+      "correct_answer": "B",
+      "explanation": "Thiết bị báo sẵn sàng bằng ngắt, nhờ đó CPU có thể làm việc khác trong thời gian chờ."
+    },
+    {
+      "id": "ktmt-286",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 286. Trong Memory-mapped I/O, địa chỉ cổng I/O thuộc không gian nào?",
+      "options": {
+        "A": "Không gian địa chỉ MAC mạng",
+        "B": "Không gian địa chỉ sector vật lý",
+        "C": "Không gian địa chỉ bộ nhớ",
+        "D": "Không gian địa chỉ I/O riêng bắt buộc"
+      },
+      "correct_answer": "C",
+      "explanation": "Memory-mapped I/O dành vùng địa chỉ trong không gian bộ nhớ cho các thanh ghi của thiết bị."
+    },
+    {
+      "id": "ktmt-287",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 287. AGP được thiết kế nhằm hỗ trợ nhu cầu nào?",
+      "options": {
+        "A": "Mã hóa ký tự Unicode",
+        "B": "Tăng tốc hiển thị đồ họa 3D và hình động",
+        "C": "Lưu trữ băng từ",
+        "D": "Làm tươi DRAM"
+      },
+      "correct_answer": "B",
+      "explanation": "AGP cung cấp giao tiếp chuyên cho bộ điều hợp đồ họa nhằm tăng hiệu năng hiển thị, đặc biệt là đồ họa 3D."
+    },
+    {
+      "id": "ktmt-288",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 288. Ngoài trao đổi dữ liệu, mô-đun vào-ra có nhiệm vụ kiểm tra vấn đề nào?",
+      "options": {
+        "A": "Lỗi cú pháp trong mã nguồn ứng dụng",
+        "B": "Lỗi tính toán số học của ALU",
+        "C": "Lỗi phân trang của hệ điều hành",
+        "D": "Lỗi của thiết bị ngoại vi"
+      },
+      "correct_answer": "D",
+      "explanation": "Mô-đun I/O theo dõi và báo lỗi của thiết bị hoặc quá trình truyền vào-ra về cho CPU."
+    },
+    {
+      "id": "ktmt-289",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 289. Tín hiệu MEMR yêu cầu thao tác nào?",
+      "options": {
+        "A": "Ghi bộ nhớ",
+        "B": "Đọc bộ nhớ",
+        "C": "Đọc cổng vào-ra",
+        "D": "Ghi cổng vào-ra"
+      },
+      "correct_answer": "B",
+      "explanation": "MEMR là Memory Read, tín hiệu yêu cầu bộ nhớ đưa dữ liệu của địa chỉ đang chọn lên bus dữ liệu."
+    },
+    {
+      "id": "ktmt-290",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 290. Một hệ thống có 16 đường địa chỉ, đánh địa chỉ theo byte. Không gian địa chỉ tối đa là bao nhiêu?",
+      "options": {
+        "A": "256 KB",
+        "B": "64 KB",
+        "C": "8 KB",
+        "D": "512 KB"
+      },
+      "correct_answer": "B",
+      "explanation": "Có 2¹⁶ = 65.536 địa chỉ, mỗi địa chỉ ứng với một byte. Tổng là 64 KiB, ghi là 64 KB trong đề."
+    },
+    {
+      "id": "ktmt-291",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 291. ISA trên PC/XT theo bài giảng sử dụng bus dữ liệu rộng bao nhiêu bit?",
+      "options": {
+        "A": "16",
+        "B": "64",
+        "C": "32",
+        "D": "8"
+      },
+      "correct_answer": "D",
+      "explanation": "Bus ISA đời PC/XT truyền dữ liệu theo độ rộng 8 bit."
+    },
+    {
+      "id": "ktmt-292",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 292. Trong kiểm tra vòng bằng phần mềm, ưu tiên giữa mô-đun được xác định bởi yếu tố nào?",
+      "options": {
+        "A": "Mức ưu tiên cố định theo vị trí trên chuỗi phần cứng INTA",
+        "B": "Số word DMAC còn phải truyền",
+        "C": "Thứ tự CPU hỏi các mô-đun",
+        "D": "Mức ưu tiên do PIC lựa chọn thay vì thứ tự hỏi"
+      },
+      "correct_answer": "C",
+      "explanation": "CPU hỏi các mô-đun theo thứ tự phần mềm quy định. Mô-đun có yêu cầu được hỏi trước sẽ được chọn trước."
+    },
+    {
+      "id": "ktmt-293",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 293. Phiên bản ISA trên PC/AT sử dụng bus dữ liệu rộng bao nhiêu bit?",
+      "options": {
+        "A": "32",
+        "B": "16",
+        "C": "8",
+        "D": "64"
+      },
+      "correct_answer": "B",
+      "explanation": "PC/AT mở rộng bus ISA lên độ rộng dữ liệu 16 bit và hỗ trợ card ISA 8 bit."
+    },
+    {
+      "id": "ktmt-294",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 294. Cổng COM truyền thống có kiểu truyền nào?",
+      "options": {
+        "A": "Nối tiếp",
+        "B": "Song song",
+        "C": "Song công theo nhiều lane PCIe",
+        "D": "Truyền quang"
+      },
+      "correct_answer": "A",
+      "explanation": "COM truyền thống là cổng nối tiếp, thường dùng giao tiếp theo chuẩn RS-232."
+    },
+    {
+      "id": "ktmt-295",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        35
+      ],
+      "question": "Câu 295. Block transfer DMA chiếm bus theo cách nào?",
+      "options": {
+        "A": "Truyền xong cả khối dữ liệu",
+        "B": "Tạm chiếm một chu kỳ bus cho mỗi word rồi nhả bus",
+        "C": "Chỉ chiếm bus vào những chu kỳ CPU không sử dụng",
+        "D": "CPU trực tiếp thực hiện từng lần chuyển dữ liệu"
+      },
+      "correct_answer": "A",
+      "explanation": "Ở chế độ truyền khối, DMAC giữ quyền bus để truyền cả khối trước khi nhả bus trong mô hình của đề."
+    },
+    {
+      "id": "ktmt-296",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "easy",
+      "source_pages": [
+        36
+      ],
+      "question": "Câu 296. Thanh ghi trạng thái/điều khiển trong mô-đun vào-ra lưu nội dung gì?",
+      "options": {
+        "A": "Thông tin trạng thái và điều khiển của cổng I/O",
+        "B": "Toàn bộ dữ liệu của ổ đĩa",
+        "C": "Địa chỉ của mọi biến chương trình",
+        "D": "Lệnh máy đang được CPU giải mã"
+      },
+      "correct_answer": "A",
+      "explanation": "Thanh ghi trạng thái/điều khiển chứa các bit như sẵn sàng, bận, lỗi và các bit cấu hình hoặc lệnh điều khiển I/O."
+    },
+    {
+      "id": "ktmt-297",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        36
+      ],
+      "question": "Câu 297. Trên các bộ xử lý có hai không gian địa chỉ tách biệt, tín hiệu điều khiển có vai trò phân biệt điều gì?",
+      "options": {
+        "A": "Ký tự Unicode hay ASCII",
+        "B": "Đĩa từ hay đĩa quang",
+        "C": "Số nguyên có dấu hay không dấu",
+        "D": "Truy nhập không gian bộ nhớ hay không gian vào-ra"
+      },
+      "correct_answer": "D",
+      "explanation": "Tín hiệu điều khiển giúp giải mã giao dịch hướng tới bộ nhớ hay cổng I/O, dù giá trị địa chỉ có thể giống nhau."
+    },
+    {
+      "id": "ktmt-298",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        36
+      ],
+      "question": "Câu 298. Theo bài giảng, đặc điểm nào sau đây đúng với cấu trúc đơn bus?",
+      "options": {
+        "A": "Bus hệ thống chỉ phục vụ một yêu cầu trao đổi dữ liệu tại một thời điểm",
+        "B": "Các mô-đun chia sẻ bus nhưng luôn được truyền đồng thời.",
+        "C": "Mỗi mô-đun làm chủ bus trong cùng một chu kỳ mà không phân xử.",
+        "D": "Mỗi mô-đun truyền dữ liệu qua một tuyến bus độc lập với bus hệ thống."
+      },
+      "correct_answer": "A",
+      "explanation": "Trong mô hình đơn bus của đề, các mô-đun chia sẻ một tuyến bus và mỗi thời điểm bus phục vụ một yêu cầu."
+    },
+    {
+      "id": "ktmt-299",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "medium",
+      "source_pages": [
+        36
+      ],
+      "question": "Câu 299. Theo bài giảng, chuẩn SCSI có thể sử dụng những dạng giao tiếp nào?",
+      "options": {
+        "A": "Nối tiếp và song song",
+        "B": "Chỉ giao tiếp nối tiếp",
+        "C": "Chỉ giao tiếp song song",
+        "D": "Chỉ giao tiếp qua mạng Ethernet"
+      },
+      "correct_answer": "A",
+      "explanation": "Họ giao tiếp SCSI có dạng song song truyền thống và dạng nối tiếp như SAS (Serial Attached SCSI)."
+    },
+    {
+      "id": "ktmt-300",
+      "topic": "Chương 4. Hệ thống bus và vào-ra",
+      "difficulty": "hard",
+      "source_pages": [
+        36
+      ],
+      "question": "Câu 300. Đĩa có 4 head và 32 sector/track, C và H đánh số từ 0, S từ 1. LBA của CHS (2, 1, 5) là bao nhiêu?",
+      "options": {
+        "A": "320",
+        "B": "293",
+        "C": "260",
+        "D": "292"
+      },
+      "correct_answer": "D",
+      "explanation": "Dùng LBA = (C × số head + H) × số sector/track + (S − 1). Thay số được (2 × 4 + 1) × 32 + 4 = 292."
+    }
+  ]
+}

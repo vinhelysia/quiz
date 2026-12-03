@@ -49,6 +49,13 @@ export const SUBJECTS: SubjectMeta[] = [
     description: '377 câu trong 8 bộ theo số gốc; có đáp án và giải thích từ file cung cấp, đã tạm loại 13 câu mơ hồ được chỉ định.',
     order: 6,
   },
+  {
+    id: 'kien-truc-may-tinh',
+    title: 'Kiến trúc máy tính',
+    short: 'KTMT',
+    description: '300 câu theo 4 chủ đề: tổng quan, CPU, bộ nhớ, hệ thống bus và vào-ra.',
+    order: 7,
+  },
 ];
 
 export function getSubjectMeta(id: string): SubjectMeta {

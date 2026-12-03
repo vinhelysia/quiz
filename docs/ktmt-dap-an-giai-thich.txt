@@ -1,0 +1,917 @@
+KIẾN TRÚC MÁY TÍNH
+Đáp án và giải thích ngắn cho 300 câu
+
+Đối chiếu theo số câu và thứ tự A–D trong đề gốc. Nếu bật xáo trộn trên web, hãy đối chiếu theo nội dung phương án.
+Số trang trong ngoặc chỉ trang của PDF đề ôn tập.
+Câu 36 dùng mốc thời gian theo cách diễn đạt của đề. Câu 270 và 278 dẫn các trang bài giảng ngoài PDF ôn tập. Đáp án dựa trên mô hình DMA được mô tả.
+
+Chương 1. Tổng quan về kiến trúc máy tính (câu 1–75)
+
+Câu 001 — D. 11 (trang 1)
+Giải thích: 1011₂ = 8 + 2 + 1 = 11₁₀.
+
+Câu 002 — C. Chương trình được lưu trữ (trang 1)
+Giải thích: IAS hiện thực nguyên lý chương trình lưu trữ. Lệnh được lưu trong bộ nhớ để CPU đọc và thực hiện.
+
+Câu 003 — D. Tám bit 1 (trang 1)
+Giải thích: Mở rộng dấu bằng cách sao chép bit cao nhất. Số âm có bit dấu 1 nên thêm tám bit 1.
+
+Câu 004 — C. Các đơn vị vận hành và cách kết nối để hiện thực kiến trúc (trang 1)
+Giải thích: Tổ chức máy tính mô tả các khối vận hành và cách nối chúng để hiện thực kiến trúc.
+
+Câu 005 — A. SSI và MSI (trang 1)
+Giải thích: Thế hệ thứ ba dùng vi mạch tích hợp SSI và MSI, với quy mô tích hợp nhỏ và vừa.
+
+Câu 006 — A. 4 (trang 1)
+Giải thích: Một chữ số hexa có 16 giá trị, tương ứng 2⁴ tổ hợp của 4 bit.
+
+Câu 007 — D. Ngắn hơn (trang 1)
+Giải thích: Tích hợp nhiều phần tử trên cùng chip giúp đặt chúng gần nhau và rút ngắn đường kết nối.
+
+Câu 008 — D. Nhanh hơn và bộ nhớ lớn hơn (trang 1)
+Giải thích: UNIVAC II cải tiến UNIVAC I về tốc độ xử lý và dung lượng bộ nhớ.
+
+Câu 009 — D. 2^n − 1 (trang 2)
+Giải thích: Giá trị lớn nhất có n bit đều bằng 1, bằng 1 + 2 + … + 2^(n−1) = 2^n − 1.
+
+Câu 010 — B. Có không gian bộ nhớ và đường truy cập riêng cho lệnh và dữ liệu (trang 2)
+Giải thích: Harvard tách bộ nhớ và đường truy cập lệnh với dữ liệu, cho phép truy cập độc lập.
+
+Câu 011 — C. 47 (trang 2)
+Giải thích: F có giá trị 15, nên 2F₁₆ = 2 × 16 + 15 = 47₁₀.
+
+Câu 012 — D. 5 (trang 2)
+Giải thích: Mũ thật là 129 − 127 = 2. Định trị là 1.01₂ = 1,25, nên giá trị là 1,25 × 2² = 5.
+
+Câu 013 — A. Máy tính khả chuyển (trang 2)
+Giải thích: Osborne 1 là máy tính khả chuyển, được thiết kế để người dùng có thể mang theo.
+
+Câu 014 — C. 64 (trang 2)
+Giải thích: Mỗi bit có hai trạng thái, nên 6 bit tạo ra 2⁶ = 64 tổ hợp.
+
+Câu 015 — D. Hỗ trợ nhiều ngôn ngữ, gồm tiếng Việt (trang 2)
+Giải thích: Unicode gán mã cho ký tự của nhiều hệ chữ viết, gồm các ký tự dùng trong tiếng Việt.
+
+Câu 016 — D. Cộng 1 (trang 2)
+Giải thích: Để biểu diễn số âm, đảo các bit của trị tuyệt đối để có mã bù một, rồi cộng 1 để được mã bù hai.
+
+Câu 017 — A. 23 (trang 2)
+Giải thích: Binary32 gồm 1 bit dấu, 8 bit số mũ và 23 bit phần lẻ.
+
+Câu 018 — A. Địa chỉ nhỏ hơn (trang 3)
+Giải thích: Little-endian đặt byte có trọng số thấp nhất ở địa chỉ nhỏ nhất của từ.
+
+Câu 019 — A. Phần mũ (trang 3)
+Giải thích: E là số mũ của cơ số R. M là phần định trị.
+
+Câu 020 — C. Địa chỉ nhỏ hơn (trang 3)
+Giải thích: Big-endian đặt byte có trọng số cao nhất ở địa chỉ nhỏ nhất của từ.
+
+Câu 021 — D. Lưu trữ dữ liệu (trang 3)
+Giải thích: Lưu giữ thông tin để truy xuất và sử dụng sau là chức năng lưu trữ dữ liệu.
+
+Câu 022 — D. Máy tính mini (trang 3)
+Giải thích: Theo cách phân loại của bài giảng, PDP-1 là máy tính mini của DEC, thường được xem là một tiền thân của dòng máy mini.
+
+Câu 023 — D. Thương âm, dư âm (trang 3)
+Giải thích: Chia hướng về 0 cho thương âm và dư cùng dấu với số bị chia. Chẳng hạn −7 = (−2) × 3 + (−1).
+
+Câu 024 — D. Gián tiếp (trang 3)
+Giải thích: Tần số cho biết số chu kỳ mỗi giây. Tốc độ chạy còn phụ thuộc số lệnh và số chu kỳ mỗi lệnh.
+
+Câu 025 — A. Máy tính chuyên dụng trên một chip (trang 3)
+Giải thích: Vi điều khiển tích hợp CPU, bộ nhớ và các ngoại vi trên một chip cho nhiệm vụ điều khiển.
+
+Câu 026 — A. Mauchly và Eckert (trang 3)
+Giải thích: John Mauchly và J. Presper Eckert là hai nhà thiết kế chính của ENIAC.
+
+Câu 027 — A. Có nhớ ra ngoài bit cao nhất (trang 4)
+Giải thích: Cout = 1 nghĩa là có bit nhớ vượt khỏi bit cao nhất, nên tổng không dấu cần hơn n bit.
+
+Câu 028 — C. 0.011₂ (trang 4)
+Giải thích: 0.011₂ = 0 × 1/2 + 1/4 + 1/8 = 0,375.
+
+Câu 029 — D. −128 đến 127 (trang 4)
+Giải thích: Bù hai n bit có miền từ −2^(n−1) đến 2^(n−1) − 1. Với n = 8, miền là −128 đến 127.
+
+Câu 030 — B. Những đặc tả của hệ thống mà lập trình viên có thể quan sát được (trang 4)
+Giải thích: Kiến trúc gồm các đặc tả lập trình viên có thể quan sát, chẳng hạn tập lệnh và các chế độ địa chỉ.
+
+Câu 031 — C. 11101001 (trang 4)
+Giải thích: 23 = 00010111₂. Đảo bit thành 11101000₂, rồi cộng 1 được 11101001₂.
+
+Câu 032 — C. Xử lý vector (trang 4)
+Giải thích: CRAY-1 nổi bật với các thanh ghi và lệnh vector, xử lý nhiều phần tử dữ liệu trong một lệnh.
+
+Câu 033 — B. Hoạt động của thành phần trong cấu trúc chung (trang 4)
+Giải thích: Chức năng mô tả thành phần làm gì trong hệ thống. Cấu trúc mô tả cách các thành phần liên kết.
+
+Câu 034 — C. 11001₂ (trang 4)
+Giải thích: 25 = 16 + 8 + 1 = 11001₂.
+
+Câu 035 — D. Đấu nối thủ công và thiết lập công tắc (trang 4)
+Giải thích: ENIAC ban đầu được lập trình bằng bảng cắm dây và thiết lập công tắc.
+
+Câu 036 — D. 18 tháng (trang 5)
+Giải thích: Chọn 18 tháng theo cách diễn đạt của đề. Moore từng dự báo chu kỳ một năm, rồi điều chỉnh thành khoảng hai năm. Mốc 18 tháng là cách diễn đạt phổ biến.
+
+Câu 037 — D. 1101₂ (trang 5)
+Giải thích: 1010₂ = 10 và 0011₂ = 3. Tổng 13 viết là 1101₂.
+
+Câu 038 — B. Dữ liệu nhân tạo (trang 5)
+Giải thích: Theo phân loại trong đề, số nguyên và ký tự là dữ liệu nhân tạo, được biểu diễn theo quy ước mã hóa.
+
+Câu 039 — A. 2 (trang 5)
+Giải thích: Một chữ số BCD chiếm 4 bit. Một byte 8 bit chứa hai chữ số.
+
+Câu 040 — C. Viết gọn số nhị phân (trang 5)
+Giải thích: Mỗi chữ số hexa thay cho một nhóm bốn bit, giúp viết gọn cùng một giá trị nhị phân.
+
+Câu 041 — A. Transistor (trang 5)
+Giải thích: Máy tính thế hệ thứ hai dùng transistor thay cho đèn chân không.
+
+Câu 042 — D. 34 (trang 5)
+Giải thích: 53 − 19 = 34. Kết quả nằm trong miền không dấu 8 bit.
+
+Câu 043 — C. 2 (trang 5)
+Giải thích: Nhân phần lẻ với 2, ghi lại phần nguyên 0 hoặc 1, rồi lặp với phần lẻ còn lại.
+
+Câu 044 — C. Tính toán khoa học (trang 5)
+Giải thích: IBM 701 được hướng đến các phép tính khoa học và kỹ thuật.
+
+Câu 045 — C. Dấu của số (trang 6)
+Giải thích: Bit cao nhất bằng 1 đối với số âm, bằng 0 đối với số 0 hoặc số dương.
+
+Câu 046 — C. Đèn điện tử chân không (trang 6)
+Giải thích: Đèn điện tử chân không là linh kiện đóng cắt chủ yếu của thế hệ thứ nhất.
+
+Câu 047 — B. Đảo tất cả bit (trang 6)
+Giải thích: Bù một được tạo bằng cách đổi mỗi bit 0 thành 1 và mỗi bit 1 thành 0.
+
+Câu 048 — C. Nhân số nguyên có dấu (trang 6)
+Giải thích: Booth là thuật toán nhân nhị phân có dấu, thường dùng với toán hạng bù hai.
+
+Câu 049 — D. 0100 1000 0010 (trang 6)
+Giải thích: Mã hóa riêng từng chữ số: 4 → 0100, 8 → 1000, 2 → 0010.
+
+Câu 050 — B. Vô cực có dấu (trang 6)
+Giải thích: Mũ toàn 1 và phần lẻ toàn 0 mã hóa vô cực. Bit dấu phân biệt +∞ và −∞.
+
+Câu 051 — D. 128 (trang 6)
+Giải thích: ASCII chuẩn dùng 7 bit, tạo ra 2⁷ = 128 mã.
+
+Câu 052 — B. 11 (trang 6)
+Giải thích: Binary64 gồm 1 bit dấu, 11 bit số mũ và 52 bit phần lẻ.
+
+Câu 053 — A. Ứng dụng thương mại (trang 6)
+Giải thích: IBM 702 được phát triển cho xử lý dữ liệu thương mại.
+
+Câu 054 — C. NaN (trang 7)
+Giải thích: Tổ hợp mũ toàn 1 và phần lẻ khác 0 là mã của NaN.
+
+Câu 055 — D. Đảo tất cả bit của Y rồi cộng 1, giữ n bit (trang 7)
+Giải thích: Đảo bit của Y rồi cộng 1 để tạo −Y theo modulo 2^n. Sau đó thực hiện X + (−Y).
+
+Câu 056 — B. Tích hợp nhiều transistor và phần tử trên chip bán dẫn (trang 7)
+Giải thích: IC tích hợp nhiều phần tử như transistor trên cùng một chip bán dẫn.
+
+Câu 057 — B. Overflow (trang 7)
+Giải thích: Hai toán hạng cùng dấu mà tổng mang dấu ngược thì tổng toán học đã ra ngoài miền bù hai.
+
+Câu 058 — C. 1/8 (trang 7)
+Giải thích: Vị trí −3 có trọng số 2⁻³ = 1/8.
+
+Câu 059 — D. C7H (trang 7)
+Giải thích: Nhóm 1100₂ tương ứng C và 0111₂ tương ứng 7, nên kết quả là C7H.
+
+Câu 060 — B. 127 (trang 7)
+Giải thích: Trường mũ 8 bit dùng bias 2⁷ − 1 = 127.
+
+Câu 061 — A. Hệ điều hành (trang 7)
+Giải thích: Trong mô hình phân lớp nêu trong đề, hệ điều hành nằm trên phần cứng và quản lý tài nguyên cho ứng dụng.
+
+Câu 062 — A. Không, vì nó vượt quá mã của chữ số 9 (trang 7)
+Giải thích: BCD 8421 chỉ dùng 0000 đến 1001 cho các chữ số 0 đến 9. Mã 1010 nằm ngoài dải.
+
+Câu 063 — D. 10000 (trang 8)
+Giải thích: Mỗi vị trí có 10 lựa chọn, nên bốn vị trí cho 10⁴ = 10.000 giá trị từ 0000 đến 9999.
+
+Câu 064 — C. Điều khiển và nối ghép nhiều thành phần (trang 8)
+Giải thích: Chipset điều phối giao tiếp giữa nhiều thành phần, chẳng hạn bộ xử lý, bộ nhớ và thiết bị vào-ra, tùy thiết kế.
+
+Câu 065 — D. Little-endian (trang 8)
+Giải thích: Intel 80x86 dùng Little-endian cho dữ liệu nhiều byte trong bộ nhớ.
+
+Câu 066 — D. 3 (trang 8)
+Giải thích: Năm chữ số cần 20 bit. Phải dành ⌈20/8⌉ = 3 byte.
+
+Câu 067 — B. Triệu lệnh thực hiện trong một giây (trang 8)
+Giải thích: MIPS là Millions of Instructions Per Second, tức triệu lệnh thực hiện mỗi giây.
+
+Câu 068 — C. 3AH (trang 8)
+Giải thích: Byte thấp 7CH đặt ở 200H, còn byte cao 3AH ở 201H.
+
+Câu 069 — A. Virtual memory (trang 8)
+Giải thích: System/360 Model 67 có phần cứng dịch địa chỉ động để hỗ trợ bộ nhớ ảo.
+
+Câu 070 — C. Âm thanh và hình ảnh (trang 8)
+Giải thích: Âm thanh và hình ảnh là thông tin từ các hiện tượng vật lý, có thể được số hóa.
+
+Câu 071 — D. Từ số dư cuối đến số dư đầu (trang 8)
+Giải thích: Số dư đầu tiên là bit thấp nhất. Đọc các số dư từ cuối về đầu để viết số từ bit cao đến bit thấp.
+
+Câu 072 — B. Mối liên hệ giữa các thành phần hệ thống (trang 9)
+Giải thích: Cấu trúc mô tả các thành phần của hệ thống và cách chúng liên kết với nhau.
+
+Câu 073 — A. Trong một không gian bộ nhớ chung (trang 9)
+Giải thích: Theo mô hình von Neumann, lệnh chương trình và dữ liệu cùng nằm trong một không gian bộ nhớ.
+
+Câu 074 — B. 2n (trang 9)
+Giải thích: Tích lớn nhất là (2^n − 1)² < 2^(2n). Với n ≥ 2, có tích cần đủ 2n bit.
+
+Câu 075 — A. 8 (trang 9)
+Giải thích: Trường số mũ của binary32 chiếm 8 bit.
+
+
+Chương 2. Khối xử lý trung tâm (CPU) (câu 76–150)
+
+Câu 076 — C. CS (trang 10)
+Giải thích: CS là Code Segment, thanh ghi đoạn mã của 8086.
+
+Câu 077 — C. Thao tác mà mã lệnh yêu cầu (trang 10)
+Giải thích: Decode giải mã opcode để xác định thao tác mà lệnh yêu cầu.
+
+Câu 078 — B. CMP chỉ lập cờ, không ghi kết quả phép trừ vào đích (trang 10)
+Giải thích: CMP thực hiện phép trừ để cập nhật cờ, rồi bỏ kết quả. SUB ghi kết quả vào đích.
+
+Câu 079 — D. Lệnh kế tiếp theo thứ tự (trang 10)
+Giải thích: Nhánh không được lấy thì CPU tiếp tục ở lệnh kế tiếp theo thứ tự.
+
+Câu 080 — B. 10020H (trang 10)
+Giải thích: 1000H × 10H + 0020H = 10000H + 0020H = 10020H.
+
+Câu 081 — C. Chạy từng lệnh (trang 10)
+Giải thích: TF là Trap Flag. Khi bật, CPU hỗ trợ gỡ lỗi bằng cách chạy từng lệnh.
+
+Câu 082 — C. Cung cấp dữ liệu đầu vào (trang 10)
+Giải thích: Toán hạng nguồn cung cấp giá trị đầu vào cho thao tác.
+
+Câu 083 — C. 04H (trang 10)
+Giải thích: DIV CL chia AX cho CL dưới dạng không dấu. 001DH = 29, chia 6 được thương 4 trong AL và dư 5 trong AH.
+
+Câu 084 — D. Thanh ghi cờ (trang 11)
+Giải thích: Thanh ghi cờ chứa thông tin trạng thái như ZF, CF và SF để CU sử dụng khi điều khiển.
+
+Câu 085 — A. Định địa chỉ trực tiếp (trang 11)
+Giải thích: Địa chỉ trực tiếp đặt địa chỉ ô nhớ của toán hạng ngay trong lệnh. Định địa chỉ tức thì đặt chính giá trị toán hạng trong lệnh.
+
+Câu 086 — B. 35 (trang 11)
+Giải thích: Stack theo LIFO. Giá trị 35 được đưa vào sau cùng nên được lấy ra trước.
+
+Câu 087 — A. Không làm thay đổi giá trị hai toán hạng (trang 11)
+Giải thích: TEST tính AND để cập nhật cờ rồi bỏ kết quả, nên giữ nguyên cả hai toán hạng.
+
+Câu 088 — C. Giảm (trang 11)
+Giải thích: Stack tăng trưởng về phía địa chỉ thấp, nên PUSH giảm SP trước khi ghi. Trên 8086, PUSH một word giảm SP đi 2.
+
+Câu 089 — C. Sau khi hoàn tất phục vụ ngắt hiện tại (trang 11)
+Giải thích: Xử lý tuần tự hoàn tất trình phục vụ ngắt hiện tại trước khi chuyển sang ngắt đang chờ.
+
+Câu 090 — A. Xung đột dữ liệu (trang 11)
+Giải thích: Lệnh sau đọc kết quả lệnh trước chưa tạo xong, tạo phụ thuộc đọc sau ghi (RAW).
+
+Câu 091 — A. 01101010 (trang 11)
+Giải thích: SHL dịch các bit sang trái một vị trí và chèn 0 ở bên phải, cho 01101010.
+
+Câu 092 — A. Địa chỉ hoặc dữ liệu (trang 11)
+Giải thích: Thanh ghi đa năng có thể chứa dữ liệu hoặc giá trị địa chỉ, tùy lệnh và kiến trúc.
+
+Câu 093 — C. 1111 (trang 12)
+Giải thích: OR cho 1 khi ít nhất một bit đầu vào là 1, nên 0101 OR 1010 = 1111.
+
+Câu 094 — B. Nhận toán hạng (trang 12)
+Giải thích: FO là Fetch Operands, bước lấy toán hạng.
+
+Câu 095 — D. 1 (trang 12)
+Giải thích: CMP tính 12H − 12H = 0 để đặt ZF = 1.
+
+Câu 096 — D. Hợp ngữ (trang 12)
+Giải thích: Hợp ngữ dùng các mã gợi nhớ như MOV và ADD để biểu diễn lệnh máy.
+
+Câu 097 — D. 324H (trang 12)
+Giải thích: Cộng hai giá trị hexa cho 300H + 24H = 324H.
+
+Câu 098 — C. 07H (trang 12)
+Giải thích: Chuỗi giá trị của BL là 08H → 09H → 08H → 07H.
+
+Câu 099 — C. Đơn vị điều khiển (CU) (trang 12)
+Giải thích: CU phát các tín hiệu điều khiển để phối hợp các bước thực hiện lệnh.
+
+Câu 100 — D. 5678H (trang 12)
+Giải thích: MOV AX, BX sao chép giá trị BX vào AX, nên AX nhận 5678H.
+
+Câu 101 — D. Địa chỉ ngăn nhớ cần truy cập (trang 12)
+Giải thích: MAR giữ địa chỉ ô nhớ mà CPU chuẩn bị đọc hoặc ghi.
+
+Câu 102 — B. Thanh ghi chứa độ lệch hiệu dụng của toán hạng (trang 13)
+Giải thích: Dấu ngoặc vuông chỉ toán hạng bộ nhớ. Giá trị BX là độ lệch hiệu dụng, với DS làm đoạn mặc định.
+
+Câu 103 — B. Lưu ngữ cảnh cần thiết và chuyển đến chương trình phục vụ ngắt (trang 13)
+Giải thích: CPU lưu ngữ cảnh tối thiểu cần để quay lại, rồi chuyển điều khiển đến trình phục vụ ngắt.
+
+Câu 104 — B. Tức thì (trang 13)
+Giải thích: Số 5 là hằng số ghi ngay trong lệnh, nên dùng định địa chỉ tức thì.
+
+Câu 105 — D. Địa chỉ thực sự của toán hạng (trang 13)
+Giải thích: Định địa chỉ gián tiếp trước hết lấy địa chỉ thật rồi dùng địa chỉ đó để lấy toán hạng.
+
+Câu 106 — C. Thao tác bộ xử lý phải thực hiện (trang 13)
+Giải thích: Opcode mã hóa thao tác mà bộ xử lý cần thực hiện, chẳng hạn cộng hoặc chép dữ liệu.
+
+Câu 107 — D. Giữ tạm dữ liệu hoặc lệnh trao đổi với bộ nhớ (trang 13)
+Giải thích: MBR đệm nội dung đang trao đổi với bộ nhớ, gồm dữ liệu hoặc lệnh tùy lần truy cập.
+
+Câu 108 — D. Xung đột cấu trúc (trang 13)
+Giải thích: Hai công đoạn tranh cùng tài nguyên phần cứng, nên đây là xung đột cấu trúc.
+
+Câu 109 — A. Nạp lệnh (Fetch) (trang 13)
+Giải thích: CPU phải nạp mã lệnh từ bộ nhớ trước khi giải mã được nó.
+
+Câu 110 — A. Lập trình được và không lập trình được (trang 13)
+Giải thích: Theo khả năng lập trình, phân biệt thanh ghi lập trình viên có thể dùng và thanh ghi nội bộ phục vụ điều khiển.
+
+Câu 111 — B. 1000 (trang 14)
+Giải thích: AND chỉ cho 1 khi cả hai bit tương ứng đều là 1. 1010 AND 1100 = 1000.
+
+Câu 112 — C. Lưu lệnh đang được xử lý (trang 14)
+Giải thích: IR giữ lệnh hiện tại để CU giải mã và điều khiển quá trình thực hiện.
+
+Câu 113 — A. Chia thành công đoạn và cho phép thực hiện gối lên nhau (trang 14)
+Giải thích: Pipeline chia lệnh thành các công đoạn để những lệnh khác nhau có thể đồng thời ở các công đoạn khác nhau.
+
+Câu 114 — C. Giữa bit 3 và bit 4 (đánh số từ 0) (trang 14)
+Giải thích: AF báo bit nhớ hoặc mượn qua ranh giới giữa bit 3 và bit 4, tức giữa hai nửa byte thấp.
+
+Câu 115 — C. Địa chỉ hiệu dụng của toán hạng (trang 14)
+Giải thích: LEA tính địa chỉ hiệu dụng rồi ghi giá trị địa chỉ vào thanh ghi đích.
+
+Câu 116 — C. Ngăn nhớ dữ liệu cần truy nhập (trang 14)
+Giải thích: Data Pointer giữ địa chỉ của ô nhớ dữ liệu cần truy cập.
+
+Câu 117 — D. 0021H (trang 14)
+Giải thích: SUB ghi hiệu vào AX. 002AH − 0009H = 0021H.
+
+Câu 118 — C. Hướng xử lý chuỗi (trang 14)
+Giải thích: DF quy định hướng cập nhật chỉ số chuỗi. DF = 0 tăng chỉ số và DF = 1 giảm chỉ số.
+
+Câu 119 — D. Địa chỉ vào-ra (trang 14)
+Giải thích: I/O AR là thanh ghi địa chỉ vào-ra, giữ địa chỉ cổng hoặc thiết bị cần truy cập.
+
+Câu 120 — D. LIFO (trang 15)
+Giải thích: LIFO nghĩa là phần tử đưa vào cuối cùng sẽ được lấy ra đầu tiên.
+
+Câu 121 — D. Lưu địa chỉ của lệnh tiếp theo cần được nạp (trang 15)
+Giải thích: PC thường chỉ địa chỉ lệnh kế tiếp cần nạp.
+
+Câu 122 — D. Tính địa chỉ toán hạng (trang 15)
+Giải thích: CO là Calculate Operands, bước tính địa chỉ hiệu dụng của toán hạng.
+
+Câu 123 — D. Các thanh ghi (trang 15)
+Giải thích: Tín hiệu nội bộ của CU có thể cho phép đọc, ghi hoặc chuyển dữ liệu giữa các thanh ghi.
+
+Câu 124 — C. 0FFEH (trang 15)
+Giải thích: PUSH một từ 16 bit giảm SP đi 2 byte. 1000H − 2 = 0FFEH.
+
+Câu 125 — B. CX (trang 15)
+Giải thích: Trên 8086, LOOP giảm CX rồi rẽ nhánh nếu CX vẫn khác 0.
+
+Câu 126 — B. CF (trang 15)
+Giải thích: CF là Carry Flag. Với phép cộng không dấu, CF báo nhớ ra khỏi bit cao nhất.
+
+Câu 127 — A. SS:SP (trang 15)
+Giải thích: SS xác định đoạn stack, còn SP là độ lệch của đỉnh stack trong đoạn đó.
+
+Câu 128 — C. Định địa chỉ thanh ghi (trang 15)
+Giải thích: Cả R1 lẫn R2 là tên thanh ghi ghi trong lệnh, nên đều dùng định địa chỉ thanh ghi.
+
+Câu 129 — D. 00101101 (trang 16)
+Giải thích: ROL đưa bit cao nhất 1 về bit thấp nhất, nên 10010110 → 00101101.
+
+Câu 130 — C. Địa chỉ trở về (trang 16)
+Giải thích: CALL lưu địa chỉ trở về, thường là địa chỉ lệnh ngay sau CALL, để RET tiếp tục ở đúng chỗ.
+
+Câu 131 — B. Tín hiệu điều khiển (trang 16)
+Giải thích: Tín hiệu đồng hồ đồng bộ hoạt động hệ thống và được xếp vào nhóm tín hiệu điều khiển.
+
+Câu 132 — C. ZF (trang 16)
+Giải thích: ZF là Zero Flag. Một lệnh có cập nhật ZF sẽ đặt cờ này khi kết quả bằng 0.
+
+Câu 133 — C. OF (trang 16)
+Giải thích: Tổng 150 vượt giới hạn +127 của số có dấu 8 bit, nên cờ tràn OF được đặt.
+
+Câu 134 — D. Địa chỉ đích đã xác định bởi lệnh (trang 16)
+Giải thích: Lệnh nhảy không điều kiện nạp địa chỉ đích do lệnh xác định vào bộ đếm chương trình.
+
+Câu 135 — A. Gửi dữ liệu từ AX đến cổng có địa chỉ trong DX (trang 16)
+Giải thích: Với OUT DX, AX, DX giữ địa chỉ cổng I/O và AX cung cấp dữ liệu 16 bit ghi ra cổng.
+
+Câu 136 — A. Ngắt mới có mức ưu tiên cao hơn và được phép (trang 16)
+Giải thích: Trong xử lý ngắt lồng theo ưu tiên, ngắt mới thường được quyền chen vào khi ưu tiên cao hơn và đang được cho phép.
+
+Câu 137 — B. Nội dung thanh ghi và hằng số dịch chuyển (trang 16)
+Giải thích: Địa chỉ hiệu dụng bằng nội dung thanh ghi cơ sở hoặc chỉ số cộng hằng số dịch chuyển.
+
+Câu 138 — C. Không thực hiện thao tác dữ liệu nào (trang 17)
+Giải thích: NOP được CPU thực hiện mà không làm phép toán dữ liệu. Luồng lệnh tiếp tục sau NOP.
+
+Câu 139 — A. IF (trang 17)
+Giải thích: IF là Interrupt Flag. IF = 1 cho phép CPU nhận ngắt phần cứng che được.
+
+Câu 140 — D. Xung đột điều khiển (trang 17)
+Giải thích: Lệnh nhánh làm đường đi tiếp theo của luồng lệnh chưa xác định, tạo xung đột điều khiển.
+
+Câu 141 — D. Dữ liệu tạm thời hoặc kết quả trung gian (trang 17)
+Giải thích: Thanh ghi dữ liệu giữ toán hạng, giá trị tạm hoặc kết quả trung gian.
+
+Câu 142 — A. Trạng thái của kết quả phép toán (trang 17)
+Giải thích: Các cờ mô tả tính chất kết quả, chẳng hạn bằng 0, âm, có nhớ hoặc bị tràn.
+
+Câu 143 — D. Số lần dịch hoặc quay (trang 17)
+Giải thích: 8086 hỗ trợ số lần dịch hoặc quay lấy từ CL, bên cạnh dạng dịch hoặc quay một bit.
+
+Câu 144 — D. Ghi kết quả đến đích được xác định (trang 17)
+Giải thích: Công đoạn ghi đưa kết quả về đích của lệnh, thường là thanh ghi hoặc ô nhớ.
+
+Câu 145 — D. 04H và 09H (trang 17)
+Giải thích: XCHG hoán đổi hai giá trị, nên AL = 04H và AH = 09H.
+
+Câu 146 — B. Bằng 1 (trang 17)
+Giải thích: Bốn bit 1 là số chẵn, nên cờ parity PF được đặt bằng 1.
+
+Câu 147 — C. 0023H (trang 18)
+Giải thích: MUL CL tính AL × CL và ghi tích vào AX. 7 × 5 = 35₁₀ = 0023H.
+
+Câu 148 — D. 0100 (trang 18)
+Giải thích: XOR cho 1 tại các vị trí có hai bit khác nhau. 1101 XOR 1001 = 0100.
+
+Câu 149 — B. Ngắt I/O (trang 18)
+Giải thích: Ngắt do thiết bị hoặc bộ điều khiển vào-ra phát sinh được xếp vào nhóm ngắt I/O.
+
+Câu 150 — A. 11011001 (trang 18)
+Giải thích: SAR dịch phải và lặp lại bit dấu 1 ở bên trái, nên 10110010 → 11011001.
+
+
+Chương 3. Bộ nhớ máy tính (câu 151–225)
+
+Câu 151 — A. CD-RW (trang 19)
+Giải thích: CD-RW có thể xóa và ghi lại nhiều lần. CD-R chỉ ghi một lần trên mỗi vùng.
+
+Câu 152 — C. Các track có cùng vị trí bán kính trên các bề mặt (trang 19)
+Giải thích: Cylinder là tập hợp các track cùng bán kính trên các bề mặt đĩa.
+
+Câu 153 — B. SRAM và DRAM (trang 19)
+Giải thích: Hai loại RAM bán dẫn khả biến cơ bản được xét là SRAM (tĩnh) và DRAM (động).
+
+Câu 154 — D. Cách sắp xếp các bit thành từ nhớ (trang 19)
+Giải thích: Tổ chức bộ nhớ xem xét cách bố trí các bit thành từ nhớ và cách truy cập các từ đó.
+
+Câu 155 — D. Giảm (trang 19)
+Giải thích: Các tầng thấp ưu tiên dung lượng lớn, dùng công nghệ có chi phí lưu trữ trên mỗi bit thấp hơn.
+
+Câu 156 — A. 4 (trang 19)
+Giải thích: Bốn băng, mỗi băng cung cấp 8 bit, cho tổng cộng 4 × 8 = 32 bit đồng thời.
+
+Câu 157 — C. 32 (trang 19)
+Giải thích: Mỗi set có 4 line, nên số set là 128/4 = 32.
+
+Câu 158 — A. 7 ns (trang 19)
+Giải thích: Chi phí kiểm tra 2 ns áp dụng cho mọi lượt. Miss thêm 50 ns với xác suất 10%, nên trung bình là 2 + 0,10 × 50 = 7 ns.
+
+Câu 159 — A. Xóa bằng điện (trang 20)
+Giải thích: Flash xóa nội dung bằng điện, thường theo khối xóa.
+
+Câu 160 — A. Thời gian chờ sector quay đến vị trí đầu đọc (trang 20)
+Giải thích: Độ trễ quay là thời gian chờ sector đích quay đến dưới đầu đọc.
+
+Câu 161 — A. Laser và hệ thống thấu kính, cảm biến quang (trang 20)
+Giải thích: Laser chiếu lên bề mặt đĩa, còn hệ thấu kính và cảm biến thu tín hiệu ánh sáng phản xạ.
+
+Câu 162 — B. Phân bố parity trên các đĩa (trang 20)
+Giải thích: RAID 5 phân bố các khối parity giữa các đĩa, giúp tránh dồn các lần ghi parity vào một đĩa riêng.
+
+Câu 163 — C. So sánh với một phần nội dung được lưu (trang 20)
+Giải thích: Truy nhập liên kết tìm mục theo nội dung hoặc khóa lưu trong mục.
+
+Câu 164 — A. Khi khối đó bị thay thế (trang 20)
+Giải thích: Một khối đã sửa phải được ghi về bộ nhớ trước khi dòng chứa khối đó được dùng để thay thế.
+
+Câu 165 — B. Tia cực tím (trang 20)
+Giải thích: EPROM thông thường được chiếu tia cực tím qua cửa sổ trên vỏ chip để xóa nội dung.
+
+Câu 166 — C. SRAM (trang 20)
+Giải thích: SRAM có độ trễ thấp và không cần làm tươi, phù hợp để xây dựng cache.
+
+Câu 167 — B. 10 (trang 20)
+Giải thích: Offset cần log₂16 = 4 bit, chỉ số set cần log₂64 = 6 bit. Tag còn 20 − 4 − 6 = 10 bit.
+
+Câu 168 — C. 4 (trang 21)
+Giải thích: Mỗi way cung cấp một line trong mỗi set, nên cache 4-way có 4 line mỗi set.
+
+Câu 169 — D. DRAM (trang 21)
+Giải thích: Ô DRAM thường dùng một transistor và một tụ điện nên có mật độ cao và chi phí mỗi bit thấp hơn SRAM.
+
+Câu 170 — C. Máy chủ (trang 21)
+Giải thích: SAN cung cấp lưu trữ mức khối. Máy chủ dùng các khối đó để tổ chức và quản lý hệ thống tập tin.
+
+Câu 171 — B. 80% (trang 21)
+Giải thích: Tỷ lệ hit là số lần hit chia tổng số lần truy cập: 80/100 = 80%.
+
+Câu 172 — D. 6 ms (trang 21)
+Giải thích: Truyền 8.000 bit ở 2.000.000 bit/s mất 4 ms. Cộng 2 ms truy cập được 6 ms.
+
+Câu 173 — B. Từ trường làm thay đổi hướng từ hóa (trang 21)
+Giải thích: Dòng điện qua cuộn dây tạo từ trường, làm đổi hướng từ hóa của vùng cần ghi trên đĩa.
+
+Câu 174 — A. So sánh tag của các dòng đồng thời (trang 21)
+Giải thích: Khối có thể nằm ở bất kỳ dòng nào, nên tra cứu nhanh thường đòi hỏi so sánh song song các tag.
+
+Câu 175 — A. Cho phép xuất dữ liệu khi đọc (trang 21)
+Giải thích: OE là Output Enable. Khi đọc chip, tín hiệu này cho phép chip đưa dữ liệu ra các chân đầu ra.
+
+Câu 176 — C. Dùng chung các đường địa chỉ (trang 22)
+Giải thích: Các chip nhận chung địa chỉ để cung cấp những nhóm bit khác nhau của cùng một từ nhớ.
+
+Câu 177 — D. Khối được đưa vào sớm nhất trong phạm vi xét (trang 22)
+Giải thích: FIFO chọn khối vào sớm nhất trong tập hoặc phạm vi đang xét, theo thứ tự nạp.
+
+Câu 178 — A. Một phần nhỏ SRAM (trang 22)
+Giải thích: Enhanced DRAM theo mô tả của đề bổ sung một vùng SRAM nhỏ làm bộ đệm nhanh cho DRAM.
+
+Câu 179 — C. Bộ nhớ bán dẫn Flash (trang 22)
+Giải thích: Flash disk lưu dữ liệu trong bộ nhớ bán dẫn Flash, có thể giữ dữ liệu khi mất nguồn.
+
+Câu 180 — C. Tăng (trang 22)
+Giải thích: Các tầng thấp thường có chi phí mỗi bit thấp hơn nên có thể bố trí dung lượng lớn hơn.
+
+Câu 181 — C. Thời gian di chuyển đầu đọc đến track cần truy cập (trang 22)
+Giải thích: Seek time là thời gian đầu đọc/ghi di chuyển đến track đích.
+
+Câu 182 — D. Vật liệu có khả năng từ hóa (trang 22)
+Giải thích: Lớp phủ có thể từ hóa cho phép lưu bit qua trạng thái từ của những vùng trên bề mặt.
+
+Câu 183 — A. Tìm đến vị trí dữ liệu hoặc chờ đĩa quay (trang 22)
+Giải thích: Truy nhập trực tiếp đưa đầu đọc đến vùng đích. Sau đó còn phải định vị chính xác dữ liệu, chẳng hạn chờ sector quay tới.
+
+Câu 184 — B. Để chọn line bị thay thế trong set (trang 22)
+Giải thích: Khi mọi line trong set đã bận, chính sách thay thế chọn line bị đẩy ra để nạp khối mới.
+
+Câu 185 — A. 50 triệu (trang 23)
+Giải thích: Nếu mỗi chu kỳ nhớ truyền một lần, tốc độ lý tưởng là 1/(20 × 10⁻⁹ s) = 50 triệu lần/s.
+
+Câu 186 — A. Thanh ghi CPU (trang 23)
+Giải thích: Thanh ghi nằm ngay trong CPU và cung cấp dữ liệu trực tiếp cho các đơn vị thực thi, nên thường nhanh nhất trong các lựa chọn.
+
+Câu 187 — D. Điện tích trên tụ lưu bit suy giảm theo thời gian (trang 23)
+Giải thích: Điện tích của tụ trong ô DRAM bị rò theo thời gian, nên phải làm tươi định kỳ.
+
+Câu 188 — C. 12 (trang 23)
+Giải thích: Chỉ số dòng dùng log₂256 = 8 bit, offset dùng log₂16 = 4 bit. Tag có 24 − 8 − 4 = 12 bit.
+
+Câu 189 — D. 8 KiB (trang 23)
+Giải thích: Có 2¹² = 4.096 địa chỉ và mỗi địa chỉ chứa 16 bit = 2 byte. Tổng là 8.192 byte = 8 KiB.
+
+Câu 190 — C. Khối lâu nhất chưa được sử dụng (trang 23)
+Giải thích: LRU chọn khối có lần truy cập gần nhất xảy ra lâu nhất so với các khối còn lại.
+
+Câu 191 — A. 4 (trang 23)
+Giải thích: Hai bit đầu vào tạo 2² = 4 tổ hợp, tương ứng 4 đầu ra chọn.
+
+Câu 192 — B. DRAM (trang 23)
+Giải thích: DRAM có mật độ cao và chi phí mỗi bit thấp, phù hợp cho dung lượng lớn của bộ nhớ chính.
+
+Câu 193 — A. Là bộ nhớ đọc–ghi, khả biến và lưu trữ thông tin tạm thời (trang 24)
+Giải thích: RAM trong mô hình bài giảng là bộ nhớ đọc–ghi dùng để lưu tạm dữ liệu, thường mất nội dung khi tắt nguồn.
+
+Câu 194 — B. Ghi dữ liệu (trang 24)
+Giải thích: WE là Write Enable, tín hiệu cho phép ghi dữ liệu.
+
+Câu 195 — C. Chương trình điều khiển hệ thống như BIOS (trang 24)
+Giải thích: ROM và các bộ nhớ không mất dữ liệu tương tự thường giữ firmware khởi động như BIOS.
+
+Câu 196 — D. Bất kỳ dòng cache nào (trang 24)
+Giải thích: Ánh xạ liên kết toàn phần cho phép đặt mỗi khối bộ nhớ chính vào bất kỳ dòng cache nào.
+
+Câu 197 — D. Sao chép dữ liệu giữa các đĩa (Mirroring) (trang 24)
+Giải thích: RAID 1 lưu bản sao dữ liệu trên các đĩa, cho phép đọc bản còn lại khi một đĩa hỏng.
+
+Câu 198 — D. 4 (trang 24)
+Giải thích: Mỗi chip có 2K từ 8 bit. Cần 8K/2K = 4 chip để tăng số từ và giữ độ rộng 8 bit.
+
+Câu 199 — B. 5 (trang 24)
+Giải thích: Cần 5 bit để chọn một trong 32 byte của dòng vì 2⁵ = 32.
+
+Câu 200 — A. Không phụ thuộc vào vị trí đích hay vị trí truy nhập trước (trang 24)
+Giải thích: Trong mô hình lý tưởng, mọi vị trí truy cập ngẫu nhiên có cùng độ trễ, bất kể vị trí vừa truy cập.
+
+Câu 201 — C. 60 KiB (trang 24)
+Giải thích: Dung lượng là 120 × 512 = 61.440 byte. Chia cho 1.024 được 60 KiB.
+
+Câu 202 — C. Tên file và độ lệch byte (trang 25)
+Giải thích: NAS cung cấp truy cập ở mức tệp. File được nhận diện bằng tên hoặc đường dẫn, còn độ lệch chỉ vị trí dữ liệu trong file.
+
+Câu 203 — C. Cả cache và bộ nhớ chính (trang 25)
+Giải thích: Với write-through, lần ghi trúng cache cập nhật dòng cache và gửi cùng thay đổi xuống bộ nhớ chính.
+
+Câu 204 — C. Giảm thời gian truy cập dữ liệu trung bình của CPU (trang 25)
+Giải thích: Cache giữ bản sao dữ liệu thường dùng ở mức nhanh hơn, giúp giảm thời gian truy cập trung bình của CPU.
+
+Câu 205 — D. 5 (trang 25)
+Giải thích: Chỉ số set là 29 mod 8 = 5.
+
+Câu 206 — B. Một lần (trang 25)
+Giải thích: PROM thông thường là bộ nhớ lập trình một lần.
+
+Câu 207 — A. Một track được chia thành nhiều sector (trang 25)
+Giải thích: Track là rãnh tròn trên bề mặt đĩa và được chia thành nhiều sector.
+
+Câu 208 — B. Tuần tự (trang 25)
+Giải thích: Băng từ đi qua đầu đọc theo thứ tự dọc theo băng, nên truy nhập điển hình là tuần tự.
+
+Câu 209 — C. Hoạt động đồng bộ với xung nhịp (trang 25)
+Giải thích: SDRAM đồng bộ lệnh và truyền dữ liệu với xung nhịp của giao diện bộ nhớ.
+
+Câu 210 — A. Mạch Flip-Flop (trang 25)
+Giải thích: Mạch hai trạng thái ổn định kiểu flip-flop giữ bit của SRAM trong khi còn cấp nguồn.
+
+Câu 211 — B. Hệ điều hành (trang 26)
+Giải thích: Hệ điều hành quản lý việc cấp phát, thu hồi và bảo vệ vùng nhớ. Phần cứng hỗ trợ các thao tác như dịch địa chỉ.
+
+Câu 212 — D. Điện (trang 26)
+Giải thích: EEPROM là bộ nhớ có thể xóa và lập trình lại bằng điện.
+
+Câu 213 — D. Dữ liệu cần truy cập có trong cache (trang 26)
+Giải thích: Cache hit xảy ra khi cache đã có khối hợp lệ mang tag khớp với địa chỉ yêu cầu.
+
+Câu 214 — B. Chọn chip nhớ hoạt động (trang 26)
+Giải thích: CS là Chip Select, dùng để kích hoạt đúng chip nhớ trong số các chip cùng kết nối.
+
+Câu 215 — B. Số từ nhớ và độ dài mỗi từ nhớ (trang 26)
+Giải thích: Dung lượng bit bằng số từ nhớ nhân số bit trong mỗi từ nhớ.
+
+Câu 216 — D. 4 (trang 26)
+Giải thích: Giữ nguyên 2K địa chỉ và ghép song song 16/4 = 4 chip để mỗi địa chỉ có 16 bit.
+
+Câu 217 — C. Khối nhớ chứa dữ liệu yêu cầu (trang 26)
+Giải thích: Một lần đọc miss thường nạp cả khối chứa địa chỉ cần đọc để khai thác tính cục bộ không gian.
+
+Câu 218 — A. Số lần truy cập ít nhất (trang 26)
+Giải thích: LFU là Least Frequently Used, chọn khối có bộ đếm số lần truy cập thấp nhất.
+
+Câu 219 — B. Dòng 3 (trang 26)
+Giải thích: Ánh xạ trực tiếp lấy số khối modulo số dòng. 35 mod 16 = 3.
+
+Câu 220 — A. 16 (trang 27)
+Giải thích: Cần 4 nhóm để tăng từ 1K lên 4K từ và 4 chip mỗi nhóm để tăng độ rộng từ 4 lên 16 bit, tổng là 16 chip.
+
+Câu 221 — D. Một parity độc lập thứ hai (trang 27)
+Giải thích: RAID 6 bổ sung parity độc lập thứ hai, nhờ đó chịu được lỗi đồng thời của hai đĩa.
+
+Câu 222 — D. Không có dung lượng dư thừa (trang 27)
+Giải thích: RAID 0 chỉ phân dải dữ liệu qua các đĩa và không dành dung lượng cho bản sao hay parity.
+
+Câu 223 — A. Khối bộ nhớ chính đang được chứa trong dòng (trang 27)
+Giải thích: Tag phân biệt các khối bộ nhớ chính có thể nằm trong cùng dòng hoặc set cache.
+
+Câu 224 — C. Một dòng cache xác định (trang 27)
+Giải thích: Mỗi số khối quy về một dòng cố định, thường theo công thức số khối modulo số dòng cache.
+
+Câu 225 — C. 128 dòng (trang 27)
+Giải thích: Theo quy ước dung lượng cache của đề, 8 KB = 8.192 byte. Số dòng là 8.192/64 = 128.
+
+
+Chương 4. Hệ thống bus và vào-ra (câu 226–300)
+
+Câu 226 — A. Số đường dây có thể truyền bit đồng thời (trang 28)
+Giải thích: Độ rộng bus dữ liệu là số bit có thể truyền song song mỗi lần, tương ứng số đường dữ liệu.
+
+Câu 227 — C. Bộ chuyển đổi song song–nối tiếp hoặc ngược lại (trang 28)
+Giải thích: Cần mạch chuyển đổi giữa dãy bit truyền lần lượt và nhóm bit truyền song song, tùy hướng truyền.
+
+Câu 228 — A. Mô-đun DMA truyền dữ liệu giữa thiết bị vào-ra và bộ nhớ chính mà không cần CPU trực tiếp chuyển từng đơn vị dữ liệu (trang 28)
+Giải thích: CPU thiết lập giao dịch, sau đó bộ điều khiển DMA chuyển dữ liệu giữa I/O và bộ nhớ mà CPU không phải chép từng đơn vị.
+
+Câu 229 — B. Thay đổi tính phân cực của ánh sáng (trang 28)
+Giải thích: Điện áp làm đổi hướng sắp xếp của tinh thể lỏng, điều chỉnh trạng thái phân cực và lượng ánh sáng qua các bộ lọc.
+
+Câu 230 — A. Hoạt động theo chương trình riêng (trang 28)
+Giải thích: Bộ xử lý I/O có thể thực hiện chương trình riêng để điều phối các tác vụ vào-ra.
+
+Câu 231 — B. Mô-đun vào-ra (trang 28)
+Giải thích: Mô-đun I/O gửi lệnh điều khiển, còn logic trên thiết bị diễn giải lệnh và thực hiện thao tác tương ứng.
+
+Câu 232 — A. Logic phân xử được bố trí trên các mô-đun (trang 28)
+Giải thích: Các mô-đun tham gia phân xử bằng logic được phân bố trên nhiều mô-đun, cùng xác định bên được dùng bus.
+
+Câu 233 — C. Truyền địa chỉ xác định ô nhớ hoặc cổng vào-ra (trang 28)
+Giải thích: Bus địa chỉ xác định ô nhớ hoặc cổng I/O là đối tượng của giao dịch.
+
+Câu 234 — A. (0, 2, 7) (trang 29)
+Giải thích: Mỗi cylinder có 4 × 32 = 128 sector. LBA 70 cho C = 0, H = 70 chia nguyên cho 32 = 2, S = (70 mod 32) + 1 = 7.
+
+Câu 235 — B. Thiết bị truyền thông (trang 29)
+Giải thích: NIC nối máy tính với mạng để gửi và nhận dữ liệu, nên là thiết bị truyền thông.
+
+Câu 236 — C. Nhiều đường dữ liệu song song (trang 29)
+Giải thích: Muốn gửi nhiều bit cùng thời điểm, truyền song song dùng nhiều đường dữ liệu song song.
+
+Câu 237 — C. Giữ tạm dữ liệu khi trao đổi với mô-đun vào-ra (trang 29)
+Giải thích: Bộ đệm giữ dữ liệu tạm thời, giúp bù chênh lệch tốc độ giữa thiết bị và mô-đun I/O.
+
+Câu 238 — C. USB Hub (trang 29)
+Giải thích: USB hub tạo thêm các cổng USB hạ lưu từ một kết nối USB phía máy chủ.
+
+Câu 239 — B. 32 (trang 29)
+Giải thích: EISA mở rộng bus ISA với đường dữ liệu rộng 32 bit.
+
+Câu 240 — A. Gửi ngắt báo kết thúc cho CPU (trang 29)
+Giải thích: Trong mô hình đếm số đơn vị còn lại của đề, bộ đếm về 0 khi truyền xong và DMAC gửi ngắt báo CPU.
+
+Câu 241 — B. 132 MB/s (trang 29)
+Giải thích: 32 bit = 4 byte mỗi chu kỳ. Băng thông lý tưởng là 33 triệu × 4 = 132 MB/s.
+
+Câu 242 — D. Yêu cầu quyền điều khiển bus (trang 30)
+Giải thích: BRQ là tín hiệu một mô-đun phát để xin quyền làm chủ bus.
+
+Câu 243 — C. Cấp quyền sử dụng bus (trang 30)
+Giải thích: BGT là tín hiệu báo quyền sử dụng bus được cấp cho mô-đun yêu cầu.
+
+Câu 244 — C. Cho phép gắn hoặc tháo thiết bị trong khi hệ thống hoạt động (trang 30)
+Giải thích: Hot-plugging cho phép gắn hoặc tháo thiết bị SATA khi hệ thống đang chạy, nếu phần cứng và phần mềm hỗ trợ.
+
+Câu 245 — B. Số mô-đun vào-ra bị giới hạn bởi số đường ngắt (trang 30)
+Giải thích: Với một đường yêu cầu dành riêng cho mỗi mô-đun, số mô-đun bị giới hạn bởi số đường ngắt sẵn có.
+
+Câu 246 — B. Một dây nguồn và một dây mass (trang 30)
+Giải thích: Cáp USB bốn dây kiểu này có cặp dữ liệu D+ và D−, dây nguồn VBUS và dây mass GND.
+
+Câu 247 — A. 49 (trang 30)
+Giải thích: Bộ đếm số word còn lại giảm từ 80 xuống 80 − 31 = 49.
+
+Câu 248 — A. Bus Arbiter (trang 30)
+Giải thích: Bộ phân xử bus (Bus Arbiter) nhận yêu cầu và quyết định mô-đun nào được cấp quyền dùng bus.
+
+Câu 249 — A. Point-to-point (trang 30)
+Giải thích: Một cổng nối trực tiếp với một thiết bị là kết nối điểm-điểm (point-to-point).
+
+Câu 250 — C. Xung nhịp Clock (trang 30)
+Giải thích: Bus đồng bộ quy định thời điểm truyền và lấy mẫu tín hiệu dựa trên các chu kỳ của xung nhịp chung.
+
+Câu 251 — D. Dựa vào việc hoàn tất sự kiện trước (trang 31)
+Giải thích: Bus bất đồng bộ thường dùng bắt tay. Bên nhận xác nhận bước hiện tại để bên gửi có thể tiếp tục bước kế tiếp.
+
+Câu 252 — A. Chuyển đổi dữ liệu giữa bên ngoài và bên trong thiết bị (trang 31)
+Giải thích: Khối chuyển đổi tín hiệu biến đổi giữa dạng dữ liệu hoặc tín hiệu bên ngoài và dạng thiết bị xử lý bên trong.
+
+Câu 253 — C. Card âm thanh (trang 31)
+Giải thích: Card âm thanh có thể dùng PCI để giao tiếp với hệ thống.
+
+Câu 254 — B. Song song (trang 31)
+Giải thích: LPT là cổng máy in truyền thống dùng giao tiếp song song.
+
+Câu 255 — B. Số từ dữ liệu cần truyền (trang 31)
+Giải thích: Bộ đếm được nạp số word cần truyền và theo dõi số word còn lại trong mô hình của đề.
+
+Câu 256 — D. Tự động thiết lập cấu hình thiết bị (trang 31)
+Giải thích: PCI cung cấp không gian cấu hình, cho phép hệ thống nhận diện thiết bị và tự cấp tài nguyên.
+
+Câu 257 — D. Kim tác động qua băng mực (trang 31)
+Giải thích: Các kim gõ qua băng mực lên giấy, tạo những chấm ghép thành ký tự hoặc hình.
+
+Câu 258 — C. Giảm một đơn vị (trang 31)
+Giải thích: Trong mô hình của đề, mỗi word truyền thành công làm số word còn lại giảm đi 1.
+
+Câu 259 — A. Xác nhận chấp nhận ngắt (trang 31)
+Giải thích: INTA là Interrupt Acknowledge, tín hiệu CPU phát để xác nhận đã chấp nhận yêu cầu ngắt.
+
+Câu 260 — D. Chuyển tín hiệu đến mô-đun kế tiếp (trang 32)
+Giải thích: Mô-đun không yêu cầu ngắt chuyển INTA xuống thiết bị tiếp theo trong chuỗi.
+
+Câu 261 — C. 8 byte (trang 32)
+Giải thích: 64 bit chia 8 bit mỗi byte được 8 byte mỗi lần truyền lý tưởng.
+
+Câu 262 — B. Lớp huỳnh quang (trang 32)
+Giải thích: Tia điện tử kích thích lớp huỳnh quang trên mặt trong màn hình, làm lớp này phát sáng.
+
+Câu 263 — C. Programmed I/O, Interrupt-driven I/O, DMA (trang 32)
+Giải thích: Ba cách điều khiển truyền được xét là vào-ra bằng chương trình, vào-ra điều khiển bằng ngắt và DMA.
+
+Câu 264 — B. Ghi cổng vào-ra (trang 32)
+Giải thích: IOW là I/O Write, báo giao dịch ghi dữ liệu vào một cổng I/O.
+
+Câu 265 — D. Vị trí chương trình phục vụ ngắt tương ứng (trang 32)
+Giải thích: Vector ngắt xác định vị trí trình phục vụ ngắt, chẳng hạn bằng cách chọn mục tương ứng trong bảng vector.
+
+Câu 266 — D. Chu kỳ CPU không sử dụng bus (trang 32)
+Giải thích: Transparent DMA tận dụng các chu kỳ bus mà CPU không sử dụng.
+
+Câu 267 — B. Kết nối sử dụng 8 lane (trang 32)
+Giải thích: PCIe x8 gộp 8 làn truyền nối tiếp (lane) trong một liên kết.
+
+Câu 268 — A. Có không gian địa chỉ I/O riêng (trang 32)
+Giải thích: Isolated I/O dành một không gian địa chỉ riêng cho các cổng, phân biệt với không gian địa chỉ bộ nhớ.
+
+Câu 269 — C. Yêu cầu không bị cấm có mức ưu tiên cao nhất (trang 33)
+Giải thích: Trong các yêu cầu hợp lệ chưa bị che, PIC chọn yêu cầu ưu tiên cao nhất.
+
+Câu 270 — C. 2 (trang 33)
+Giải thích: Ở cấu hình một bus với DMAC và I/O tách rời, dữ liệu đi qua DMAC. Một lần dùng bus cho chặng giữa thiết bị I/O và DMAC, một lần cho chặng giữa DMAC và bộ nhớ.
+
+Câu 271 — D. RAM (trang 33)
+Giải thích: Bus bộ nhớ chính nối tới mô-đun RAM để trao đổi địa chỉ, dữ liệu và tín hiệu điều khiển.
+
+Câu 272 — C. Truyền dữ liệu giữa CPU, bộ nhớ và các mô-đun vào-ra (trang 33)
+Giải thích: Bus dữ liệu mang nội dung trao đổi, gồm toán hạng hoặc lệnh, giữa CPU, bộ nhớ và các mô-đun I/O.
+
+Câu 273 — A. ATA (trang 33)
+Giải thích: Trong cách gọi của đề, IDE là tên thường dùng cho giao diện ATA song song dùng với ổ đĩa.
+
+Câu 274 — B. Kiểm tra trạng thái thiết bị bằng cơ chế thăm dò (Polling) (trang 33)
+Giải thích: CPU đọc lặp lại thanh ghi trạng thái đến khi thiết bị báo sẵn sàng. Cơ chế này gọi là polling.
+
+Câu 275 — B. Do khác biệt về tốc độ, nguyên tắc hoạt động và khuôn dạng dữ liệu (trang 33)
+Giải thích: Mô-đun I/O nối ghép và điều phối các thành phần khác nhau về tốc độ, cách hoạt động và định dạng tín hiệu.
+
+Câu 276 — D. IN và OUT (trang 33)
+Giải thích: Trên 8086, IN đọc từ cổng được định địa chỉ riêng và OUT ghi dữ liệu ra cổng.
+
+Câu 277 — A. Địa chỉ ngăn nhớ chứa dữ liệu (trang 33)
+Giải thích: Thanh ghi địa chỉ của DMAC giữ địa chỉ bộ nhớ cho đơn vị dữ liệu hiện tại hoặc tiếp theo, tùy thời điểm quan sát.
+
+Câu 278 — B. Bus vào-ra (trang 34)
+Giải thích: Cấu hình có bus I/O riêng đặt các thiết bị ngoại vi trên bus vào-ra tách khỏi bus hệ thống.
+
+Câu 279 — A. Tạm chiếm từng chu kỳ bus để truyền một word (trang 34)
+Giải thích: Cycle stealing cấp bus cho DMA theo từng chu kỳ truyền, sau đó các bên khác có thể sử dụng bus.
+
+Câu 280 — D. Head (trang 34)
+Giải thích: CHS là Cylinder–Head–Sector. H xác định đầu từ hoặc bề mặt tương ứng.
+
+Câu 281 — A. Một cổng có thể nối với nhiều thiết bị (trang 34)
+Giải thích: Kết nối điểm-đa điểm cho phép nhiều thiết bị dùng chung một cổng hoặc một tuyến kết nối.
+
+Câu 282 — D. Point-to-Point Serial Links (trang 34)
+Giải thích: PCIe dùng các liên kết nối tiếp điểm-điểm giữa từng cặp thiết bị hoặc với switch.
+
+Câu 283 — C. Lệnh truy nhập dữ liệu bộ nhớ (trang 34)
+Giải thích: Cổng nằm trong không gian địa chỉ bộ nhớ, nên CPU truy cập bằng lệnh đọc/ghi bộ nhớ thông thường.
+
+Câu 284 — D. Phát hiện sự thay đổi phản xạ ánh sáng (trang 34)
+Giải thích: Cảm biến thu ảnh từ ánh sáng phản xạ và so sánh các khung hình kế tiếp để suy ra dịch chuyển trên bề mặt.
+
+Câu 285 — B. CPU có thể thực hiện công việc khác trong khi chờ thiết bị sẵn sàng (trang 34)
+Giải thích: Thiết bị báo sẵn sàng bằng ngắt, nhờ đó CPU có thể làm việc khác trong thời gian chờ.
+
+Câu 286 — C. Không gian địa chỉ bộ nhớ (trang 34)
+Giải thích: Memory-mapped I/O dành vùng địa chỉ trong không gian bộ nhớ cho các thanh ghi của thiết bị.
+
+Câu 287 — B. Tăng tốc hiển thị đồ họa 3D và hình động (trang 35)
+Giải thích: AGP cung cấp giao tiếp chuyên cho bộ điều hợp đồ họa nhằm tăng hiệu năng hiển thị, đặc biệt là đồ họa 3D.
+
+Câu 288 — D. Lỗi của thiết bị ngoại vi (trang 35)
+Giải thích: Mô-đun I/O theo dõi và báo lỗi của thiết bị hoặc quá trình truyền vào-ra về cho CPU.
+
+Câu 289 — B. Đọc bộ nhớ (trang 35)
+Giải thích: MEMR là Memory Read, tín hiệu yêu cầu bộ nhớ đưa dữ liệu của địa chỉ đang chọn lên bus dữ liệu.
+
+Câu 290 — B. 64 KB (trang 35)
+Giải thích: Có 2¹⁶ = 65.536 địa chỉ, mỗi địa chỉ ứng với một byte. Tổng là 64 KiB, ghi là 64 KB trong đề.
+
+Câu 291 — D. 8 (trang 35)
+Giải thích: Bus ISA đời PC/XT truyền dữ liệu theo độ rộng 8 bit.
+
+Câu 292 — C. Thứ tự CPU hỏi các mô-đun (trang 35)
+Giải thích: CPU hỏi các mô-đun theo thứ tự phần mềm quy định. Mô-đun có yêu cầu được hỏi trước sẽ được chọn trước.
+
+Câu 293 — B. 16 (trang 35)
+Giải thích: PC/AT mở rộng bus ISA lên độ rộng dữ liệu 16 bit và hỗ trợ card ISA 8 bit.
+
+Câu 294 — A. Nối tiếp (trang 35)
+Giải thích: COM truyền thống là cổng nối tiếp, thường dùng giao tiếp theo chuẩn RS-232.
+
+Câu 295 — A. Truyền xong cả khối dữ liệu (trang 35)
+Giải thích: Ở chế độ truyền khối, DMAC giữ quyền bus để truyền cả khối trước khi nhả bus trong mô hình của đề.
+
+Câu 296 — A. Thông tin trạng thái và điều khiển của cổng I/O (trang 36)
+Giải thích: Thanh ghi trạng thái/điều khiển chứa các bit như sẵn sàng, bận, lỗi và các bit cấu hình hoặc lệnh điều khiển I/O.
+
+Câu 297 — D. Truy nhập không gian bộ nhớ hay không gian vào-ra (trang 36)
+Giải thích: Tín hiệu điều khiển giúp giải mã giao dịch hướng tới bộ nhớ hay cổng I/O, dù giá trị địa chỉ có thể giống nhau.
+
+Câu 298 — A. Bus hệ thống chỉ phục vụ một yêu cầu trao đổi dữ liệu tại một thời điểm (trang 36)
+Giải thích: Trong mô hình đơn bus của đề, các mô-đun chia sẻ một tuyến bus và mỗi thời điểm bus phục vụ một yêu cầu.
+
+Câu 299 — A. Nối tiếp và song song (trang 36)
+Giải thích: Họ giao tiếp SCSI có dạng song song truyền thống và dạng nối tiếp như SAS (Serial Attached SCSI).
+
+Câu 300 — D. 292 (trang 36)
+Giải thích: Dùng LBA = (C × số head + H) × số sector/track + (S − 1). Thay số được (2 × 4 + 1) × 32 + 4 = 292.
