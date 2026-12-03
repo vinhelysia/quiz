@@ -1,0 +1,5115 @@
+{
+  "chapter_id": "ai-on-tap-300",
+  "title": "Đề ôn tập Nhập môn Trí tuệ nhân tạo (300 câu)",
+  "source_file": "NhapMonAI_OnTap.pdf",
+  "language": "vi",
+  "math_format": {
+    "type": "latex",
+    "inline_delimiter": "$",
+    "block_delimiter": "$$",
+    "renderer_hint": "KaTeX"
+  },
+  "question_type": "single_choice",
+  "questions": [
+    {
+      "id": "ai-on-tap-001",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 1. Trong phân tích tìm kiếm, ký hiệu d thường mô tả đại lượng nào?",
+      "options": {
+        "A": "Số lớp ẩn của mạng",
+        "B": "Độ sâu của lời giải nông nhất",
+        "C": "Số biến của CSP",
+        "D": "Chi phí ước lượng của node"
+      },
+      "correct_answer": "B",
+      "explanation": "Trong phân tích tìm kiếm, d là độ sâu của lời giải nông nhất tính từ nút gốc."
+    },
+    {
+      "id": "ai-on-tap-002",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 2. Stack chứa [A,B,C] từ đáy lên đỉnh. Phần tử lấy ra tiếp theo theo LIFO là gì?",
+      "options": {
+        "A": "A",
+        "B": "Không phần tử nào",
+        "C": "B",
+        "D": "C"
+      },
+      "correct_answer": "D",
+      "explanation": "Stack lấy phần tử thêm sau cùng trước. C nằm ở đỉnh nên được lấy trước."
+    },
+    {
+      "id": "ai-on-tap-003",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 3. Trong bài toán tìm một phòng có máy chiếu, điều kiện “phòng hiện tại có máy chiếu” đóng vai trò gì?",
+      "options": {
+        "A": "Goal test",
+        "B": "Visited set",
+        "C": "Parent pointer",
+        "D": "Initial state"
+      },
+      "correct_answer": "A",
+      "explanation": "Goal test kiểm tra trạng thái hiện tại đã thỏa điều kiện đích, ở đây là phòng có máy chiếu."
+    },
+    {
+      "id": "ai-on-tap-004",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 4. Biết parent(G)=M, parent(M)=K, parent(K)=S. Đường đi khôi phục từ S tới G là gì?",
+      "options": {
+        "A": "K–S–G–M",
+        "B": "S–M–K–G",
+        "C": "S–K–M–G",
+        "D": "G–K–M–S"
+      },
+      "correct_answer": "C",
+      "explanation": "Lần ngược các nút cha được G → M → K → S. Đảo thứ tự được S → K → M → G."
+    },
+    {
+      "id": "ai-on-tap-005",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 5. Frontier UCS có ba node với g(P)=9, g(Q)=2, g(R)=6. Node nào được lấy ra tiếp theo?",
+      "options": {
+        "A": "Q",
+        "B": "P",
+        "C": "Cả ba đồng thời",
+        "D": "R"
+      },
+      "correct_answer": "A",
+      "explanation": "UCS lấy nút có chi phí tích lũy g nhỏ nhất. Q có g = 2."
+    },
+    {
+      "id": "ai-on-tap-006",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 6. Tiêu chí completeness của thuật toán tìm kiếm trả lời câu hỏi nào?",
+      "options": {
+        "A": "Có tìm được lời giải khi lời giải tồn tại, với các điều kiện đã xét?",
+        "B": "Có luôn tìm được lời giải với chi phí nhỏ nhất không?",
+        "C": "Có sử dụng ít bộ nhớ hơn mọi thuật toán khác không?",
+        "D": "Có luôn mở rộng ít nút nhất trong mọi trường hợp không?"
+      },
+      "correct_answer": "A",
+      "explanation": "Completeness xét khả năng tìm ra lời giải khi có lời giải, dưới các giả thiết áp dụng."
+    },
+    {
+      "id": "ai-on-tap-007",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 7. Theo quy ước kiểm tra goal khi lấy node ra, vì sao UCS không nên dừng ngay khi vừa sinh node đích?",
+      "options": {
+        "A": "Node đích phải nằm ở độ sâu 1",
+        "B": "Mọi node sinh ra đều có chi phí 0",
+        "C": "Có thể còn đường chi phí thấp hơn chưa được xét",
+        "D": "Node đích không bao giờ có parent"
+      },
+      "correct_answer": "C",
+      "explanation": "Khi mới sinh đích, frontier vẫn có thể chứa một đường dẫn tới đích với tổng chi phí thấp hơn."
+    },
+    {
+      "id": "ai-on-tap-008",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        1
+      ],
+      "question": "Câu 8. Trong UCS, một state đang có chi phí tạm thời 12; sau đó phát hiện đường tới state đó có chi phí 7. Cần làm gì?",
+      "options": {
+        "A": "Cộng hai chi phí thành 19",
+        "B": "Bỏ đường mới vì state đã được phát hiện",
+        "C": "Giữ 12 vì được ghi nhận trước",
+        "D": "Cập nhật chi phí tốt hơn thành 7"
+      },
+      "correct_answer": "D",
+      "explanation": "Đường mới giảm g từ 12 xuống 7, nên cần cập nhật chi phí và nút cha theo đường mới."
+    },
+    {
+      "id": "ai-on-tap-009",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 9. Cấu trúc nào có thể thay thế stack tường minh khi cài đặt DFS?",
+      "options": {
+        "A": "Ngăn xếp lời gọi hàm đệ quy",
+        "B": "Ma trận nhầm lẫn",
+        "C": "Bảng xác suất có điều kiện",
+        "D": "Hàm kích hoạt sigmoid"
+      },
+      "correct_answer": "A",
+      "explanation": "Các lời gọi đệ quy tạo ngăn xếp LIFO, cho phép DFS đi sâu rồi quay lui."
+    },
+    {
+      "id": "ai-on-tap-010",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 10. Robot bắt đầu tại kho K. Thành phần nào của mô hình nhận giá trị K?",
+      "options": {
+        "A": "Initial state",
+        "B": "Goal test",
+        "C": "Branching factor",
+        "D": "Explored set"
+      },
+      "correct_answer": "A",
+      "explanation": "K là vị trí của robot trước khi thực hiện hành động đầu tiên, tức trạng thái ban đầu."
+    },
+    {
+      "id": "ai-on-tap-011",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 11. Một queue FIFO có thứ tự [K,L,M] từ đầu đến cuối; thêm N rồi lấy một phần tử. Phần tử được lấy là gì?",
+      "options": {
+        "A": "M",
+        "B": "L",
+        "C": "K",
+        "D": "N"
+      },
+      "correct_answer": "C",
+      "explanation": "N được thêm ở cuối queue. FIFO vẫn lấy K ở đầu queue trước."
+    },
+    {
+      "id": "ai-on-tap-012",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 12. Đồ thị vô hướng có các cạnh S–U, U–V, V–G, S–W, W–X, X–Y, Y–G. Mọi cạnh cùng chi phí. BFS tìm được đường S đến G ít nhất bao nhiêu cạnh?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "6"
+      },
+      "correct_answer": "A",
+      "explanation": "S → U → V → G có 3 cạnh, còn nhánh S → W → X → Y → G có 4 cạnh."
+    },
+    {
+      "id": "ai-on-tap-013",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 13. Đồ thị có S→X chi phí 4, X→G chi phí 2, S→Y chi phí 1, Y→G chi phí 8, S→G chi phí",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "9",
+        "D": "10"
+      },
+      "correct_answer": "A",
+      "explanation": "Các đường qua X, qua Y và đi thẳng có chi phí lần lượt 6, 9 và 10. UCS trả về 6."
+    },
+    {
+      "id": "ai-on-tap-014",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 14. Một node đã được sinh ra và đang đợi đến lượt xử lý. Node này thuộc tập nào của quá trình search?",
+      "options": {
+        "A": "Tập hành động bị cấm",
+        "B": "Tập mục tiêu đã xác nhận",
+        "C": "Tập cạnh của đường lời giải cuối cùng",
+        "D": "Frontier"
+      },
+      "correct_answer": "D",
+      "explanation": "Frontier chứa các nút đã được sinh và còn chờ mở rộng."
+    },
+    {
+      "id": "ai-on-tap-015",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 15. Vì sao BFS có thể cần bộ nhớ lớn trên cây phân nhánh rộng?",
+      "options": {
+        "A": "Mỗi cạnh phải được chuyển thành một luật logic",
+        "B": "Chỉ lưu duy nhất node gốc",
+        "C": "Phải lưu nhiều node ở các mức đang chờ xử lý",
+        "D": "Không bao giờ lưu trạng thái mới"
+      },
+      "correct_answer": "C",
+      "explanation": "BFS mở rộng lần lượt theo độ sâu. Số nút cùng chờ xử lý ở một mức có thể tăng nhanh theo độ phân nhánh."
+    },
+    {
+      "id": "ai-on-tap-016",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        2
+      ],
+      "question": "Câu 16. Một đường đi gồm ba hành động có chi phí 4, 6 và 1. Path cost của đường này là bao nhiêu?",
+      "options": {
+        "A": "6",
+        "B": "24",
+        "C": "7",
+        "D": "11"
+      },
+      "correct_answer": "D",
+      "explanation": "Chi phí đường đi bằng tổng chi phí các hành động: 4 + 6 + 1 = 11."
+    },
+    {
+      "id": "ai-on-tap-017",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 17. Một cây tìm kiếm có mỗi node tối đa 4 node con. Branching factor tối đa b bằng bao nhiêu?",
+      "options": {
+        "A": "16",
+        "B": "4",
+        "C": "1",
+        "D": "8"
+      },
+      "correct_answer": "B",
+      "explanation": "Branching factor tối đa là số nút con lớn nhất của một nút, bằng 4."
+    },
+    {
+      "id": "ai-on-tap-018",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 18. Transition model nhận state S và action a để xác định đại lượng nào?",
+      "options": {
+        "A": "State thu được sau khi thực hiện a",
+        "B": "Tên thuật toán thích hợp",
+        "C": "Chi phí của mọi lời giải tối ưu",
+        "D": "Số lần tìm kiếm đã chạy"
+      },
+      "correct_answer": "A",
+      "explanation": "Mô hình chuyển trạng thái xác định trạng thái kế tiếp khi áp dụng hành động a tại S. Trong mô hình ngẫu nhiên, nó có thể cho phân phối trạng thái kế tiếp."
+    },
+    {
+      "id": "ai-on-tap-019",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 19. Tập hợp toàn bộ các cấu hình hợp lệ của một bài toán được gọi là gì?",
+      "options": {
+        "A": "Priority queue",
+        "B": "Goal test",
+        "C": "Parent chain",
+        "D": "State space"
+      },
+      "correct_answer": "D",
+      "explanation": "State space là tập tất cả trạng thái hợp lệ của bài toán."
+    },
+    {
+      "id": "ai-on-tap-020",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 20. Hai đường đi khác nhau cùng kết thúc tại một state. Trong search tree, điều gì có thể xảy ra?",
+      "options": {
+        "A": "State đó xuất hiện ở hai node khác nhau",
+        "B": "State đó không thể xuất hiện",
+        "C": "Hai đường bắt buộc có cùng chi phí",
+        "D": "Cây tìm kiếm chỉ còn một node"
+      },
+      "correct_answer": "A",
+      "explanation": "Nút của cây tìm kiếm biểu diễn một đường đi cụ thể. Hai đường khác nhau có thể kết thúc ở cùng trạng thái."
+    },
+    {
+      "id": "ai-on-tap-021",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 21. Điều gì có thể làm DFS tìm được đường khác khi chạy trên cùng một đồ thị?",
+      "options": {
+        "A": "Đổi đơn vị hiển thị bộ nhớ",
+        "B": "Đổi màu hình vẽ đồ thị",
+        "C": "Thay đổi thứ tự xét các nhánh",
+        "D": "Đổi tên biến đếm số node nhưng giữ nguyên thuật toán"
+      },
+      "correct_answer": "C",
+      "explanation": "DFS đi sâu theo nhánh được xét trước, nên đổi thứ tự xét nhánh có thể đổi lời giải tìm thấy đầu tiên."
+    },
+    {
+      "id": "ai-on-tap-022",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 22. Tại vị trí không có thang máy, thao tác “đi thang máy” nên được xử lý thế nào trong mô hình search?",
+      "options": {
+        "A": "Luôn thêm vào mọi state",
+        "B": "Đặt làm trạng thái đích",
+        "C": "Không đưa vào danh sách action hợp lệ tại vị trí đó",
+        "D": "Gán làm chi phí toàn bộ đường đi"
+      },
+      "correct_answer": "C",
+      "explanation": "Danh sách hành động hợp lệ phụ thuộc vào trạng thái. Đi thang máy không khả dụng tại vị trí này."
+    },
+    {
+      "id": "ai-on-tap-023",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 23. Trong bài toán robot đi giữa các phòng, mô tả nào phù hợp làm state?",
+      "options": {
+        "A": "Robot hiện ở phòng R2",
+        "B": "Robot cần tìm đường nhanh nhất",
+        "C": "Tổng số lần chạy chương trình",
+        "D": "Thuật toán sẽ dùng stack"
+      },
+      "correct_answer": "A",
+      "explanation": "Vị trí hiện tại ở R2 mô tả một cấu hình của robot trong bài toán."
+    },
+    {
+      "id": "ai-on-tap-024",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        3
+      ],
+      "question": "Câu 24. Khi đồ thị có chu trình, graph search dùng visited để hạn chế điều gì?",
+      "options": {
+        "A": "Việc tạo trạng thái ban đầu",
+        "B": "Việc tính chi phí của cạnh",
+        "C": "Việc xử lý lặp lại trạng thái đã gặp",
+        "D": "Việc xác định mục tiêu"
+      },
+      "correct_answer": "C",
+      "explanation": "Visited giúp nhận ra trạng thái đã gặp, tránh mở rộng lặp qua các chu trình."
+    },
+    {
+      "id": "ai-on-tap-025",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 25. Vì sao heuristic quá tốn thời gian tính có thể không hữu ích?",
+      "options": {
+        "A": "Heuristic càng chậm luôn càng chính xác",
+        "B": "Mọi heuristic phải được tính bằng tay",
+        "C": "Heuristic chỉ dùng được một lần",
+        "D": "Chi phí tính heuristic có thể làm giảm lợi ích của việc giảm số node mở rộng"
+      },
+      "correct_answer": "D",
+      "explanation": "Đánh giá heuristic tốn thời gian ở mỗi nút. Phần chi phí đó có thể triệt tiêu thời gian tiết kiệm nhờ mở rộng ít nút."
+    },
+    {
+      "id": "ai-on-tap-026",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 26. Cạnh X→Y có chi phí 3, h(X)=8 và h(Y)=4. Điều kiện consistency h(X) ≤ c(X,Y)+h(Y) có được thỏa trên cạnh này không?",
+      "options": {
+        "A": "Có, vì 3 dương",
+        "B": "Không, vì 8 lớn hơn 7",
+        "C": "Có, vì 8 lớn hơn 4",
+        "D": "Không thể kiểm tra nếu chưa biết số node"
+      },
+      "correct_answer": "B",
+      "explanation": "Điều kiện yêu cầu 8 ≤ 3 + 4 = 7. Bất đẳng thức sai nên heuristic thiếu nhất quán trên cạnh này."
+    },
+    {
+      "id": "ai-on-tap-027",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 27. Greedy chọn một đường có vẻ gần đích nhưng cuối cùng đường đó rất đắt. Nhận xét nào đúng?",
+      "options": {
+        "A": "Mọi heuristic đều bằng chi phí thật",
+        "B": "Greedy luôn trả đường tối ưu toàn cục",
+        "C": "Greedy không đảm bảo tối ưu chi phí",
+        "D": "Greedy không dùng frontier"
+      },
+      "correct_answer": "C",
+      "explanation": "Greedy Best-First ưu tiên h nhỏ và bỏ qua g. Đường có vẻ gần đích vẫn có thể đắt."
+    },
+    {
+      "id": "ai-on-tap-028",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 28. Một node trong A* có chi phí đã đi là 8 và chi phí ước lượng còn lại là 5. Tính f(n).",
+      "options": {
+        "A": "40",
+        "B": "3",
+        "C": "8",
+        "D": "13"
+      },
+      "correct_answer": "D",
+      "explanation": "A* dùng f(n) = g(n) + h(n) = 8 + 5 = 13."
+    },
+    {
+      "id": "ai-on-tap-029",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 29. Trong quy ước trò chơi hai người đối kháng, người chơi MIN hướng tới điều gì?",
+      "options": {
+        "A": "Tăng utility của MAX bằng mọi giá",
+        "B": "Giảm số lớp ẩn",
+        "C": "Chọn ngẫu nhiên mọi nước đi",
+        "D": "Giảm utility nhìn từ phía MAX"
+      },
+      "correct_answer": "D",
+      "explanation": "MIN chọn nước đi làm utility của MAX nhỏ nhất theo mô hình đối kháng."
+    },
+    {
+      "id": "ai-on-tap-030",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 30. Frontier của Greedy Best-First Search gồm X, Y, Z với h lần lượt là 8, 3, 5. Node nào được mở rộng trước?",
+      "options": {
+        "A": "Y",
+        "B": "Z",
+        "C": "Không thể chọn nếu chưa biết g",
+        "D": "X"
+      },
+      "correct_answer": "A",
+      "explanation": "Greedy ưu tiên h nhỏ nhất trong frontier. Y có h = 3, nhỏ hơn 5 và 8."
+    },
+    {
+      "id": "ai-on-tap-031",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 31. Với h(goal)=0, tính consistent của heuristic dẫn đến tính chất nào theo bài giảng?",
+      "options": {
+        "A": "Mọi state đều là goal",
+        "B": "Mọi cạnh có chi phí bằng nhau",
+        "C": "Admissibility",
+        "D": "Mọi h(n) phải bằng 0"
+      },
+      "correct_answer": "C",
+      "explanation": "Cộng các bất đẳng thức nhất quán dọc đường tối ưu và dùng h(goal) = 0 cho h(n) ≤ chi phí tối ưu còn lại."
+    },
+    {
+      "id": "ai-on-tap-032",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        4
+      ],
+      "question": "Câu 32. Điều gì phân biệt informed search với uninformed search?",
+      "options": {
+        "A": "Uninformed search chỉ áp dụng cho trò chơi",
+        "B": "Informed search không cần trạng thái đầu",
+        "C": "Uninformed search bắt buộc có nhãn huấn luyện",
+        "D": "Informed search sử dụng thông tin ước lượng hướng tới mục tiêu"
+      },
+      "correct_answer": "D",
+      "explanation": "Informed search dùng heuristic ước lượng triển vọng đi tới đích để chọn nút."
+    },
+    {
+      "id": "ai-on-tap-033",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 33. Trong Alpha–Beta, beta biểu diễn giới hạn nào?",
+      "options": {
+        "A": "Chi phí đường đi từ gốc",
+        "B": "Số lần thay đổi heuristic",
+        "C": "Tổng utility của toàn bộ lá",
+        "D": "Giá trị tốt nhất (nhỏ nhất) MIN đã có thể bảo đảm ở phần xét"
+      },
+      "correct_answer": "D",
+      "explanation": "β là cận trên do lựa chọn tốt nhất mà MIN đã tìm được trong phần đang xét."
+    },
+    {
+      "id": "ai-on-tap-034",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 34. Khi không thể duyệt game tree tới hết vì quá lớn, biện pháp nhập môn nào được dùng?",
+      "options": {
+        "A": "Luôn mở rộng vô hạn",
+        "B": "Bỏ qua mọi nước đi của đối thủ",
+        "C": "Giới hạn độ sâu và đánh giá trạng thái tại điểm dừng",
+        "D": "Xóa toàn bộ trạng thái không phải gốc"
+      },
+      "correct_answer": "C",
+      "explanation": "Có thể dừng ở một độ sâu cố định và dùng hàm đánh giá cho trạng thái tại điểm cắt."
+    },
+    {
+      "id": "ai-on-tap-035",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 35. Khi ghi bảng A*, g(n) phải được tính từ đâu?",
+      "options": {
+        "A": "Từ số lần dùng heuristic",
+        "B": "Từ n đến đích theo đường chưa biết",
+        "C": "Từ node đích trở về node cha của n",
+        "D": "Từ trạng thái xuất phát đến n theo đường đang xét"
+      },
+      "correct_answer": "D",
+      "explanation": "g(n) là tổng chi phí các cạnh đã đi từ trạng thái xuất phát đến n trên đường đang xét."
+    },
+    {
+      "id": "ai-on-tap-036",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 36. Hai node có cùng h nhưng chi phí đã đi khác nhau. Tại sao A* có thể đánh giá chúng khác Greedy?",
+      "options": {
+        "A": "Greedy luôn xét độ sâu",
+        "B": "A* còn xét chi phí đã đi g",
+        "C": "A* bỏ qua hoàn toàn chi phí",
+        "D": "A* chỉ xét tên node"
+      },
+      "correct_answer": "B",
+      "explanation": "Greedy chỉ so h. A* so g + h nên phân biệt được hai nút có cùng h nhưng khác g."
+    },
+    {
+      "id": "ai-on-tap-037",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 37. Một cạnh trong game tree thường thể hiện gì?",
+      "options": {
+        "A": "Một nước đi làm thay đổi trạng thái trò chơi",
+        "B": "Một nhãn của dữ liệu huấn luyện",
+        "C": "Một xác suất biên",
+        "D": "Một neuron ở lớp ẩn"
+      },
+      "correct_answer": "A",
+      "explanation": "Cạnh nối trạng thái trước và sau một nước đi hợp lệ."
+    },
+    {
+      "id": "ai-on-tap-038",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 38. Với heuristic admissible, điều kiện nào phải đúng ở mọi node có đường tới đích?",
+      "options": {
+        "A": "h(n) luôn lớn hơn chi phí thực tế",
+        "B": "h(n) bắt buộc bằng g(n)",
+        "C": "h(n) không lớn hơn chi phí tối ưu thực tế còn lại",
+        "D": "h(n) chỉ phụ thuộc độ sâu"
+      },
+      "correct_answer": "C",
+      "explanation": "Admissibility yêu cầu h(n) không vượt chi phí tối ưu thực tế từ n đến đích."
+    },
+    {
+      "id": "ai-on-tap-039",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 39. Utility tại một trạng thái kết thúc trong game tree có ý nghĩa gì?",
+      "options": {
+        "A": "Số lượng feature đầu vào",
+        "B": "Số lượng node còn chờ mở rộng",
+        "C": "Giá trị đánh giá kết quả trò chơi theo quy ước",
+        "D": "Mức chi phí tính heuristic"
+      },
+      "correct_answer": "C",
+      "explanation": "Utility ở trạng thái kết thúc là giá trị kết quả, chẳng hạn thắng, hòa hoặc thua, theo góc nhìn quy định."
+    },
+    {
+      "id": "ai-on-tap-040",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 40. Alpha–Beta pruning nhằm giảm đại lượng nào so với Minimax duyệt đầy đủ?",
+      "options": {
+        "A": "Số người chơi",
+        "B": "Giá trị utility của mọi lá",
+        "C": "Số node cần xem xét",
+        "D": "Số nước đi hợp lệ trong luật trò chơi"
+      },
+      "correct_answer": "C",
+      "explanation": "Alpha–Beta bỏ qua những nhánh không thể ảnh hưởng tới giá trị Minimax, nên có thể xét ít nút hơn."
+    },
+    {
+      "id": "ai-on-tap-041",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        5
+      ],
+      "question": "Câu 41. Trong Alpha–Beta, alpha biểu diễn giới hạn nào theo quy ước bài giảng?",
+      "options": {
+        "A": "Số node đã bị cắt",
+        "B": "Độ sâu tối đa của cây",
+        "C": "Giá trị nhỏ nhất của mọi cạnh đồ thị",
+        "D": "Giá trị tốt nhất MAX đã có thể bảo đảm ở phần xét"
+      },
+      "correct_answer": "D",
+      "explanation": "α là cận dưới theo lựa chọn tốt nhất mà MAX đã tìm được trong phần đang xét."
+    },
+    {
+      "id": "ai-on-tap-042",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 42. Khi định hướng tìm đường tới đích, một hàm heuristic h(u) có ý nghĩa gì?",
+      "options": {
+        "A": "Số lần u được đưa vào hàng đợi",
+        "B": "Độ dài danh sách trạng thái đã mở rộng",
+        "C": "Chi phí riêng của cạnh đi vào u",
+        "D": "Ước lượng phần chi phí chưa đi từ u đến đích"
+      },
+      "correct_answer": "D",
+      "explanation": "h(u) ước lượng chi phí từ u tới đích. Phần chi phí đã đi thuộc g(u)."
+    },
+    {
+      "id": "ai-on-tap-043",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 43. Gốc MAX có hai con MIN. Nhánh thứ nhất có lá 8 và 4; nhánh thứ hai có lá 6 và 9. Giá trị Minimax tại gốc là bao nhiêu?",
+      "options": {
+        "A": "13",
+        "B": "8",
+        "C": "6",
+        "D": "9"
+      },
+      "correct_answer": "C",
+      "explanation": "Hai nút MIN trả về min(8, 4) = 4 và min(6, 9) = 6. Gốc MAX chọn 6."
+    },
+    {
+      "id": "ai-on-tap-044",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 44. Điều gì khiến việc tìm kiếm nước đi trong cờ khác tìm đường trên bản đồ cố định?",
+      "options": {
+        "A": "Mọi hành động luôn có chi phí bằng 0",
+        "B": "Không có trạng thái trong trò chơi",
+        "C": "Trò chơi luôn có đúng một nước đi",
+        "D": "Kết quả phụ thuộc cả lựa chọn của đối thủ"
+      },
+      "correct_answer": "D",
+      "explanation": "Trạng thái tiếp theo và kết quả còn phụ thuộc vào những nước đi mà đối thủ chọn."
+    },
+    {
+      "id": "ai-on-tap-045",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 45. Trong bản đồ đường bộ với chi phí là khoảng cách, đại lượng nào thường là một heuristic tự nhiên?",
+      "options": {
+        "A": "Khoảng cách đường chim bay tới đích",
+        "B": "Số người dùng máy tính",
+        "C": "Số ký tự tên thành phố",
+        "D": "Số lượt mở tệp bản đồ"
+      },
+      "correct_answer": "A",
+      "explanation": "Đường chim bay ước lượng khoảng cách còn lại và không dài hơn đường bộ giữa cùng hai điểm."
+    },
+    {
+      "id": "ai-on-tap-046",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 46. Khi alpha ≥ beta trong Alpha–Beta, có thể làm gì?",
+      "options": {
+        "A": "Đặt mọi utility thành 0",
+        "B": "Đổi vai trò MAX thành MIN vĩnh viễn",
+        "C": "Cắt những nhánh còn lại không ảnh hưởng quyết định",
+        "D": "Bắt buộc duyệt lại mọi lá đã xét"
+      },
+      "correct_answer": "C",
+      "explanation": "Khi α ≥ β, phần còn lại của nhánh đang xét không thể cải thiện lựa chọn của tổ tiên, nên có thể cắt."
+    },
+    {
+      "id": "ai-on-tap-047",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 47. Thay đổi thứ tự xét các node trong Alpha–Beta đúng chuẩn có thể làm thay đổi điều gì?",
+      "options": {
+        "A": "Số node được cắt tỉa",
+        "B": "Giá trị Minimax chính xác ở gốc",
+        "C": "Số người tham gia trò chơi",
+        "D": "Luật của trò chơi"
+      },
+      "correct_answer": "A",
+      "explanation": "Thứ tự tốt có thể siết α và β sớm, cắt được nhiều nút hơn. Giá trị Minimax ở gốc vẫn giữ nguyên."
+    },
+    {
+      "id": "ai-on-tap-048",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 48. Heuristic gợi ý node A có triển vọng. Có thể kết luận gì về lời giải đi qua A?",
+      "options": {
+        "A": "Mọi đường qua A đều có chi phí 0",
+        "B": "Không cần tiếp tục tìm kiếm",
+        "C": "A đáng được ưu tiên nhưng chưa chắc thuộc lời giải tối ưu",
+        "D": "A chắc chắn là đích"
+      },
+      "correct_answer": "C",
+      "explanation": "Heuristic chỉ ước lượng độ triển vọng. Cần xét thêm chi phí thực và các đường khác để kết luận tối ưu."
+    },
+    {
+      "id": "ai-on-tap-049",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "medium",
+      "source_pages": [
+        6
+      ],
+      "question": "Câu 49. Trong Hill Climbing, ridge mô tả khó khăn nào?",
+      "options": {
+        "A": "Mọi trạng thái lân cận đều có cùng giá trị đánh giá.",
+        "B": "Một trạng thái tốt hơn tất cả trạng thái lân cận.",
+        "C": "Hướng cải thiện khó đi theo các bước lân cận đơn giản.",
+        "D": "Một trạng thái có giá trị tốt nhất trên toàn không gian."
+      },
+      "correct_answer": "C",
+      "explanation": "Ridge là dạng địa hình mà hướng tăng tốt khó đi theo các bước lân cận hiện có, nên leo đồi dễ tiến chậm hoặc mắc kẹt."
+    },
+    {
+      "id": "ai-on-tap-050",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 50. Nếu X=đỏ và ràng buộc X≠Y, domain Y ban đầu là {đỏ,xanh,vàng}, forward checking thu được domain nào?",
+      "options": {
+        "A": "{đỏ}",
+        "B": "Tập rỗng",
+        "C": "{xanh,vàng}",
+        "D": "{đỏ,xanh}"
+      },
+      "correct_answer": "C",
+      "explanation": "X đã là đỏ nên loại đỏ khỏi domain Y theo X ≠ Y. Hai giá trị còn lại là xanh và vàng."
+    },
+    {
+      "id": "ai-on-tap-051",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 51. Một vùng có nhiều lời giải lân cận với cùng điểm đánh giá được gọi là gì?",
+      "options": {
+        "A": "Constraint graph",
+        "B": "Inference chain",
+        "C": "Initial state",
+        "D": "Plateau"
+      },
+      "correct_answer": "D",
+      "explanation": "Plateau là một vùng phẳng của hàm đánh giá, nơi nhiều trạng thái lân cận có cùng điểm."
+    },
+    {
+      "id": "ai-on-tap-052",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 52. CSP có ràng buộc X ≠ Y. Gán X=2, Y=2 có tính consistent không?",
+      "options": {
+        "A": "Không thể xét nếu chưa biết thuật toán",
+        "B": "Có, vì cả hai biến đã được gán",
+        "C": "Không, vì vi phạm ràng buộc đã biết",
+        "D": "Có, vì giá trị đều là số"
+      },
+      "correct_answer": "C",
+      "explanation": "X và Y cùng bằng 2 nên phép gán vi phạm trực tiếp X ≠ Y."
+    },
+    {
+      "id": "ai-on-tap-053",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 53. Một phương án có điểm rất cao nhưng vi phạm điều kiện bắt buộc. Nhận xét nào phù hợp?",
+      "options": {
+        "A": "Điểm cao chứng minh phương án khả thi",
+        "B": "Không thể xem là phương án hợp lệ nếu ràng buộc bắt buộc bị vi phạm",
+        "C": "Luôn được chọn vì điểm cao",
+        "D": "Mọi ràng buộc đều tự động mất hiệu lực"
+      },
+      "correct_answer": "B",
+      "explanation": "Một lời giải khả thi phải thỏa mọi ràng buộc bắt buộc. Điểm mục tiêu cao không bù được vi phạm."
+    },
+    {
+      "id": "ai-on-tap-054",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 54. Trong bài toán tối ưu, objective function dùng để làm gì?",
+      "options": {
+        "A": "Liệt kê tập hành động khả thi tại mỗi trạng thái.",
+        "B": "Xác định điều kiện dừng độc lập với chất lượng phương án.",
+        "C": "Gán giá trị đánh giá chất lượng phương án.",
+        "D": "Xác định các biến và miền giá trị của bài toán."
+      },
+      "correct_answer": "C",
+      "explanation": "Hàm mục tiêu gán một giá trị cho mỗi phương án để so sánh và tìm cực tiểu hoặc cực đại."
+    },
+    {
+      "id": "ai-on-tap-055",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 55. Local Search thường lưu và cải thiện đối tượng nào?",
+      "options": {
+        "A": "Nhãn của mọi mẫu kiểm tra",
+        "B": "Toàn bộ cây tìm kiếm đến mọi độ sâu",
+        "C": "Mọi bảng chân trị của KB",
+        "D": "Một lời giải hiện tại thông qua các thay đổi cục bộ"
+      },
+      "correct_answer": "D",
+      "explanation": "Local Search đi từ lời giải hiện tại tới các lời giải lân cận bằng những thay đổi cục bộ."
+    },
+    {
+      "id": "ai-on-tap-056",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 56. Complete assignment cần đáp ứng điều kiện nào về các biến?",
+      "options": {
+        "A": "Không có biến nào được gán",
+        "B": "Mọi biến phải nhận cùng một giá trị",
+        "C": "Tất cả biến đều được gán giá trị",
+        "D": "Chỉ biến đầu tiên được gán"
+      },
+      "correct_answer": "C",
+      "explanation": "Complete assignment là phép gán đã có giá trị cho tất cả biến. Tính đầy đủ và tính thỏa ràng buộc là hai điều kiện riêng."
+    },
+    {
+      "id": "ai-on-tap-057",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "medium",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 57. Sideways move có thể giúp Hill Climbing trong trường hợp nào?",
+      "options": {
+        "A": "Tăng số lớp ẩn",
+        "B": "Di chuyển giữa các phương án có cùng điểm để thoát vùng phẳng",
+        "C": "Chỉ chuyển tới phương án có điểm thấp hơn rất nhiều",
+        "D": "Tự động gán nhãn dữ liệu"
+      },
+      "correct_answer": "B",
+      "explanation": "Bước đi ngang giữ nguyên điểm và có thể đưa thuật toán tới vị trí có hàng xóm tốt hơn ở ngoài vùng phẳng."
+    },
+    {
+      "id": "ai-on-tap-058",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        7
+      ],
+      "question": "Câu 58. Random restart trong local search thực hiện ý tưởng nào?",
+      "options": {
+        "A": "Bỏ toàn bộ ràng buộc",
+        "B": "Luôn bắt đầu lại ở đúng một điểm cố định",
+        "C": "Xóa hàm mục tiêu",
+        "D": "Khởi động lại từ các lời giải ban đầu khác nhau"
+      },
+      "correct_answer": "D",
+      "explanation": "Khởi động từ các điểm ban đầu khác nhau giúp tìm kiếm ở những vùng khác nhau của không gian lời giải."
+    },
+    {
+      "id": "ai-on-tap-059",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 59. Ba vùng đôi một kề nhau, mỗi vùng chỉ được tô đỏ hoặc xanh, vùng kề phải khác màu. Có lời giải không?",
+      "options": {
+        "A": "Có, tô tất cả đỏ",
+        "B": "Có, chỉ cần đổi thứ tự vùng",
+        "C": "Không, cần ít nhất ba màu",
+        "D": "Có, tô tất cả xanh"
+      },
+      "correct_answer": "C",
+      "explanation": "Ba vùng tạo thành tam giác. Mỗi cặp cần khác màu nên phải có ít nhất ba màu."
+    },
+    {
+      "id": "ai-on-tap-060",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 60. Backtracking tránh được một phần việc thử mù nhờ đặc điểm nào?",
+      "options": {
+        "A": "Không bao giờ kiểm tra ràng buộc",
+        "B": "Bắt buộc dùng số thực ngẫu nhiên",
+        "C": "Loại bỏ nhánh gán đang vi phạm ràng buộc trước khi gán hết biến",
+        "D": "Luôn thử mọi gán hoàn chỉnh trước"
+      },
+      "correct_answer": "C",
+      "explanation": "Ràng buộc đã vi phạm ở một phép gán bộ phận thì các phép gán mở rộng nó cũng vi phạm. Có thể bỏ cả nhánh."
+    },
+    {
+      "id": "ai-on-tap-061",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 61. Nếu phép thay đổi được phép là chuyển đúng một môn sang ca khác, đâu là lịch lân cận của lịch hiện tại?",
+      "options": {
+        "A": "Lịch chỉ đổi ca của một môn",
+        "B": "Lịch đổi ca của tất cả môn",
+        "C": "Lịch xóa tất cả các ca thi",
+        "D": "Lịch thêm một môn ngoài bài toán"
+      },
+      "correct_answer": "A",
+      "explanation": "Hai lịch là lân cận khi có thể chuyển từ lịch này sang lịch kia bằng đúng một phép đổi ca cho một môn."
+    },
+    {
+      "id": "ai-on-tap-062",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 62. Trong constraint graph của bài toán tô màu bản đồ, một cạnh nối hai vùng thường biểu diễn gì?",
+      "options": {
+        "A": "Hai vùng có cùng tọa độ",
+        "B": "Hai vùng có cùng nhãn học máy",
+        "C": "Hai vùng có ràng buộc về màu",
+        "D": "Hai vùng không được xuất hiện trong domain"
+      },
+      "correct_answer": "C",
+      "explanation": "Cạnh trong đồ thị ràng buộc biểu diễn quan hệ giữa hai biến, ở đây là yêu cầu hai vùng kề khác màu."
+    },
+    {
+      "id": "ai-on-tap-063",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 63. Ba biến A,B,C có số giá trị còn hợp lệ lần lượt là 4,1,3. MRV chọn biến nào?",
+      "options": {
+        "A": "B",
+        "B": "Cả ba cùng lúc",
+        "C": "A",
+        "D": "C"
+      },
+      "correct_answer": "A",
+      "explanation": "MRV chọn biến có ít giá trị hợp lệ còn lại nhất. B chỉ còn 1 giá trị."
+    },
+    {
+      "id": "ai-on-tap-064",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 64. Một giá trị cho X làm mất 1 lựa chọn của các biến chưa gán, giá trị khác làm mất 4 lựa chọn. LCV ưu tiên giá trị nào?",
+      "options": {
+        "A": "Giá trị xuất hiện cuối bảng",
+        "B": "Giá trị có tên dài nhất",
+        "C": "Giá trị làm mất 4 lựa chọn",
+        "D": "Giá trị làm mất 1 lựa chọn"
+      },
+      "correct_answer": "D",
+      "explanation": "LCV ưu tiên giữ nhiều lựa chọn cho các biến chưa gán. Mất 1 lựa chọn tốt hơn mất 4."
+    },
+    {
+      "id": "ai-on-tap-065",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 65. Một assignment gồm X=đỏ, Y=xanh nhưng chưa gán Z. Nếu có ba biến X,Y,Z, assignment này thuộc dạng nào?",
+      "options": {
+        "A": "Complete assignment",
+        "B": "Global policy",
+        "C": "Goal test",
+        "D": "Partial assignment"
+      },
+      "correct_answer": "D",
+      "explanation": "X và Y đã có giá trị, nhưng Z chưa được gán, nên đây là phép gán bộ phận."
+    },
+    {
+      "id": "ai-on-tap-066",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "medium",
+      "source_pages": [
+        8
+      ],
+      "question": "Câu 66. Trong bài toán tối đa hóa điểm, một phương án có điểm 72, cao hơn toàn bộ phương án kề nó. Một phương án không kề có điểm 85. Phương án điểm 72 được gọi là gì?",
+      "options": {
+        "A": "Ridge",
+        "B": "Plateau",
+        "C": "Initial assignment",
+        "D": "Local optimum"
+      },
+      "correct_answer": "D",
+      "explanation": "Điểm 72 cao hơn mọi hàng xóm nhưng thấp hơn phương án 85 ở xa, nên là cực đại cục bộ."
+    },
+    {
+      "id": "ai-on-tap-067",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 67. Trong backtracking CSP, khi mọi giá trị của biến hiện tại đều gây xung đột, cần làm gì?",
+      "options": {
+        "A": "Coi bài toán đã có lời giải",
+        "B": "Xóa tất cả ràng buộc",
+        "C": "Chấp nhận ngay giá trị vi phạm",
+        "D": "Quay về biến trước để thử lựa chọn khác"
+      },
+      "correct_answer": "D",
+      "explanation": "Khi biến hiện tại hết giá trị hợp lệ, quay lui và thử giá trị khác cho biến đã gán trước đó."
+    },
+    {
+      "id": "ai-on-tap-068",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 68. Ba vùng A,B,C có ràng buộc A≠B và B≠C. Gán A=đỏ, B=xanh, C=đỏ có hợp lệ không?",
+      "options": {
+        "A": "Không, vì A và C cùng màu",
+        "B": "Không, vì phải dùng ba màu",
+        "C": "Có, thỏa cả hai ràng buộc",
+        "D": "Không, vì B khác A"
+      },
+      "correct_answer": "C",
+      "explanation": "Đỏ khác xanh ở cả hai cặp A–B và B–C. Đề không đặt ràng buộc A ≠ C."
+    },
+    {
+      "id": "ai-on-tap-069",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 69. Một lịch phân công cụ thể đang được xem xét trong quá trình tối ưu được gọi là gì?",
+      "options": {
+        "A": "Hàm mục tiêu",
+        "B": "Lời giải ứng viên",
+        "C": "Toán tử sinh lân cận",
+        "D": "Ràng buộc phân công"
+      },
+      "correct_answer": "B",
+      "explanation": "Lịch cụ thể đang được xét là một lời giải ứng viên để kiểm tra ràng buộc và tính điểm."
+    },
+    {
+      "id": "ai-on-tap-070",
+      "topic": "Tối ưu và tìm kiếm cục bộ",
+      "difficulty": "medium",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 70. Hill Climbing tối đa hóa điểm trên chuỗi P–Q–R–T với điểm lần lượt 1, 7, 3, 9. Chỉ hai vị trí liên tiếp là lân cận. Bắt đầu tại P, thuật toán dừng tại đâu nếu chỉ chấp nhận cải thiện nghiêm ngặt?",
+      "options": {
+        "A": "P",
+        "B": "R",
+        "C": "T",
+        "D": "Q"
+      },
+      "correct_answer": "D",
+      "explanation": "Từ P đi lên Q vì 7 > 1. Hai hàng xóm của Q là P = 1 và R = 3, đều thấp hơn 7."
+    },
+    {
+      "id": "ai-on-tap-071",
+      "topic": "CSP",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 71. Khi mô hình hóa một CSP, cần xác định bộ ba nào trước khi giải?",
+      "options": {
+        "A": "Các biến, miền giá trị tương ứng và các ràng buộc",
+        "B": "Các lớp, neuron và hàm kích hoạt",
+        "C": "Các mẫu, nhãn và số epoch",
+        "D": "Các phần thưởng, hệ số chiết khấu và Q-table"
+      },
+      "correct_answer": "A",
+      "explanation": "CSP xác định tập biến, miền giá trị của từng biến và các ràng buộc trên các phép gán."
+    },
+    {
+      "id": "ai-on-tap-072",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 72. Inference là quá trình nào?",
+      "options": {
+        "A": "Đếm số node con của cây tìm kiếm",
+        "B": "Mã hóa ảnh sang số",
+        "C": "Chia tập dữ liệu ngẫu nhiên",
+        "D": "Rút ra kết luận từ tri thức đã biết theo quy tắc"
+      },
+      "correct_answer": "D",
+      "explanation": "Inference là suy luận ra thông tin mới bằng các quy tắc áp dụng lên dữ kiện hoặc tri thức có sẵn."
+    },
+    {
+      "id": "ai-on-tap-073",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 73. Trong logic mệnh đề, với P đúng và Q sai, P → Q có giá trị nào?",
+      "options": {
+        "A": "Phụ thuộc độ dài tên biến",
+        "B": "Không xác định",
+        "C": "Sai",
+        "D": "Đúng"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai khi tiền đề đúng và hậu quả sai."
+    },
+    {
+      "id": "ai-on-tap-074",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 74. Câu nào là mệnh đề logic có giá trị chân trị xác định?",
+      "options": {
+        "A": "Bạn tên gì?",
+        "B": "7 là số lẻ.",
+        "C": "Hãy mở cửa!",
+        "D": "Hãy tính tổng."
+      },
+      "correct_answer": "B",
+      "explanation": "«7 là số lẻ» là câu khẳng định có giá trị đúng. Các phương án còn lại là câu hỏi hoặc mệnh lệnh."
+    },
+    {
+      "id": "ai-on-tap-075",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        9
+      ],
+      "question": "Câu 75. Phát biểu “phòng A có sức chứa 40 người” khác số 40 đơn lẻ ở điểm nào?",
+      "options": {
+        "A": "Không chứa dữ liệu",
+        "B": "Có ngữ cảnh và ý nghĩa cụ thể",
+        "C": "Luôn là quy tắc cập nhật trọng số",
+        "D": "Luôn là thuật toán tìm kiếm"
+      },
+      "correct_answer": "B",
+      "explanation": "Phát biểu gắn số 40 với ngữ cảnh sức chứa và đối tượng cụ thể là phòng A."
+    },
+    {
+      "id": "ai-on-tap-076",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 76. Bảng chân trị đầy đủ của ba mệnh đề nguyên tử có bao nhiêu tổ hợp gán chân trị?",
+      "options": {
+        "A": "9",
+        "B": "6",
+        "C": "3",
+        "D": "8"
+      },
+      "correct_answer": "D",
+      "explanation": "Mỗi mệnh đề nguyên tử nhận hai giá trị chân trị, nên có 2³ = 8 tổ hợp."
+    },
+    {
+      "id": "ai-on-tap-077",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 77. Trong KB của hệ thống tư vấn, phát biểu “máy X đang hoạt động” được chấp nhận là đúng. Phát biểu này thuộc loại nào?",
+      "options": {
+        "A": "Goal test",
+        "B": "Feature vector",
+        "C": "Heuristic",
+        "D": "Fact"
+      },
+      "correct_answer": "D",
+      "explanation": "Đây là một khẳng định cụ thể được đưa vào cơ sở tri thức dưới dạng sự kiện."
+    },
+    {
+      "id": "ai-on-tap-078",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 78. Trong Knowledge Graph, bộ ba (An, học, AI) có thành phần relation là gì?",
+      "options": {
+        "A": "học",
+        "B": "Toàn bộ bộ ba không có relation",
+        "C": "An",
+        "D": "AI"
+      },
+      "correct_answer": "A",
+      "explanation": "Bộ ba có dạng (chủ thể, quan hệ, đối tượng). Quan hệ nằm ở giữa, là «học»."
+    },
+    {
+      "id": "ai-on-tap-079",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 79. Hệ thống bắt đầu từ kết luận cần chứng minh rồi truy ngược các điều kiện cần thiết. Đây là phương pháp nào?",
+      "options": {
+        "A": "Backward chaining",
+        "B": "Random restart",
+        "C": "Uniform sampling",
+        "D": "Forward checking"
+      },
+      "correct_answer": "A",
+      "explanation": "Backward chaining lấy kết luận làm đích rồi truy ngược qua các luật để kiểm tra tiền đề."
+    },
+    {
+      "id": "ai-on-tap-080",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 80. Nếu mệnh đề P sai thì ¬P có giá trị nào?",
+      "options": {
+        "A": "Sai",
+        "B": "Cả đúng và sai",
+        "C": "Không thể xác định",
+        "D": "Đúng"
+      },
+      "correct_answer": "D",
+      "explanation": "Phủ định đổi giá trị chân trị. P sai thì ¬P đúng."
+    },
+    {
+      "id": "ai-on-tap-081",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 81. Một hệ thống bắt đầu từ các dữ kiện có sẵn, áp dụng các luật phù hợp để sinh thêm kết luận. Phương pháp nào đang được dùng?",
+      "options": {
+        "A": "Gradient descent",
+        "B": "Forward chaining",
+        "C": "Backward chaining",
+        "D": "K-means"
+      },
+      "correct_answer": "B",
+      "explanation": "Forward chaining là suy luận tiến, bắt đầu từ dữ kiện rồi áp dụng luật để sinh kết luận mới."
+    },
+    {
+      "id": "ai-on-tap-082",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 82. Trong biểu diễn tri thức, prerequisite(X,Y) minh họa loại thông tin nào?",
+      "options": {
+        "A": "Hàm kích hoạt",
+        "B": "Độ sâu tìm kiếm",
+        "C": "Quan hệ giữa hai đối tượng",
+        "D": "Chi phí đường đi"
+      },
+      "correct_answer": "C",
+      "explanation": "Vị từ prerequisite(X,Y) biểu diễn một quan hệ tiên quyết giữa hai đối tượng X và Y."
+    },
+    {
+      "id": "ai-on-tap-083",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        10
+      ],
+      "question": "Câu 83. Nếu P sai và Q đúng, P ∨ Q có giá trị gì?",
+      "options": {
+        "A": "Không có chân trị",
+        "B": "Sai",
+        "C": "Đúng",
+        "D": "Chỉ đúng khi P cũng đúng"
+      },
+      "correct_answer": "C",
+      "explanation": "Phép tuyển P ∨ Q đúng nếu ít nhất một vế đúng. Q đã đúng nên kết quả đúng."
+    },
+    {
+      "id": "ai-on-tap-084",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 84. Biết P → Q và P sai. Có thể suy ra Q sai không?",
+      "options": {
+        "A": "Có, mọi hậu quả đều sai",
+        "B": "Có, vì P sai làm luật sai",
+        "C": "Không, phủ định tiền đề không đủ căn cứ",
+        "D": "Không, vì Q bắt buộc đúng"
+      },
+      "correct_answer": "C",
+      "explanation": "Khi P sai, P → Q đúng dù Q đúng hay sai. Vì vậy chưa suy được ¬Q."
+    },
+    {
+      "id": "ai-on-tap-085",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 85. KB chứa fact A và các luật A → B, B → C. Sau khi áp dụng tuần tự hai luật, kết luận mới ở cuối chuỗi là gì?",
+      "options": {
+        "A": "C đúng",
+        "B": "C sai",
+        "C": "B không xác định",
+        "D": "A trở thành sai"
+      },
+      "correct_answer": "A",
+      "explanation": "Từ A và A → B suy B đúng. Kết hợp B với B → C suy C đúng."
+    },
+    {
+      "id": "ai-on-tap-086",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 86. Một hệ luật có điều kiện “đã đóng học phí” và kết luận “đủ điều kiện tài chính”. Cơ chế IF–THEN có chức năng nào?",
+      "options": {
+        "A": "Ước lượng xác suất bằng dữ liệu ngẫu nhiên",
+        "B": "Tính điểm tương đồng giữa hai mẫu",
+        "C": "Sắp xếp node theo độ sâu",
+        "D": "Kích hoạt kết luận khi tiền đề đúng"
+      },
+      "correct_answer": "D",
+      "explanation": "Luật IF–THEN cho phép suy ra hậu quả khi điều kiện ở vế IF được thỏa."
+    },
+    {
+      "id": "ai-on-tap-087",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 87. Phát biểu “có ít nhất một sinh viên đạt” phù hợp với lượng từ nào?",
+      "options": {
+        "A": "¬",
+        "B": "∀",
+        "C": "∃",
+        "D": "↔"
+      },
+      "correct_answer": "C",
+      "explanation": "∃ là lượng từ tồn tại, dùng để khẳng định có ít nhất một đối tượng thỏa tính chất."
+    },
+    {
+      "id": "ai-on-tap-088",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 88. P ↔ Q có giá trị đúng khi nào?",
+      "options": {
+        "A": "Chỉ khi Q đúng và P sai",
+        "B": "P và Q có cùng giá trị chân trị",
+        "C": "Chỉ khi P đúng và Q sai",
+        "D": "Khi ít nhất một biến chưa biết"
+      },
+      "correct_answer": "B",
+      "explanation": "P ↔ Q tương đương cả hai chiều kéo theo, đúng khi P và Q cùng đúng hoặc cùng sai."
+    },
+    {
+      "id": "ai-on-tap-089",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 89. Ký hiệu ∀x trong logic vị từ được đọc thế nào?",
+      "options": {
+        "A": "Tồn tại duy nhất một x",
+        "B": "Xác suất của x",
+        "C": "Với mọi x",
+        "D": "Không có x"
+      },
+      "correct_answer": "C",
+      "explanation": "∀ là lượng từ phổ quát. ∀x đọc là «với mọi x»."
+    },
+    {
+      "id": "ai-on-tap-090",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 90. Đặt X = đúng và Y = sai. Muốn X ∧ Y có giá trị đúng thì cần thay đổi gì?",
+      "options": {
+        "A": "Đổi X thành sai và giữ nguyên Y",
+        "B": "Đổi Y thành đúng và giữ nguyên X",
+        "C": "Đổi cả X và Y thành sai",
+        "D": "Không cần thay đổi gì"
+      },
+      "correct_answer": "B",
+      "explanation": "Phép hội đúng khi cả hai vế cùng đúng. X đã đúng nên chỉ cần đổi Y thành đúng."
+    },
+    {
+      "id": "ai-on-tap-091",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 91. Cho P sai và Q sai. Tính ¬(P ∨ Q).",
+      "options": {
+        "A": "Đúng",
+        "B": "Bằng P ∨ Q",
+        "C": "Không xác định",
+        "D": "Sai"
+      },
+      "correct_answer": "A",
+      "explanation": "P ∨ Q sai vì cả P lẫn Q đều sai. Phủ định của biểu thức đó là đúng."
+    },
+    {
+      "id": "ai-on-tap-092",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        11
+      ],
+      "question": "Câu 92. Từ P → Q và ¬Q, kết luận nào hợp lệ theo Modus Tollens?",
+      "options": {
+        "A": "¬P",
+        "B": "P ∧ Q",
+        "C": "Q",
+        "D": "P"
+      },
+      "correct_answer": "A",
+      "explanation": "Nếu P đúng thì Q phải đúng, mâu thuẫn với ¬Q. Theo Modus Tollens, suy ra ¬P."
+    },
+    {
+      "id": "ai-on-tap-093",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 93. Biết P → Q và Q đúng. Có thể chắc chắn kết luận P đúng không?",
+      "options": {
+        "A": "Không, đây có thể là lỗi khẳng định hậu quả",
+        "B": "Không, vì Q bắt buộc sai",
+        "C": "Có, vì Q là hậu quả",
+        "D": "Có, vì mọi kéo theo đều hai chiều"
+      },
+      "correct_answer": "A",
+      "explanation": "Q đúng vẫn có thể đi cùng P sai và P → Q đúng. Suy P từ Q là lỗi khẳng định hậu quả."
+    },
+    {
+      "id": "ai-on-tap-094",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 94. Biểu thức ¬P ∨ Q thuộc loại nào?",
+      "options": {
+        "A": "Một object",
+        "B": "Mệnh đề phức",
+        "C": "Một biến cố độc lập",
+        "D": "Một lượng từ"
+      },
+      "correct_answer": "B",
+      "explanation": "Biểu thức kết hợp các mệnh đề nguyên tử bằng phủ định và tuyển, nên là mệnh đề phức."
+    },
+    {
+      "id": "ai-on-tap-095",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 95. Knowledge base chứa tri thức để phục vụ công việc nào?",
+      "options": {
+        "A": "Đo trực tiếp chi phí của từng bước tìm kiếm.",
+        "B": "Tự điều chỉnh trọng số của mô hình học máy.",
+        "C": "Truy vấn và suy luận từ tri thức đã lưu.",
+        "D": "Ước lượng độ chính xác trên tập kiểm tra."
+      },
+      "correct_answer": "C",
+      "explanation": "Cơ sở tri thức lưu sự kiện và quy tắc để hệ thống có thể truy vấn và suy ra thông tin."
+    },
+    {
+      "id": "ai-on-tap-096",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 96. Base rate trong ví dụ xét nghiệm phản ánh điều gì?",
+      "options": {
+        "A": "Tỷ lệ mẫu dữ liệu bị xóa",
+        "B": "Tỷ lệ mắc bệnh trong quần thể trước khi biết kết quả xét nghiệm",
+        "C": "Độ chính xác của một neuron",
+        "D": "Tỷ lệ kết quả dương tính ở người mắc bệnh"
+      },
+      "correct_answer": "B",
+      "explanation": "Base rate là xác suất mắc bệnh ban đầu, trước khi điều kiện hóa theo kết quả xét nghiệm."
+    },
+    {
+      "id": "ai-on-tap-097",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 97. Giá trị nào không thể là xác suất của một biến cố?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "1,2",
+        "D": "0,45"
+      },
+      "correct_answer": "C",
+      "explanation": "Xác suất phải thuộc [0, 1]. Giá trị 1,2 vượt cận trên."
+    },
+    {
+      "id": "ai-on-tap-098",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 98. Với giả thuyết H và bằng chứng E, đại lượng P(E∣H) đóng vai trò nào trong Bayes?",
+      "options": {
+        "A": "Posterior của H",
+        "B": "Xác suất bù của H",
+        "C": "Likelihood",
+        "D": "Prior của H"
+      },
+      "correct_answer": "C",
+      "explanation": "P(E∣H) đo xác suất thấy bằng chứng E khi giả sử H đúng, tức likelihood của H đối với E."
+    },
+    {
+      "id": "ai-on-tap-099",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 99. Niềm tin về giả thuyết H sau khi đã tiếp nhận quan sát E được gọi bằng thuật ngữ nào trong Bayes?",
+      "options": {
+        "A": "Marginal likelihood",
+        "B": "Joint probability của H và E",
+        "C": "Base rate ban đầu",
+        "D": "Posterior"
+      },
+      "correct_answer": "D",
+      "explanation": "Posterior P(H∣E) là xác suất giả thuyết sau khi cập nhật bằng chứng E."
+    },
+    {
+      "id": "ai-on-tap-100",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 100. Cho P(H)=0,25, P(E∣H)=0,6 và P(E)=0,5. Dùng Bayes tính mức tin tưởng cập nhật vào H.",
+      "options": {
+        "A": "0,15",
+        "B": "0,75",
+        "C": "0,30",
+        "D": "0,50"
+      },
+      "correct_answer": "C",
+      "explanation": "Theo Bayes, P(H∣E) = P(E∣H) × P(H) / P(E) = 0,6 × 0,25 / 0,5 = 0,30."
+    },
+    {
+      "id": "ai-on-tap-101",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        12
+      ],
+      "question": "Câu 101. Trong công thức Bayes, P(H) trước khi có bằng chứng mới được gọi là gì?",
+      "options": {
+        "A": "Likelihood",
+        "B": "Conditional evidence",
+        "C": "Posterior",
+        "D": "Prior"
+      },
+      "correct_answer": "D",
+      "explanation": "P(H) trước khi quan sát bằng chứng mới là prior, tức xác suất tiên nghiệm."
+    },
+    {
+      "id": "ai-on-tap-102",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 102. Bảng phân phối chung cho P(A∩B)=0,15 và P(A∩¬B)=0,25. Xác suất biên P(A) là bao nhiêu?",
+      "options": {
+        "A": "0,0375",
+        "B": "0,40",
+        "C": "0,10",
+        "D": "0,25"
+      },
+      "correct_answer": "B",
+      "explanation": "B và ¬B chia biến cố A thành hai phần rời nhau. P(A) = 0,15 + 0,25 = 0,40."
+    },
+    {
+      "id": "ai-on-tap-103",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 103. Camera cung cấp thêm một quan sát liên quan đến giả thuyết. Quan sát này đóng vai trò gì?",
+      "options": {
+        "A": "Nhãn của mọi mẫu train",
+        "B": "Evidence dùng để cập nhật niềm tin",
+        "C": "Node gốc của cây Minimax",
+        "D": "Hàm mục tiêu của Hill Climbing"
+      },
+      "correct_answer": "B",
+      "explanation": "Quan sát từ camera là bằng chứng E giúp cập nhật xác suất của giả thuyết."
+    },
+    {
+      "id": "ai-on-tap-104",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 104. Mô hình dự báo một sự kiện với xác suất 0,95. Cách diễn giải nào hợp lý?",
+      "options": {
+        "A": "Sự kiện chắc chắn không xảy ra",
+        "B": "Sự kiện có khả năng cao nhưng vẫn có thể không xảy ra",
+        "C": "Sự kiện chắc chắn xảy ra",
+        "D": "Xác suất này tương đương 0,05"
+      },
+      "correct_answer": "B",
+      "explanation": "Xác suất 0,95 là cao nhưng chưa bằng 1. Sự kiện vẫn có xác suất 0,05 không xảy ra."
+    },
+    {
+      "id": "ai-on-tap-105",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 105. Trong Bayesian Network, mỗi node thường biểu diễn gì?",
+      "options": {
+        "A": "Một biến ngẫu nhiên",
+        "B": "Một bước DFS bắt buộc",
+        "C": "Một trọng số neuron",
+        "D": "Một nhãn màu cố định"
+      },
+      "correct_answer": "A",
+      "explanation": "Mỗi nút trong Bayesian Network tương ứng một biến ngẫu nhiên có phân phối phụ thuộc vào các nút cha theo mô hình."
+    },
+    {
+      "id": "ai-on-tap-106",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 106. Một biến nhị phân X có P(X=đúng∣Y)=0,7. Trong cùng điều kiện Y, P(X=sai∣Y) là bao nhiêu?",
+      "options": {
+        "A": "0,49",
+        "B": "1,7",
+        "C": "0,3",
+        "D": "0,7"
+      },
+      "correct_answer": "C",
+      "explanation": "X chỉ có hai giá trị nên P(X=sai∣Y) = 1 − 0,7 = 0,3."
+    },
+    {
+      "id": "ai-on-tap-107",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 107. Giả sử P(H)=0,2, P(E∣H)=0,8 và P(E∣¬H)=0,1. Xác suất toàn phần P(E) là bao nhiêu?",
+      "options": {
+        "A": "0,90",
+        "B": "0,18",
+        "C": "0,16",
+        "D": "0,24"
+      },
+      "correct_answer": "D",
+      "explanation": "Theo xác suất toàn phần, P(E) = 0,8 × 0,2 + 0,1 × 0,8 = 0,24."
+    },
+    {
+      "id": "ai-on-tap-108",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 108. Biết P(X ∩ Y) = 0,18 và P(Y) = 0,45. Tính P(X∣Y).",
+      "options": {
+        "A": "0,081",
+        "B": "0,27",
+        "C": "0,63",
+        "D": "0,40"
+      },
+      "correct_answer": "D",
+      "explanation": "P(X∣Y) = P(X ∩ Y) / P(Y) = 0,18 / 0,45 = 0,40."
+    },
+    {
+      "id": "ai-on-tap-109",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        13
+      ],
+      "question": "Câu 109. Belief trong suy luận xác suất thể hiện gì?",
+      "options": {
+        "A": "Số lớp trong mạng",
+        "B": "Thứ tự duyệt đồ thị",
+        "C": "Mức độ tin tưởng của hệ thống vào một giả thuyết",
+        "D": "Số biến trong CSP"
+      },
+      "correct_answer": "C",
+      "explanation": "Belief lượng hóa mức tin tưởng vào một giả thuyết hoặc trạng thái, thường bằng xác suất."
+    },
+    {
+      "id": "ai-on-tap-110",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 110. Khi thấy mũi tên X→Y trong Bayesian Network, kết luận nào phù hợp?",
+      "options": {
+        "A": "X và Y bắt buộc độc lập",
+        "B": "X luôn xảy ra trước Y trong thực tế",
+        "C": "Mạng mô hình hóa sự phụ thuộc xác suất; không tự động chứng minh quan hệ nhân quả",
+        "D": "Y chắc chắn xảy ra khi X đúng"
+      },
+      "correct_answer": "C",
+      "explanation": "Cạnh chỉ ra Y có X làm nút cha trong phân phối của mô hình. Muốn diễn giải nhân quả cần thêm giả thiết."
+    },
+    {
+      "id": "ai-on-tap-111",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 111. Nếu xác suất máy bị lỗi là 0,08, xác suất máy không bị lỗi là bao nhiêu?",
+      "options": {
+        "A": "1,08",
+        "B": "0,92",
+        "C": "0,84",
+        "D": "0,08"
+      },
+      "correct_answer": "B",
+      "explanation": "Không lỗi là biến cố bù của lỗi, nên xác suất là 1 − 0,08 = 0,92."
+    },
+    {
+      "id": "ai-on-tap-112",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 112. Hai biến cố độc lập có P(A)=0,5 và P(B)=0,2. Tính P(A∩B).",
+      "options": {
+        "A": "0,50",
+        "B": "0,10",
+        "C": "0,70",
+        "D": "0,30"
+      },
+      "correct_answer": "B",
+      "explanation": "Vì hai biến cố độc lập, P(A ∩ B) = 0,5 × 0,2 = 0,10."
+    },
+    {
+      "id": "ai-on-tap-113",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 113. Biết P(A)=0,4, P(B)=0,5, P(A∩B)=0,3. Hai biến cố có độc lập không?",
+      "options": {
+        "A": "Có, vì 0,3 nhỏ hơn 1",
+        "B": "Không, vì hai biến cố có xác suất khác nhau",
+        "C": "Không, vì 0,3 khác 0,4 × 0,5",
+        "D": "Có, vì mọi xác suất đều dương"
+      },
+      "correct_answer": "C",
+      "explanation": "Độc lập đòi hỏi P(A ∩ B) = P(A)P(B) = 0,20, khác 0,30 theo đề."
+    },
+    {
+      "id": "ai-on-tap-114",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 114. Khi đọc P(X∣Y), biến cố nào được xem là đã xảy ra?",
+      "options": {
+        "A": "Không có biến cố điều kiện",
+        "B": "X, để tính xác suất của Y",
+        "C": "Y, để tính xác suất của X",
+        "D": "Cả X và Y đều chưa biết"
+      },
+      "correct_answer": "C",
+      "explanation": "Biến cố sau dấu điều kiện là Y. Ta tính xác suất X khi biết Y đã xảy ra."
+    },
+    {
+      "id": "ai-on-tap-115",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 115. Ký hiệu P(A ∩ B) mô tả đại lượng nào?",
+      "options": {
+        "A": "Xác suất A không xảy ra",
+        "B": "Xác suất ít nhất một biến cố xảy ra",
+        "C": "Xác suất chỉ A xảy ra",
+        "D": "Xác suất cả A và B cùng xảy ra"
+      },
+      "correct_answer": "D",
+      "explanation": "Giao A ∩ B gồm đúng các kết quả thuộc cả hai biến cố A và B."
+    },
+    {
+      "id": "ai-on-tap-116",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 116. Cảm biến gửi dữ liệu bị nhiễu. Đây là ví dụ về nguồn bất định nào?",
+      "options": {
+        "A": "Mọi sự kiện đều tất định",
+        "B": "Dữ liệu luôn có nhãn đúng",
+        "C": "Mô hình có đầy đủ bằng chứng",
+        "D": "Thông tin quan sát không hoàn hảo"
+      },
+      "correct_answer": "D",
+      "explanation": "Dữ liệu cảm biến có nhiễu nên quan sát không phản ánh chính xác hoàn toàn trạng thái thực."
+    },
+    {
+      "id": "ai-on-tap-117",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 117. Một action có đúng hai kết quả với xác suất lần lượt 0,7 và p. Giá trị p là bao nhiêu?",
+      "options": {
+        "A": "0,3",
+        "B": "0,7",
+        "C": "0,49",
+        "D": "1,7"
+      },
+      "correct_answer": "A",
+      "explanation": "Hai kết quả loại trừ nhau và bao quát mọi khả năng, nên p = 1 − 0,7 = 0,3."
+    },
+    {
+      "id": "ai-on-tap-118",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        14
+      ],
+      "question": "Câu 118. Một tác tử chơi trò chơi, tự thử hành động và nhận điểm thưởng từ môi trường để cải thiện chiến lược. Đây là kiểu học nào?",
+      "options": {
+        "A": "Unsupervised Learning dựa trên gom cụm",
+        "B": "Học có giám sát bằng nhãn từng nước đi",
+        "C": "Suy luận lùi từ các fact",
+        "D": "Reinforcement Learning"
+      },
+      "correct_answer": "D",
+      "explanation": "Tác tử học chiến lược qua tương tác, thử hành động và dùng phần thưởng làm tín hiệu học."
+    },
+    {
+      "id": "ai-on-tap-119",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 119. Value của state dưới một policy phản ánh đại lượng nào?",
+      "options": {
+        "A": "Giá trị xác suất của state duy nhất",
+        "B": "Chỉ số hiệu của state",
+        "C": "Return kỳ vọng khi bắt đầu từ state đó và tuân theo policy",
+        "D": "Số lượng action đã bị cấm"
+      },
+      "correct_answer": "C",
+      "explanation": "Giá trị V theo một policy là kỳ vọng tổng phần thưởng tương lai, tính theo quy ước chiết khấu, khi xuất phát từ trạng thái đó."
+    },
+    {
+      "id": "ai-on-tap-120",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 120. Vì sao chọn hành động có immediate reward cao nhất chưa chắc là lựa chọn tốt dài hạn?",
+      "options": {
+        "A": "Hành động đó có thể dẫn đến phần thưởng tương lai thấp",
+        "B": "Immediate reward luôn bằng 0",
+        "C": "Mọi future reward đều bằng nhau",
+        "D": "Agent không bao giờ thực hiện bước tiếp theo"
+      },
+      "correct_answer": "A",
+      "explanation": "Hành động có thưởng tức thời cao có thể đưa tác tử đến trạng thái với tổng phần thưởng tương lai thấp."
+    },
+    {
+      "id": "ai-on-tap-121",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 121. Theo Markov property, khi state hiện tại đủ thông tin và action đã biết, điều gì không cần dùng thêm để mô hình hóa bước chuyển tiếp?",
+      "options": {
+        "A": "Toàn bộ lịch sử trước state hiện tại",
+        "B": "Action hiện tại",
+        "C": "State hiện tại",
+        "D": "Mô hình transition"
+      },
+      "correct_answer": "A",
+      "explanation": "Tính Markov cho phép xác định phân phối bước kế tiếp từ trạng thái và hành động hiện tại mà không cần thêm lịch sử."
+    },
+    {
+      "id": "ai-on-tap-122",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 122. Khi agent chọn action hiện được đánh giá tốt nhất thay vì thử action mới, hành vi đó là gì?",
+      "options": {
+        "A": "Exploitation",
+        "B": "Exploration",
+        "C": "Forward chaining",
+        "D": "Clustering"
+      },
+      "correct_answer": "A",
+      "explanation": "Exploitation là tận dụng ước lượng hiện có để chọn hành động được đánh giá tốt nhất."
+    },
+    {
+      "id": "ai-on-tap-123",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 123. Khi tăng γ từ 0,2 lên 0,9, các phần thưởng tương lai thường được coi trọng thế nào?",
+      "options": {
+        "A": "Bị đổi dấu thành âm",
+        "B": "Bị bỏ qua hoàn toàn",
+        "C": "Luôn giữ nguyên trọng số",
+        "D": "Được coi trọng hơn so với hiện tại"
+      },
+      "correct_answer": "D",
+      "explanation": "Ở bước tương lai cách k bước với k ≥ 1, trọng số γᵏ tăng khi γ tăng từ 0,2 lên 0,9."
+    },
+    {
+      "id": "ai-on-tap-124",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 124. Trong cập nhật Q-learning khi state kế tiếp là terminal, phần giá trị tương lai của state kế tiếp được lấy bằng bao nhiêu?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Reward hiện tại",
+        "D": "Q cũ"
+      },
+      "correct_answer": "A",
+      "explanation": "Trạng thái terminal kết thúc episode nên giá trị dùng để ước lượng phần tương lai bằng 0. Reward của bước đi vào terminal vẫn được tính."
+    },
+    {
+      "id": "ai-on-tap-125",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 125. Q-table tổ chức các giá trị theo cặp nào?",
+      "options": {
+        "A": "Feature–label",
+        "B": "Epoch–batch",
+        "C": "State–action",
+        "D": "Prior–posterior"
+      },
+      "correct_answer": "C",
+      "explanation": "Mỗi ô Q(s,a) là ước lượng giá trị khi chọn hành động a tại trạng thái s."
+    },
+    {
+      "id": "ai-on-tap-126",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        15
+      ],
+      "question": "Câu 126. Action có xác suất 0,6 nhận 10 điểm và 0,4 nhận 0 điểm. Phần thưởng kỳ vọng là bao nhiêu?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "10",
+        "D": "0,6"
+      },
+      "correct_answer": "A",
+      "explanation": "Phần thưởng kỳ vọng là trung bình có trọng số xác suất: 0,6 × 10 + 0,4 × 0 = 6."
+    },
+    {
+      "id": "ai-on-tap-127",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "hard",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 127. Q cũ = 2, reward = 4, γ=0,5, max Q ở state mới = 6 và learning rate α=0,5. Q-learning cập nhật Q thành bao nhiêu?",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "4,5",
+        "D": "2,5"
+      },
+      "correct_answer": "C",
+      "explanation": "Mục tiêu cập nhật là 4 + 0,5 × 6 = 7. Q mới = 2 + 0,5 × (7 − 2) = 4,5."
+    },
+    {
+      "id": "ai-on-tap-128",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 128. Phát biểu nào đúng về quan hệ giữa MDP và thuật toán giải?",
+      "options": {
+        "A": "MDP chỉ là tên khác của DFS",
+        "B": "MDP là một lệnh lập trình duy nhất",
+        "C": "MDP mô tả bài toán; cần phương pháp để tìm hoặc đánh giá cách hành động",
+        "D": "MDP luôn cho ngay đáp án mà không cần giải"
+      },
+      "correct_answer": "C",
+      "explanation": "MDP mô tả trạng thái, hành động, chuyển tiếp và phần thưởng. Thuật toán giải dùng mô tả đó để đánh giá hoặc tìm policy."
+    },
+    {
+      "id": "ai-on-tap-129",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 129. Trong RL, một lượt tương tác hoàn chỉnh từ bắt đầu đến điều kiện kết thúc được gọi là gì?",
+      "options": {
+        "A": "Feature",
+        "B": "Episode",
+        "C": "Neuron",
+        "D": "Heuristic"
+      },
+      "correct_answer": "B",
+      "explanation": "Episode là một chuỗi tương tác bắt đầu ở trạng thái khởi đầu và kết thúc theo điều kiện của nhiệm vụ."
+    },
+    {
+      "id": "ai-on-tap-130",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 130. Robot nhận −5 khi va vào tường. Giá trị −5 đóng vai trò gì?",
+      "options": {
+        "A": "Discount factor",
+        "B": "Reward âm cho kết quả hành động",
+        "C": "Xác suất chuyển trạng thái",
+        "D": "Số lượng feature"
+      },
+      "correct_answer": "B",
+      "explanation": "−5 là tín hiệu phần thưởng âm mà tác tử nhận khi hành động dẫn tới va chạm."
+    },
+    {
+      "id": "ai-on-tap-131",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 131. Policy evaluation có mục đích gì?",
+      "options": {
+        "A": "Đếm số biến logic",
+        "B": "Xóa tất cả reward",
+        "C": "Ước lượng chất lượng của một policy đã cho",
+        "D": "Tạo nhãn cho dữ liệu ảnh"
+      },
+      "correct_answer": "C",
+      "explanation": "Policy evaluation tính hoặc ước lượng hàm giá trị khi tác tử tuân theo một policy cố định."
+    },
+    {
+      "id": "ai-on-tap-132",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 132. Agent chọn thử một action ít biết để thu thêm thông tin. Đây là hành vi nào?",
+      "options": {
+        "A": "Exploitation",
+        "B": "Regularization",
+        "C": "Backtracking",
+        "D": "Exploration"
+      },
+      "correct_answer": "D",
+      "explanation": "Exploration là thử hành động chưa hiểu rõ để thu thập thêm thông tin."
+    },
+    {
+      "id": "ai-on-tap-133",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 133. Với hai reward lần lượt là 6 và 8, γ = 0,25, tính return G = R₁ + γR₂.",
+      "options": {
+        "A": "10,5",
+        "B": "3,5",
+        "C": "8",
+        "D": "14"
+      },
+      "correct_answer": "C",
+      "explanation": "Thay vào công thức: G = 6 + 0,25 × 8 = 8."
+    },
+    {
+      "id": "ai-on-tap-134",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        16
+      ],
+      "question": "Câu 134. Cùng một state và action, robot có thể đến hai state khác nhau với xác suất khác 0. Đây là kiểu transition nào?",
+      "options": {
+        "A": "Stochastic transition",
+        "B": "Complete assignment",
+        "C": "Deterministic transition",
+        "D": "Goal test"
+      },
+      "correct_answer": "A",
+      "explanation": "Chuyển tiếp là ngẫu nhiên vì cùng một cặp trạng thái và hành động có nhiều trạng thái kế tiếp khả dĩ."
+    },
+    {
+      "id": "ai-on-tap-135",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 135. Robot phải quyết định nhiều lần, kết quả mỗi hành động có thể ngẫu nhiên và kèm reward. Khung mô hình nào thích hợp?",
+      "options": {
+        "A": "Markov Decision Process",
+        "B": "Bảng chân trị mệnh đề",
+        "C": "Mạng nơ-ron một lớp",
+        "D": "Bài toán tô màu đồ thị thuần túy"
+      },
+      "correct_answer": "A",
+      "explanation": "MDP mô hình hóa quyết định theo chuỗi cùng chuyển tiếp ngẫu nhiên và phần thưởng ở từng bước."
+    },
+    {
+      "id": "ai-on-tap-136",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 136. Nếu γ=0, phần thưởng ở các bước sau bước hiện tại được tính với trọng số nào?",
+      "options": {
+        "A": "−1",
+        "B": "2",
+        "C": "1",
+        "D": "0"
+      },
+      "correct_answer": "D",
+      "explanation": "Các phần thưởng sau bước hiện tại nhân với γᵏ, k ≥ 1. Khi γ = 0, các trọng số này bằng 0."
+    },
+    {
+      "id": "ai-on-tap-137",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 137. Trong MDP, một bảng quy định hành động sẽ chọn tại từng trạng thái được gọi là gì?",
+      "options": {
+        "A": "Danh sách episode đã kết thúc",
+        "B": "Bảng xác suất biên của state",
+        "C": "Reward table tức thời",
+        "D": "Policy"
+      },
+      "correct_answer": "D",
+      "explanation": "Policy quy định cách chọn hành động theo trạng thái. Một bảng chọn đúng một hành động mỗi trạng thái là policy tất định."
+    },
+    {
+      "id": "ai-on-tap-138",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 138. Nếu năng lượng pin ảnh hưởng đến kết quả di chuyển của robot, cách mô tả state nào phù hợp hơn?",
+      "options": {
+        "A": "Chỉ tên thuật toán",
+        "B": "Chỉ tên robot",
+        "C": "Vị trí và mức pin hiện tại",
+        "D": "Chỉ điểm thưởng cuối cùng"
+      },
+      "correct_answer": "C",
+      "explanation": "Vị trí và mức pin đều liên quan đến kết quả di chuyển. Ghi cả hai làm mô tả trạng thái đủ thông tin hơn."
+    },
+    {
+      "id": "ai-on-tap-139",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 139. Trong dữ liệu dự báo giá nhà, diện tích được dùng làm đầu vào. Diện tích đóng vai trò gì?",
+      "options": {
+        "A": "Loss",
+        "B": "Test set",
+        "C": "Label cần dự đoán",
+        "D": "Feature"
+      },
+      "correct_answer": "D",
+      "explanation": "Diện tích là đặc trưng đầu vào dùng để dự đoán. Giá nhà là mục tiêu đầu ra."
+    },
+    {
+      "id": "ai-on-tap-140",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 140. Khi dự đoán bằng Decision Tree, sau khi kiểm tra điều kiện ở node trong cần làm gì?",
+      "options": {
+        "A": "Luôn quay lại node gốc",
+        "B": "Tính trung bình mọi nhãn trong toàn cây",
+        "C": "Chọn ngẫu nhiên một lá bất kể điều kiện",
+        "D": "Đi theo nhánh tương ứng với kết quả điều kiện"
+      },
+      "correct_answer": "D",
+      "explanation": "Tại mỗi nút trong, điều kiện chia dữ liệu quyết định nhánh cần đi tới, cho đến khi gặp lá."
+    },
+    {
+      "id": "ai-on-tap-141",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 141. Một bộ dự đoán đạt 99% trên tập train nhưng chỉ 61% trên tập test độc lập cùng phân phối. Dấu hiệu nào phù hợp nhất?",
+      "options": {
+        "A": "Overfitting",
+        "B": "Forward chaining",
+        "C": "Quantization",
+        "D": "Random restart"
+      },
+      "correct_answer": "A",
+      "explanation": "Chênh lệch lớn giữa train và test độc lập cùng phân phối là dấu hiệu mô hình đã quá khớp tập train."
+    },
+    {
+      "id": "ai-on-tap-142",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        17
+      ],
+      "question": "Câu 142. Dùng điểm cuối kỳ làm feature để dự đoán khả năng đạt môn trước kỳ thi cuối kỳ gây nguy cơ gì?",
+      "options": {
+        "A": "Tăng số cụm một cách bắt buộc",
+        "B": "Làm mọi nhãn thành số âm",
+        "C": "Data leakage",
+        "D": "Mất toàn bộ khả năng phân nhánh của cây"
+      },
+      "correct_answer": "C",
+      "explanation": "Điểm cuối kỳ chưa có ở thời điểm cần dự đoán. Dùng nó đưa thông tin tương lai vào đầu vào và gây rò rỉ dữ liệu."
+    },
+    {
+      "id": "ai-on-tap-143",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 143. Thay vì tự viết toàn bộ quy tắc dự đoán, kỹ sư cho máy học quy luật từ các ví dụ quá khứ. Đây là ý tưởng của phương pháp nào?",
+      "options": {
+        "A": "Suy diễn từ bảng chân trị",
+        "B": "Machine Learning",
+        "C": "Mô phỏng bằng luật bất biến",
+        "D": "Tìm kiếm vét cạn"
+      },
+      "correct_answer": "B",
+      "explanation": "Machine Learning học quy luật từ dữ liệu quá khứ để dự đoán trên dữ liệu mới."
+    },
+    {
+      "id": "ai-on-tap-144",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 144. Có tập khách hàng chưa gắn nhãn và cần gom những người có hành vi tương tự. Tác vụ nào thích hợp?",
+      "options": {
+        "A": "Tìm đường BFS",
+        "B": "Clustering",
+        "C": "Kiểm tra bảng chân trị",
+        "D": "Regression có nhãn"
+      },
+      "correct_answer": "B",
+      "explanation": "Clustering là học không giám sát để gom các mẫu tương tự khi chưa có nhãn."
+    },
+    {
+      "id": "ai-on-tap-145",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 145. Trong dataset dạng bảng, mỗi hàng thường biểu diễn gì?",
+      "options": {
+        "A": "Một cây tìm kiếm",
+        "B": "Một epoch",
+        "C": "Một hàm kích hoạt",
+        "D": "Một mẫu dữ liệu"
+      },
+      "correct_answer": "D",
+      "explanation": "Mỗi hàng thường là một mẫu hoặc quan sát. Các cột biểu diễn thuộc tính hoặc nhãn."
+    },
+    {
+      "id": "ai-on-tap-146",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 146. Hai feature có thang đo chênh lệch rất lớn. Vì sao cần cân nhắc chuẩn hóa trước khi dùng k-NN?",
+      "options": {
+        "A": "Để mọi nhãn đều giống nhau",
+        "B": "Để k-NN không cần dữ liệu",
+        "C": "Tránh feature có thang đo lớn lấn át phép tính khoảng cách",
+        "D": "Để mọi khoảng cách luôn bằng 0"
+      },
+      "correct_answer": "C",
+      "explanation": "k-NN dựa trên khoảng cách. Đặc trưng có thang đo lớn có thể chi phối khoảng cách nếu chưa được chuẩn hóa."
+    },
+    {
+      "id": "ai-on-tap-147",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 147. Một bộ phát hiện có TP=36 và FN=12. Recall là bao nhiêu?",
+      "options": {
+        "A": "33,3%",
+        "B": "90%",
+        "C": "25%",
+        "D": "75%"
+      },
+      "correct_answer": "D",
+      "explanation": "Recall = TP / (TP + FN) = 36 / (36 + 12) = 75%."
+    },
+    {
+      "id": "ai-on-tap-148",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 148. Prediction được thực hiện khi nào?",
+      "options": {
+        "A": "Khi chia domain của biến CSP",
+        "B": "Khi xóa mọi tham số học được",
+        "C": "Khi dùng mô hình để tạo đầu ra cho dữ liệu đầu vào",
+        "D": "Khi chỉ đặt tên tệp dữ liệu"
+      },
+      "correct_answer": "C",
+      "explanation": "Prediction là áp dụng mô hình để tạo đầu ra cho một đầu vào."
+    },
+    {
+      "id": "ai-on-tap-149",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 149. Dự đoán mức tiêu thụ điện tháng sau theo kWh là tác vụ nào?",
+      "options": {
+        "A": "Suy luận tiến",
+        "B": "Clustering",
+        "C": "Tô màu bản đồ",
+        "D": "Regression"
+      },
+      "correct_answer": "D",
+      "explanation": "Mức tiêu thụ theo kWh là một đại lượng định lượng, phù hợp với bài toán hồi quy."
+    },
+    {
+      "id": "ai-on-tap-150",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        18
+      ],
+      "question": "Câu 150. Một bộ phát hiện có TP=24 và FP=6. Precision là bao nhiêu?",
+      "options": {
+        "A": "25%",
+        "B": "60%",
+        "C": "75%",
+        "D": "80%"
+      },
+      "correct_answer": "D",
+      "explanation": "Precision = TP / (TP + FP) = 24 / (24 + 6) = 80%."
+    },
+    {
+      "id": "ai-on-tap-151",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 151. Mô hình dự đoán ảnh sản phẩm thuộc một trong ba nhãn “tốt”, “lỗi nhẹ”, “lỗi nặng”. Đây là tác vụ nào?",
+      "options": {
+        "A": "Classification",
+        "B": "Tìm đường trên đồ thị",
+        "C": "Dự báo chuỗi giá trị liên tục",
+        "D": "Phân tích luật logic"
+      },
+      "correct_answer": "A",
+      "explanation": "Mô hình chọn một trong ba nhãn rời rạc, nên đây là phân loại đa lớp."
+    },
+    {
+      "id": "ai-on-tap-152",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 152. Trong 50 mẫu kiểm tra, bộ phân loại nhận diện đúng 41 mẫu. Accuracy là bao nhiêu?",
+      "options": {
+        "A": "84%",
+        "B": "78%",
+        "C": "92%",
+        "D": "82%"
+      },
+      "correct_answer": "D",
+      "explanation": "Accuracy = số dự đoán đúng / tổng số mẫu = 41 / 50 = 82%."
+    },
+    {
+      "id": "ai-on-tap-153",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 153. Trong K-means một cụm có các điểm một chiều 2,4,9. Tâm cụm mới theo trung bình là bao nhiêu?",
+      "options": {
+        "A": "15",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "K-means đặt tâm tại trung bình các điểm trong cụm: (2 + 4 + 9) / 3 = 5."
+    },
+    {
+      "id": "ai-on-tap-154",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 154. Tập validation thường được sử dụng cho mục đích nào?",
+      "options": {
+        "A": "Lựa chọn hoặc điều chỉnh mô hình trong quá trình phát triển",
+        "B": "Đóng vai trò là đầu ra của neuron",
+        "C": "Lưu kết quả triển khai của mọi khách hàng",
+        "D": "Thay thế tất cả dữ liệu train"
+      },
+      "correct_answer": "A",
+      "explanation": "Validation dùng để so sánh các cấu hình, chọn siêu tham số hoặc quyết định khi nào dừng huấn luyện."
+    },
+    {
+      "id": "ai-on-tap-155",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 155. k-NN với k=3 có ba hàng xóm gần nhất mang nhãn X,X,Y. Dự đoán theo đa số là gì?",
+      "options": {
+        "A": "X",
+        "B": "Y",
+        "C": "Cả X lẫn Y bắt buộc",
+        "D": "Không thể dự đoán do k=3"
+      },
+      "correct_answer": "A",
+      "explanation": "Trong ba hàng xóm gần nhất, X có 2 phiếu và Y có 1 phiếu, nên chọn X."
+    },
+    {
+      "id": "ai-on-tap-156",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 156. Generalization thể hiện khả năng nào của mô hình?",
+      "options": {
+        "A": "Ghi nhớ từng hàng train mà không dự đoán được mẫu mới",
+        "B": "Hoạt động tốt trên dữ liệu mới phù hợp với bài toán",
+        "C": "Tạo thêm biến logic bất kỳ",
+        "D": "Chỉ chạy với đúng một mẫu"
+      },
+      "correct_answer": "B",
+      "explanation": "Generalization là khả năng duy trì chất lượng trên các mẫu mới phù hợp với bài toán."
+    },
+    {
+      "id": "ai-on-tap-157",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 157. Tập test độc lập có vai trò gì?",
+      "options": {
+        "A": "Dùng để cập nhật tham số ở mọi epoch",
+        "B": "Dùng để tăng số feature tự động",
+        "C": "Đánh giá mô hình sau huấn luyện trên dữ liệu chưa dùng để học",
+        "D": "Dùng để đặt lại toàn bộ nhãn train"
+      },
+      "correct_answer": "C",
+      "explanation": "Tập test độc lập cho phép đo chất lượng của mô hình đã chọn trên dữ liệu chưa dùng để huấn luyện hay tinh chỉnh."
+    },
+    {
+      "id": "ai-on-tap-158",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        19
+      ],
+      "question": "Câu 158. Training trong ML thực hiện công việc nào?",
+      "options": {
+        "A": "Học các tham số hoặc quy luật của mô hình từ dữ liệu",
+        "B": "Chỉ in kết quả dự đoán",
+        "C": "Xóa dữ liệu đầu vào",
+        "D": "Chỉ lưu báo cáo đánh giá cuối cùng"
+      },
+      "correct_answer": "A",
+      "explanation": "Training dùng dữ liệu để điều chỉnh tham số hoặc rút ra quy luật của mô hình."
+    },
+    {
+      "id": "ai-on-tap-159",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 159. Trong bộ dữ liệu học có giám sát dự đoán thời gian giao hàng, thời gian giao hàng thực tế đã ghi là gì?",
+      "options": {
+        "A": "Centroid",
+        "B": "Label",
+        "C": "Learning rate",
+        "D": "Frontier"
+      },
+      "correct_answer": "B",
+      "explanation": "Thời gian thực tế là giá trị mục tiêu đã quan sát, tức nhãn của bài toán hồi quy."
+    },
+    {
+      "id": "ai-on-tap-160",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 160. Mô hình cho kết quả kém trên cả train và test do quá đơn giản. Hiện tượng phù hợp nhất là gì?",
+      "options": {
+        "A": "Data augmentation",
+        "B": "Early stopping",
+        "C": "Forward checking",
+        "D": "Underfitting"
+      },
+      "correct_answer": "D",
+      "explanation": "Mô hình quá đơn giản nên không học được quy luật ngay cả trên tập train, dấu hiệu của underfitting."
+    },
+    {
+      "id": "ai-on-tap-161",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 161. Trong neuron, tham số wᵢ nhân với xᵢ có tác dụng gì?",
+      "options": {
+        "A": "Ấn định nhãn thật của xᵢ",
+        "B": "Lưu thứ tự các lớp trong mạng",
+        "C": "Quy định mức đóng góp của xᵢ vào tổng có trọng số",
+        "D": "Xác định số mẫu trong một batch"
+      },
+      "correct_answer": "C",
+      "explanation": "Hạng tử wᵢxᵢ là phần đóng góp của đầu vào i. Trọng số chi phối độ lớn và hướng đóng góp."
+    },
+    {
+      "id": "ai-on-tap-162",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 162. Dropout trong quá trình huấn luyện có ý tưởng cơ bản gì?",
+      "options": {
+        "A": "Xóa vĩnh viễn tất cả neuron đầu ra",
+        "B": "Dùng tập test thay cho tập train",
+        "C": "Tăng mọi weight lên cùng giá trị",
+        "D": "Tạm thời vô hiệu hóa ngẫu nhiên một số đơn vị để giảm phụ thuộc quá mức"
+      },
+      "correct_answer": "D",
+      "explanation": "Dropout trong huấn luyện tạm đặt đầu ra của một số đơn vị được chọn ngẫu nhiên về 0 để giảm sự phụ thuộc giữa chúng."
+    },
+    {
+      "id": "ai-on-tap-163",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 163. Với bài toán hồi quy dự đoán một giá trị số, output layer có thể được thiết kế để tạo gì?",
+      "options": {
+        "A": "Một giá trị dự đoán số",
+        "B": "Một tập trạng thái đã mở rộng",
+        "C": "Một danh sách luật logic",
+        "D": "Một bảng action của MDP"
+      },
+      "correct_answer": "A",
+      "explanation": "Hồi quy một mục tiêu thường dùng một đầu ra số, chẳng hạn một nút đầu ra tuyến tính."
+    },
+    {
+      "id": "ai-on-tap-164",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 164. Learning rate quá lớn có thể gây hiện tượng gì?",
+      "options": {
+        "A": "Mọi tham số chắc chắn hội tụ ngay",
+        "B": "Bước cập nhật vượt qua vùng nghiệm tốt và làm quá trình học dao động",
+        "C": "Activation luôn biến thành sigmoid",
+        "D": "Tập test tự động tăng số mẫu"
+      },
+      "correct_answer": "B",
+      "explanation": "Learning rate lớn làm bước cập nhật dài, có thể nhảy qua vùng cực tiểu và làm loss dao động hoặc phân kỳ."
+    },
+    {
+      "id": "ai-on-tap-165",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 165. Cho w=3, gradient=2 và learning rate=0,1. Sau một bước w ← w − η·gradient, w bằng bao nhiêu?",
+      "options": {
+        "A": "2",
+        "B": "0,2",
+        "C": "2,8",
+        "D": "3,2"
+      },
+      "correct_answer": "C",
+      "explanation": "w mới = 3 − 0,1 × 2 = 2,8."
+    },
+    {
+      "id": "ai-on-tap-166",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        20
+      ],
+      "question": "Câu 166. Phát biểu nào mô tả đúng đầu ra của ReLU?",
+      "options": {
+        "A": "Bằng 0 khi z âm, bằng z khi z không âm",
+        "B": "Bằng 1 khi z dương, bằng 0 khi z âm",
+        "C": "Luôn giữ nguyên z kể cả khi z âm",
+        "D": "Luôn nằm nghiêm ngặt giữa 0 và 1"
+      },
+      "correct_answer": "A",
+      "explanation": "ReLU(z) = max(0, z), nên z âm cho 0 và z không âm được giữ nguyên."
+    },
+    {
+      "id": "ai-on-tap-167",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 167. Neuron có x₁ = 3, x₂ = 2, w₁ = 2, w₂ = −1, b = 1. Tính tổng có trọng số z trước activation.",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "9",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "explanation": "z = 2 × 3 + (−1) × 2 + 1 = 5."
+    },
+    {
+      "id": "ai-on-tap-168",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 168. Kiến trúc RNN được thiết kế để xử lý loại dữ liệu nào ở mức nhập môn?",
+      "options": {
+        "A": "Chỉ đồ thị tô màu không có dữ liệu chuỗi",
+        "B": "Chỉ các điểm không có thứ tự trong K-means",
+        "C": "Chỉ bảng chân trị hai biến",
+        "D": "Dữ liệu chuỗi có thứ tự"
+      },
+      "correct_answer": "D",
+      "explanation": "RNN cập nhật trạng thái theo từng phần tử, giúp xử lý chuỗi có thứ tự như văn bản hoặc chuỗi thời gian."
+    },
+    {
+      "id": "ai-on-tap-169",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 169. Input layer có chức năng chính gì?",
+      "options": {
+        "A": "Nhận biểu diễn dữ liệu đầu vào",
+        "B": "Chọn luật IF–THEN",
+        "C": "Tính metric cuối cùng của tập test",
+        "D": "Lưu nhãn đúng của mọi mẫu"
+      },
+      "correct_answer": "A",
+      "explanation": "Input layer nhận và chuyển biểu diễn đầu vào cho các lớp tiếp theo."
+    },
+    {
+      "id": "ai-on-tap-170",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 170. Hidden layer nằm ở đâu trong mạng nhiều lớp?",
+      "options": {
+        "A": "Ngoài toàn bộ cấu trúc mạng",
+        "B": "Chỉ ở trong tập kiểm tra",
+        "C": "Giữa input layer và output layer",
+        "D": "Sau phần đánh giá kết quả cuối cùng"
+      },
+      "correct_answer": "C",
+      "explanation": "Hidden layer là lớp xử lý trung gian giữa lớp đầu vào và lớp đầu ra."
+    },
+    {
+      "id": "ai-on-tap-171",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 171. Trong neuron nhân tạo, bias có vai trò nào?",
+      "options": {
+        "A": "Là nhãn đúng của mọi mẫu",
+        "B": "Là số mẫu trong dataset",
+        "C": "Dịch tổng có trọng số bằng một hằng số trước activation",
+        "D": "Là số node của game tree"
+      },
+      "correct_answer": "C",
+      "explanation": "Neuron cộng b vào tổng có trọng số trước activation, nhờ đó có thể dịch ngưỡng kích hoạt."
+    },
+    {
+      "id": "ai-on-tap-172",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 172. Một epoch trong training thường tương ứng với điều gì?",
+      "options": {
+        "A": "Một lần dự đoán của hệ thống đã triển khai",
+        "B": "Một lượt đi qua toàn bộ tập train",
+        "C": "Một neuron duy nhất",
+        "D": "Một mẫu test duy nhất"
+      },
+      "correct_answer": "B",
+      "explanation": "Một epoch thường là một lượt xử lý toàn bộ tập huấn luyện, có thể gồm nhiều batch."
+    },
+    {
+      "id": "ai-on-tap-173",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 173. Vì sao mạng nhiều lớp thường cần activation phi tuyến?",
+      "options": {
+        "A": "Để mọi lớp chỉ thực hiện cùng một phép cộng tuyến tính",
+        "B": "Để không phải dùng weight",
+        "C": "Để có khả năng biểu diễn quan hệ phi tuyến phức tạp",
+        "D": "Để mọi đầu ra bằng 0"
+      },
+      "correct_answer": "C",
+      "explanation": "Nếu mọi lớp chỉ làm phép biến đổi affine, hợp thành của chúng vẫn affine. Activation phi tuyến giúp biểu diễn quan hệ phức tạp."
+    },
+    {
+      "id": "ai-on-tap-174",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 174. Step function được dùng ở mức minh họa để tạo kiểu đầu ra nào?",
+      "options": {
+        "A": "Một ma trận khoảng cách tùy ý",
+        "B": "Đầu ra rời rạc theo ngưỡng bật/tắt",
+        "C": "Một danh sách tất cả mẫu huấn luyện",
+        "D": "Đầu ra luôn là số âm"
+      },
+      "correct_answer": "B",
+      "explanation": "Step function so đầu vào với một ngưỡng rồi trả về mức rời rạc, chẳng hạn 0 hoặc 1."
+    },
+    {
+      "id": "ai-on-tap-175",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        21
+      ],
+      "question": "Câu 175. Gradient descent thường cập nhật tham số theo hướng nào?",
+      "options": {
+        "A": "Hướng giữ tham số luôn bằng 0",
+        "B": "Hướng tăng gradient của hàm cần tối thiểu hóa",
+        "C": "Hướng xóa tất cả dữ liệu train",
+        "D": "Hướng ngược gradient của hàm cần tối thiểu hóa"
+      },
+      "correct_answer": "D",
+      "explanation": "Gradient chỉ hướng tăng nhanh nhất cục bộ. Gradient descent trừ một bội của gradient để tìm giá trị loss thấp hơn."
+    },
+    {
+      "id": "ai-on-tap-176",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 176. Khi mạng nơ-ron tạo dự đoán trong training, đại lượng loss cung cấp thông tin gì?",
+      "options": {
+        "A": "Tổng số lượt truy cập dữ liệu",
+        "B": "Số lớp ẩn đang có trong mạng",
+        "C": "Mức sai lệch giữa dự đoán và mục tiêu cần học",
+        "D": "Tỷ lệ bộ nhớ còn trống"
+      },
+      "correct_answer": "C",
+      "explanation": "Loss lượng hóa mức dự đoán lệch so với mục tiêu mà mô hình cần học."
+    },
+    {
+      "id": "ai-on-tap-177",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 177. Tập train có 100 mẫu, batch size=20 và mỗi batch cập nhật một lần. Một epoch gồm bao nhiêu iteration?",
+      "options": {
+        "A": "2",
+        "B": "20",
+        "C": "100",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "explanation": "Một lượt qua 100 mẫu với 20 mẫu mỗi batch có 100 / 20 = 5 batch, nên có 5 iteration."
+    },
+    {
+      "id": "ai-on-tap-178",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 178. Kiến trúc nào thường được sử dụng để học đặc trưng không gian trong ảnh?",
+      "options": {
+        "A": "Bayesian Network",
+        "B": "Backtracking",
+        "C": "Q-table",
+        "D": "CNN"
+      },
+      "correct_answer": "D",
+      "explanation": "CNN học mẫu không gian qua các bộ lọc áp dụng trên những vùng cục bộ của ảnh."
+    },
+    {
+      "id": "ai-on-tap-179",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 179. Representation learning khác cách chọn feature thủ công ở điểm nào?",
+      "options": {
+        "A": "Tất cả feature luôn giữ nguyên bất kể training",
+        "B": "Mạng không thể xử lý dữ liệu số",
+        "C": "Mạng có thể tự học các biểu diễn hữu ích từ dữ liệu",
+        "D": "Người dùng phải tự viết toàn bộ feature ở mọi lớp"
+      },
+      "correct_answer": "C",
+      "explanation": "Representation learning cho phép mô hình học các đặc trưng hữu ích trực tiếp từ dữ liệu."
+    },
+    {
+      "id": "ai-on-tap-180",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 180. Backpropagation chủ yếu tính thông tin gì?",
+      "options": {
+        "A": "Gradient của loss theo các tham số trong mạng",
+        "B": "Các nhãn thật cho dữ liệu không nhãn",
+        "C": "Số cụm tối ưu của K-means",
+        "D": "Tất cả đường đi ngắn nhất trong đồ thị"
+      },
+      "correct_answer": "A",
+      "explanation": "Backpropagation dùng quy tắc dây chuyền để tính đạo hàm của loss theo các tham số trong mạng."
+    },
+    {
+      "id": "ai-on-tap-181",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 181. Với đầu vào hữu hạn, output của sigmoid thuộc khoảng nào?",
+      "options": {
+        "A": "(0,1)",
+        "B": "[−1,1]",
+        "C": "(−∞,0)",
+        "D": "[1,+∞)"
+      },
+      "correct_answer": "A",
+      "explanation": "Với z hữu hạn, exp(−z) dương và hữu hạn. Vì vậy sigmoid(z) = 1 / (1 + exp(−z)) nằm giữa 0 và 1."
+    },
+    {
+      "id": "ai-on-tap-182",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 182. Forward pass truyền thông tin theo chiều nào?",
+      "options": {
+        "A": "Từ output về input để cập nhật nhãn",
+        "B": "Từ input qua các lớp tới output",
+        "C": "Từ metric đánh giá về tập dữ liệu gốc",
+        "D": "Từ label về bảng xác suất biên"
+      },
+      "correct_answer": "B",
+      "explanation": "Forward pass tính lần lượt biểu diễn ở các lớp từ đầu vào tới đầu ra dự đoán."
+    },
+    {
+      "id": "ai-on-tap-183",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 183. Một câu trả lời có nhiều trích dẫn. Khi đánh giá tính có căn cứ, cần thực hiện việc gì?",
+      "options": {
+        "A": "Chỉ kiểm tra kiểu chữ",
+        "B": "Đối chiếu nội dung và trích dẫn với nguồn thực tế",
+        "C": "Chỉ xem câu trả lời có dài hay không",
+        "D": "Chỉ đếm số dấu chấm câu"
+      },
+      "correct_answer": "B",
+      "explanation": "Cần xác minh trích dẫn có thật, rồi xem nội dung nguồn có thực sự hỗ trợ từng nhận định được dẫn hay không."
+    },
+    {
+      "id": "ai-on-tap-184",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        22
+      ],
+      "question": "Câu 184. Trước khi đưa hồ sơ sinh viên có thông tin định danh vào công cụ AI trực tuyến, cần ưu tiên làm gì?",
+      "options": {
+        "A": "Bỏ qua mọi yêu cầu bảo mật",
+        "B": "Kiểm tra quy định, quyền sử dụng và giảm thiểu dữ liệu nhạy cảm",
+        "C": "Đăng toàn bộ hồ sơ công khai",
+        "D": "Bổ sung thêm số giấy tờ không cần thiết"
+      },
+      "correct_answer": "B",
+      "explanation": "Cần xác minh quyền xử lý và điều kiện sử dụng công cụ, rồi giới hạn dữ liệu đưa vào ở mức cần thiết."
+    },
+    {
+      "id": "ai-on-tap-185",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 185. Một hệ thống nhận câu hỏi văn bản và ảnh rồi trả lời về ảnh. Khả năng này thuộc nhóm nào?",
+      "options": {
+        "A": "Unimodal text-only processing",
+        "B": "UCS trên đồ thị không trọng số",
+        "C": "Multimodal AI",
+        "D": "CSP chỉ có biến màu"
+      },
+      "correct_answer": "C",
+      "explanation": "Văn bản và hình ảnh là hai loại đầu vào khác nhau. Hệ thống sử dụng cả hai nên là AI đa phương thức."
+    },
+    {
+      "id": "ai-on-tap-186",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 186. Một công cụ AI đề xuất hồ sơ cần xem xét. Cách tổ chức nào đảm bảo human oversight?",
+      "options": {
+        "A": "Chỉ cho phép kiểm tra sau khi quyết định không thể đảo ngược",
+        "B": "Người phụ trách có thể xem xét, sửa hoặc bác bỏ đề xuất và quyết định cuối cùng",
+        "C": "Dùng điểm confidence thay thế mọi đánh giá chuyên môn",
+        "D": "Để nhà cung cấp mô hình tự phê duyệt mọi hồ sơ"
+      },
+      "correct_answer": "B",
+      "explanation": "Người phụ trách phải có quyền đánh giá, can thiệp và quyết định cuối cùng đối với đề xuất của AI."
+    },
+    {
+      "id": "ai-on-tap-187",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 187. Đặc điểm nào phù hợp với Foundation Model?",
+      "options": {
+        "A": "Được huấn luyện trên dữ liệu rộng và có thể thích nghi cho nhiều tác vụ",
+        "B": "Chỉ là bảng kết quả kiểm tra",
+        "C": "Chỉ duyệt đồ thị không trọng số",
+        "D": "Chỉ lưu đúng một luật suy luận"
+      },
+      "correct_answer": "A",
+      "explanation": "Foundation model được huấn luyện trên dữ liệu rộng và có thể thích nghi cho nhiều nhiệm vụ."
+    },
+    {
+      "id": "ai-on-tap-188",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 188. Bias của mô hình có thể phát sinh từ đâu?",
+      "options": {
+        "A": "Chỉ từ độ dài tên mô hình",
+        "B": "Chỉ từ việc bật màn hình",
+        "C": "Không thể phát sinh nếu mô hình lớn",
+        "D": "Dữ liệu, thuật toán hoặc quy trình phát triển và sử dụng"
+      },
+      "correct_answer": "D",
+      "explanation": "Thiên lệch có thể đến từ lấy mẫu, gán nhãn, lựa chọn thuật toán, mục tiêu hoặc cách đưa hệ thống vào sử dụng."
+    },
+    {
+      "id": "ai-on-tap-189",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "medium",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 189. Khi đánh giá fairness của AI, vì sao cần xem kết quả trên các nhóm người dùng?",
+      "options": {
+        "A": "Chỉ cần biết tên thuật toán là đủ",
+        "B": "Mọi nhóm luôn có hiệu năng giống nhau",
+        "C": "Sai lệch giữa các nhóm có thể bị che khuất bởi kết quả tổng hợp",
+        "D": "Công bằng chỉ phụ thuộc vào số lớp ẩn"
+      },
+      "correct_answer": "C",
+      "explanation": "Kết quả tổng hợp có thể che khuất nhóm có tỷ lệ lỗi cao. Đánh giá theo nhóm giúp phát hiện chênh lệch."
+    },
+    {
+      "id": "ai-on-tap-190",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 190. Trước khi triển khai AI, vì sao cần xác định mục tiêu sử dụng cụ thể?",
+      "options": {
+        "A": "Để loại bỏ tất cả metric",
+        "B": "Để mọi mô hình có cùng cấu hình",
+        "C": "Để đánh giá hệ thống theo nhiệm vụ và rủi ro thực tế",
+        "D": "Để không cần kiểm tra dữ liệu"
+      },
+      "correct_answer": "C",
+      "explanation": "Mục tiêu xác định nhiệm vụ cần đánh giá, tiêu chí chất lượng phù hợp và hậu quả khi hệ thống sai."
+    },
+    {
+      "id": "ai-on-tap-191",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 191. Yếu tố nào nên được xét khi phân loại rủi ro của một ứng dụng AI?",
+      "options": {
+        "A": "Chỉ số lượng chữ cái trong tên ứng dụng",
+        "B": "Mức độ hậu quả nếu hệ thống sai trong ngữ cảnh sử dụng",
+        "C": "Chỉ kích thước biểu tượng phần mềm",
+        "D": "Chỉ giá trị mặc định của learning rate"
+      },
+      "correct_answer": "B",
+      "explanation": "Đánh giá rủi ro cần xét hậu quả khi có lỗi trong ngữ cảnh thực tế, cùng khả năng xảy ra lỗi nếu có thể ước lượng."
+    },
+    {
+      "id": "ai-on-tap-192",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 192. Biện pháp kiểm soát truy cập để chống sử dụng trái phép thuộc khía cạnh nào?",
+      "options": {
+        "A": "Security",
+        "B": "Clustering",
+        "C": "Heuristic admissibility",
+        "D": "Regression"
+      },
+      "correct_answer": "A",
+      "explanation": "Kiểm soát truy cập giới hạn đối tượng có thể dùng hệ thống hoặc dữ liệu, thuộc bảo mật."
+    },
+    {
+      "id": "ai-on-tap-193",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        23
+      ],
+      "question": "Câu 193. Trong AI có trách nhiệm, safety chủ yếu đề cập đến vấn đề nào?",
+      "options": {
+        "A": "Hạn chế nguy cơ hệ thống gây hại trong sử dụng",
+        "B": "Chỉ tăng tốc độ xử lý token",
+        "C": "Chỉ đổi tên tập dữ liệu",
+        "D": "Chỉ giảm số ký tự của prompt"
+      },
+      "correct_answer": "A",
+      "explanation": "Safety tập trung vào hạn chế các nguy cơ gây hại phát sinh khi hệ thống được vận hành."
+    },
+    {
+      "id": "ai-on-tap-194",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 194. Trong mô hình ngôn ngữ sinh văn bản theo chuỗi, token tiếp theo được tạo dựa trên gì?",
+      "options": {
+        "A": "Ngữ cảnh token đã có và dự đoán của mô hình",
+        "B": "Số ca thi của khoa",
+        "C": "Một bảng nhãn đúng cố định cho mọi prompt",
+        "D": "Một phép tô màu bản đồ"
+      },
+      "correct_answer": "A",
+      "explanation": "Mô hình điều kiện hóa theo ngữ cảnh token đã có để dự đoán phân phối token kế tiếp."
+    },
+    {
+      "id": "ai-on-tap-195",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 195. Explainability của hệ thống AI giúp người dùng làm gì?",
+      "options": {
+        "A": "Hiểu lý do phù hợp đằng sau kết quả hoặc quyết định",
+        "B": "Xóa mọi nguy cơ sai lệch",
+        "C": "Đảm bảo mọi dự đoán đều đúng",
+        "D": "Tự động tăng gấp đôi dữ liệu"
+      },
+      "correct_answer": "A",
+      "explanation": "Explainability giúp người dùng hiểu các căn cứ liên quan tới kết quả hoặc quyết định của hệ thống."
+    },
+    {
+      "id": "ai-on-tap-196",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 196. Một bộ dữ liệu đã bỏ tên nhưng vẫn có thể kết hợp với dữ liệu khác để suy ra danh tính cá nhân. Hiện tượng này được gọi là gì?",
+      "options": {
+        "A": "Tái định danh",
+        "B": "Mất cân bằng lớp",
+        "C": "Quá khớp dữ liệu",
+        "D": "Thiên lệch nhãn"
+      },
+      "correct_answer": "A",
+      "explanation": "Tái định danh xảy ra khi liên kết dữ liệu với thông tin bổ sung để tìm lại danh tính cá nhân."
+    },
+    {
+      "id": "ai-on-tap-197",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 197. Khi dùng AI tóm tắt một tài liệu, tiêu chí nào quan trọng nhất về độ trung thành với nguồn?",
+      "options": {
+        "A": "Chỉ giữ những câu có nhiều từ tiếng Anh",
+        "B": "Thay mọi thuật ngữ bằng từ không liên quan",
+        "C": "Giữ đúng ý chính và không thêm thông tin không được nguồn hỗ trợ",
+        "D": "Luôn làm bản tóm tắt dài hơn tài liệu"
+      },
+      "correct_answer": "C",
+      "explanation": "Bản tóm tắt trung thành giữ đúng các ý chính và chỉ đưa các nhận định có căn cứ trong tài liệu."
+    },
+    {
+      "id": "ai-on-tap-198",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 198. Vì sao không thể dùng một thước đo duy nhất cho mọi ứng dụng AI?",
+      "options": {
+        "A": "Mọi ứng dụng luôn có cùng dữ liệu",
+        "B": "Mọi mô hình chỉ tạo nhãn nhị phân",
+        "C": "Metric không bao giờ đo được kết quả",
+        "D": "Các nhiệm vụ và loại lỗi có mục tiêu, hậu quả khác nhau"
+      },
+      "correct_answer": "D",
+      "explanation": "Thước đo phụ thuộc mục tiêu và chi phí của từng loại lỗi. Chẳng hạn ứng dụng có chi phí bỏ sót cao có thể ưu tiên recall."
+    },
+    {
+      "id": "ai-on-tap-199",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 199. Công cụ AI tạo ra một mã văn bản pháp lý nghe thuyết phục nhưng không có văn bản tương ứng. Tên gọi của hiện tượng này là gì?",
+      "options": {
+        "A": "Hallucination",
+        "B": "Reward shaping",
+        "C": "Gradient vanishing",
+        "D": "Class imbalance"
+      },
+      "correct_answer": "A",
+      "explanation": "Hallucination là trường hợp mô hình sinh ra nội dung có vẻ đúng nhưng thiếu căn cứ, như mã văn bản không tồn tại."
+    },
+    {
+      "id": "ai-on-tap-200",
+      "topic": "AI hiện đại và AI có trách nhiệm",
+      "difficulty": "easy",
+      "source_pages": [
+        24
+      ],
+      "question": "Câu 200. LLM là viết tắt của thuật ngữ nào?",
+      "options": {
+        "A": "Local Learning Metric",
+        "B": "Linear Label Matrix",
+        "C": "Large Language Model",
+        "D": "Logical Layer Method"
+      },
+      "correct_answer": "C",
+      "explanation": "LLM là viết tắt của Large Language Model, tức mô hình ngôn ngữ lớn."
+    },
+    {
+      "id": "ai-on-tap-201",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 201. Đồ thị vô hướng có các cạnh S–A, A–B, B–C, C–G, S–D, D–E, E–F, F–H, H–G, A–D. Mọi cạnh cùng chi phí. BFS từ S đến G tìm được đường ngắn nhất gồm bao nhiêu cạnh?",
+      "options": {
+        "A": "4 cạnh",
+        "B": "9 cạnh",
+        "C": "5 cạnh",
+        "D": "3 cạnh"
+      },
+      "correct_answer": "A",
+      "explanation": "BFS từ S lần lượt có các lớp {A, D}, {B, E}, {C, F}, rồi gặp G ở lớp 4 qua S → A → B → C → G."
+    },
+    {
+      "id": "ai-on-tap-202",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 202. Đồ thị vô hướng gồm các cạnh P–Q, P–R, Q–T, R–U, T–V, U–V. Dùng BFS từ P đến V, số cạnh ít nhất trên đường đi là bao nhiêu?",
+      "options": {
+        "A": "3 cạnh",
+        "B": "6 cạnh",
+        "C": "2 cạnh",
+        "D": "4 cạnh"
+      },
+      "correct_answer": "A",
+      "explanation": "P → Q → T → V và P → R → U → V đều có 3 cạnh. Không có đường tới V ở hai lớp đầu."
+    },
+    {
+      "id": "ai-on-tap-203",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 203. Đồ thị có hướng gồm S→A, S→B, A→C, C→D, D→G, B→G. Dùng BFS từ S đến G với mọi cạnh cùng chi phí. Hãy ghi đường đi tìm được.",
+      "options": {
+        "A": "S → A → G",
+        "B": "S → B → D → G",
+        "C": "S → B → G",
+        "D": "S → A → C → D → G"
+      },
+      "correct_answer": "C",
+      "explanation": "Sau khi xét A và B ở lớp 1, BFS phát hiện G từ B ở lớp 2. Đường qua A mất 4 cạnh."
+    },
+    {
+      "id": "ai-on-tap-204",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 204. Đồ thị có hướng gồm S→B, S→C, B→D, C→E, D→G, E→G. BFS duyệt các nút kề theo thứ tự chữ cái và không thêm lại nút đã phát hiện. Hãy ghi đường đi từ S đến G mà BFS tìm được.",
+      "options": {
+        "A": "S → C → D → G",
+        "B": "S → B → E → G",
+        "C": "S → B → D → G",
+        "D": "S → C → E → G"
+      },
+      "correct_answer": "C",
+      "explanation": "B vào queue trước C nên D vào trước E. D phát hiện G trước, và nút G không được thêm lại từ E."
+    },
+    {
+      "id": "ai-on-tap-205",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 205. Đồ thị có hướng gồm S→A, S→C, A→B, C→D. BFS bắt đầu tại S, duyệt nút kề theo thứ tự chữ cái. Sau khi mở rộng S và A, queue (đầu đến cuối) gồm những nút nào?",
+      "options": {
+        "A": "[B, C]",
+        "B": "[A, C, B]",
+        "C": "[C, D]",
+        "D": "[C, B]"
+      },
+      "correct_answer": "D",
+      "explanation": "Mở rộng S tạo [A, C]. Lấy A ở đầu rồi thêm B ở cuối tạo [C, B]."
+    },
+    {
+      "id": "ai-on-tap-206",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 206. Đồ thị có hướng gồm S→A, S→B, A→C, B→D, C→E. Dùng BFS, duyệt nút kề theo thứ tự chữ cái cho đến khi queue rỗng. Ghi thứ tự các nút được lấy ra khỏi queue.",
+      "options": {
+        "A": "S, A, B, C, E, D",
+        "B": "S, A, C, E, B, D",
+        "C": "S, B, A, D, C, E",
+        "D": "S, A, B, C, D, E"
+      },
+      "correct_answer": "D",
+      "explanation": "Queue lấy theo từng lớp. Sau S là A, B, rồi C, D, cuối cùng E do C sinh."
+    },
+    {
+      "id": "ai-on-tap-207",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 207. Đồ thị vô hướng gồm S–A, S–B, A–C, B–C, C–D. BFS bắt đầu ở S. Nút D nằm ở độ sâu nào nếu S có độ sâu 0?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "correct_answer": "B",
+      "explanation": "S ở độ sâu 0, A và B ở độ sâu 1, C ở độ sâu 2 và D ở độ sâu 3."
+    },
+    {
+      "id": "ai-on-tap-208",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 208. Đồ thị có hướng gồm S→A, A→B, S→C, C→D, D→E, E→B. Với mọi cạnh cùng chi phí, đường đi BFS từ S đến B có độ dài bao nhiêu cạnh?",
+      "options": {
+        "A": "3 cạnh",
+        "B": "2 cạnh",
+        "C": "6 cạnh",
+        "D": "4 cạnh"
+      },
+      "correct_answer": "B",
+      "explanation": "S → A → B gồm 2 cạnh, ngắn hơn nhánh S → C → D → E → B gồm 4 cạnh."
+    },
+    {
+      "id": "ai-on-tap-209",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 209. Queue BFS đang là [M, N, P] (đầu đến cuối). Khi mở rộng M, hai nút mới Q và R được thêm lần lượt vào cuối queue. Hãy ghi queue sau bước này.",
+      "options": {
+        "A": "[Q, R, N, P]",
+        "B": "[N, P, R, Q]",
+        "C": "[N, P, Q, R]",
+        "D": "[M, N, P, Q, R]"
+      },
+      "correct_answer": "C",
+      "explanation": "Lấy M khỏi đầu queue rồi thêm Q, sau đó R ở cuối."
+    },
+    {
+      "id": "ai-on-tap-210",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        25
+      ],
+      "question": "Câu 210. Đồ thị có hướng gồm S→A, S→B, A→C, B→C, C→D. BFS duyệt nút kề theo thứ tự chữ cái, mỗi nút chỉ đưa vào queue một lần. Sau khi mở rộng S, A và B, queue còn những nút nào?",
+      "options": {
+        "A": "[C, C]",
+        "B": "[D]",
+        "C": "[C]",
+        "D": "[B, C]"
+      },
+      "correct_answer": "C",
+      "explanation": "A phát hiện C trước, B không thêm C lần nữa. D chỉ được sinh khi mở rộng C."
+    },
+    {
+      "id": "ai-on-tap-211",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 211. Đồ thị có hướng với chi phí S→A = 3, A→G = 6, S→G = 12. UCS từ S đến G trả về tổng chi phí nhỏ nhất bằng bao nhiêu?",
+      "options": {
+        "A": "12",
+        "B": "9",
+        "C": "6",
+        "D": "15"
+      },
+      "correct_answer": "B",
+      "explanation": "Đi qua A có chi phí 3 + 6 = 9, thấp hơn cạnh trực tiếp giá 12."
+    },
+    {
+      "id": "ai-on-tap-212",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 212. Các cạnh có hướng và chi phí: S→A = 1, A→G = 9, S→B = 5, B→G = 2. Hãy ghi đường đi có chi phí nhỏ nhất mà UCS tìm được từ S tới G.",
+      "options": {
+        "A": "S → A → B → G",
+        "B": "S → G",
+        "C": "S → B → G",
+        "D": "S → A → G"
+      },
+      "correct_answer": "C",
+      "explanation": "Đường qua B tốn 5 + 2 = 7, còn đường qua A tốn 1 + 9 = 10."
+    },
+    {
+      "id": "ai-on-tap-213",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "hard",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 213. Cho S→A = 4, S→B = 2, B→A = 1, A→G = 3, B→G = 8. Các cạnh có hướng. UCS tìm đường từ S đến G với tổng chi phí bao nhiêu?",
+      "options": {
+        "A": "6",
+        "B": "10",
+        "C": "5",
+        "D": "7"
+      },
+      "correct_answer": "A",
+      "explanation": "Qua S → B → A → G tốn 2 + 1 + 3 = 6, thấp hơn 7 khi đi qua cạnh S → A và 10 khi đi thẳng từ B đến G."
+    },
+    {
+      "id": "ai-on-tap-214",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 214. Frontier của UCS đang có A: 11, B: 4, C: 7, D: 9 (các số là g). Nút nào được lấy ra tiếp theo?",
+      "options": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "correct_answer": "A",
+      "explanation": "B có g = 4, nhỏ nhất trong các giá trị 11, 4, 7, 9."
+    },
+    {
+      "id": "ai-on-tap-215",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 215. UCS đã tìm thấy nút X với g(X) = 14. Khi mở rộng Y có g(Y) = 5, thuật toán phát hiện cạnh Y→X chi phí 4. Giá trị g(X) sau cập nhật là bao nhiêu?",
+      "options": {
+        "A": "9",
+        "B": "4",
+        "C": "19",
+        "D": "14"
+      },
+      "correct_answer": "A",
+      "explanation": "Đường tới X qua Y có chi phí g(Y) + 4 = 5 + 4 = 9. Vì 9 < 14 nên cập nhật g(X) thành 9."
+    },
+    {
+      "id": "ai-on-tap-216",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "hard",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 216. Đồ thị có hướng gồm S→A = 2, S→B = 6, A→B = 3, A→G = 10, B→G = 2. Ghi đường đi UCS từ S đến G có tổng chi phí nhỏ nhất.",
+      "options": {
+        "A": "S → A → B → G",
+        "B": "S → A → G",
+        "C": "S → B → G",
+        "D": "S → B → A → G"
+      },
+      "correct_answer": "A",
+      "explanation": "S → A → B → G tốn 2 + 3 + 2 = 7. Hai đường còn lại khả dụng tốn 8 và 12."
+    },
+    {
+      "id": "ai-on-tap-217",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 217. Đồ thị có hướng gồm S→A = 4, S→B = 7, A→C = 2. Sau khi UCS mở rộng S và A, nút nào được lấy ra khỏi frontier tiếp theo?",
+      "options": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "S"
+      },
+      "correct_answer": "A",
+      "explanation": "Sau khi mở rộng S và A, frontier còn B với g = 7 và C với g = 4 + 2 = 6, nên lấy C."
+    },
+    {
+      "id": "ai-on-tap-218",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "hard",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 218. Đồ thị có hướng gồm S→G = 15, S→A = 6, A→B = 2, B→G = 3. UCS dừng khi lấy G ra khỏi priority queue. Chi phí lời giải là bao nhiêu?",
+      "options": {
+        "A": "8",
+        "B": "11",
+        "C": "14",
+        "D": "15"
+      },
+      "correct_answer": "B",
+      "explanation": "G ban đầu có g = 15. Đường S → A → B → G hạ g xuống 6 + 2 + 3 = 11 trước khi lấy G ra."
+    },
+    {
+      "id": "ai-on-tap-219",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 219. UCS đang có frontier A: 5, G: 13, B: 9. Mở rộng A sinh ra G qua cạnh A→G chi phí 4. Hãy ghi giá trị g(G) sau cập nhật.",
+      "options": {
+        "A": "4",
+        "B": "13",
+        "C": "17",
+        "D": "9"
+      },
+      "correct_answer": "D",
+      "explanation": "Đường mới đến G qua A có g = 5 + 4 = 9. Vì 9 < 13 nên cập nhật."
+    },
+    {
+      "id": "ai-on-tap-220",
+      "topic": "Tìm kiếm không có heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        26
+      ],
+      "question": "Câu 220. Đồ thị có hướng gồm S→A = 2, A→B = 2, B→G = 4, S→C = 5, C→G = 4. Tính tổng chi phí của đường đi mà UCS trả về từ S đến G.",
+      "options": {
+        "A": "17",
+        "B": "8",
+        "C": "9",
+        "D": "4"
+      },
+      "correct_answer": "B",
+      "explanation": "Đường qua A, B tốn 2 + 2 + 4 = 8. Đường qua C tốn 5 + 4 = 9, nên UCS trả về 8."
+    },
+    {
+      "id": "ai-on-tap-221",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 221. Trong A*, nút N có g(N) = 6 và h(N) = 9. Tính giá trị f(N).",
+      "options": {
+        "A": "9",
+        "B": "15",
+        "C": "54",
+        "D": "3"
+      },
+      "correct_answer": "B",
+      "explanation": "A* tính f(N) = g(N) + h(N) = 6 + 9 = 15."
+    },
+    {
+      "id": "ai-on-tap-222",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 222. Frontier A* có A: g = 4, h = 8; B: g = 7, h = 2; C: g = 3, h = 7. Nút nào được ưu tiên mở rộng tiếp theo?",
+      "options": {
+        "A": "B",
+        "B": "Cả ba nút có cùng ưu tiên",
+        "C": "A",
+        "D": "C"
+      },
+      "correct_answer": "A",
+      "explanation": "f(A) = 12, f(B) = 9, f(C) = 10. A* lấy B vì có f nhỏ nhất."
+    },
+    {
+      "id": "ai-on-tap-223",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 223. Một nút M trong A* có f(M) = 17, g(M) = 11. Tính h(M).",
+      "options": {
+        "A": "28",
+        "B": "6",
+        "C": "11",
+        "D": "17"
+      },
+      "correct_answer": "B",
+      "explanation": "Từ f(M) = g(M) + h(M) suy h(M) = 17 − 11 = 6."
+    },
+    {
+      "id": "ai-on-tap-224",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 224. Đã biết h(P) = 5 và f(P) = 14. Chi phí thực đã đi g(P) là bao nhiêu?",
+      "options": {
+        "A": "9",
+        "B": "5",
+        "C": "19",
+        "D": "14"
+      },
+      "correct_answer": "A",
+      "explanation": "g(P) = f(P) − h(P) = 14 − 5 = 9."
+    },
+    {
+      "id": "ai-on-tap-225",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 225. Trong A*, g(A) = 4. Cạnh A→B có chi phí 3; h(B) = 6. Nếu B được xét qua A, tính f(B) của đường đi này.",
+      "options": {
+        "A": "10",
+        "B": "9",
+        "C": "13",
+        "D": "7"
+      },
+      "correct_answer": "C",
+      "explanation": "Đi qua A cho g(B) = 4 + 3 = 7. Cộng h(B) = 6 được f(B) = 13."
+    },
+    {
+      "id": "ai-on-tap-226",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 226. A* đang xét A với g = 8, h = 1 và B với g = 2, h = 10. Nút nào được lấy ra trước?",
+      "options": {
+        "A": "Thiếu dữ kiện để so sánh",
+        "B": "A và B có cùng ưu tiên",
+        "C": "A",
+        "D": "B"
+      },
+      "correct_answer": "C",
+      "explanation": "f(A) = 8 + 1 = 9 và f(B) = 2 + 10 = 12. A có f nhỏ hơn."
+    },
+    {
+      "id": "ai-on-tap-227",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 227. Nút X ban đầu có g = 12, h = 4. Tìm được đường đi mới tới X có chi phí 7. Tính f(X) sau khi cập nhật theo đường rẻ hơn.",
+      "options": {
+        "A": "3",
+        "B": "11",
+        "C": "7",
+        "D": "16"
+      },
+      "correct_answer": "B",
+      "explanation": "Đường rẻ hơn giảm g(X) xuống 7, h vẫn là 4. f(X) = 7 + 4 = 11."
+    },
+    {
+      "id": "ai-on-tap-228",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 228. Frontier A* gồm K: g = 9, h = 2; L: g = 5, h = 9; M: g = 6, h = 1. Ghi thứ tự ưu tiên từ cao đến thấp theo f, không xét việc sinh thêm nút.",
+      "options": {
+        "A": "L, M, K",
+        "B": "K, L, M",
+        "C": "M, K, L",
+        "D": "L, K, M"
+      },
+      "correct_answer": "C",
+      "explanation": "f(K) = 11, f(L) = 14 và f(M) = 7. Ưu tiên giảm dần nghĩa là lấy f tăng dần: M, K, L."
+    },
+    {
+      "id": "ai-on-tap-229",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "medium",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 229. Một đường đi S→A→B có chi phí từng cạnh lần lượt 2 và 5. Biết h(B) = 3, tính f(B) của đường đi qua A.",
+      "options": {
+        "A": "10",
+        "B": "7",
+        "C": "8",
+        "D": "5"
+      },
+      "correct_answer": "A",
+      "explanation": "g(B) = 2 + 5 = 7 dọc S → A → B. f(B) = 7 + 3 = 10."
+    },
+    {
+      "id": "ai-on-tap-230",
+      "topic": "Tìm kiếm heuristic",
+      "difficulty": "easy",
+      "source_pages": [
+        27
+      ],
+      "question": "Câu 230. Nút đích G có h(G) = 0. A* đã tìm được đường đi đến G có g(G) = 19. Tính f(G).",
+      "options": {
+        "A": "Không đủ dữ kiện",
+        "B": "0",
+        "C": "38",
+        "D": "19"
+      },
+      "correct_answer": "D",
+      "explanation": "f(G) = g(G) + h(G) = 19 + 0 = 19."
+    },
+    {
+      "id": "ai-on-tap-231",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 231. Cây trò chơi có gốc MAX và hai nút con MIN. Lá của MIN thứ nhất có utility 7 và 10; lá của MIN thứ hai có utility 4 và 12. Tính giá trị Minimax ở gốc.",
+      "options": {
+        "A": "12",
+        "B": "4",
+        "C": "10",
+        "D": "7"
+      },
+      "correct_answer": "D",
+      "explanation": "Các nút MIN trả về 7 và 4. MAX lấy max(7, 4) = 7."
+    },
+    {
+      "id": "ai-on-tap-232",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 232. Gốc MAX có ba con MIN là A, B, C. Utility các lá của A là (2, 8), B là (5, 7), C là (3, 9). MAX chọn nhánh nào theo Minimax?",
+      "options": {
+        "A": "C",
+        "B": "A",
+        "C": "Cả ba nhánh bằng nhau",
+        "D": "B"
+      },
+      "correct_answer": "D",
+      "explanation": "Các giá trị MIN của A, B, C là 2, 5, 3. MAX chọn B với giá trị 5."
+    },
+    {
+      "id": "ai-on-tap-233",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 233. Một nút MIN có ba lá mang utility 6, −3 và 1. Giá trị Minimax của nút MIN là bao nhiêu?",
+      "options": {
+        "A": "0",
+        "B": "−3",
+        "C": "1",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "explanation": "MIN chọn lá có utility nhỏ nhất: min(6, −3, 1) = −3."
+    },
+    {
+      "id": "ai-on-tap-234",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 234. Gốc MIN có hai con MAX. Utility các lá của MAX thứ nhất là (−2, 4), của MAX thứ hai là (1, 3). Tính giá trị Minimax ở gốc MIN.",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "−2",
+        "D": "4"
+      },
+      "correct_answer": "A",
+      "explanation": "Hai nút MAX trả về max(−2, 4) = 4 và max(1, 3) = 3. Gốc MIN chọn 3."
+    },
+    {
+      "id": "ai-on-tap-235",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 235. Gốc MAX có hai con MIN A và B. A có lá (−5, −2); B có lá (−4, 1). Tính giá trị Minimax ở gốc.",
+      "options": {
+        "A": "−2",
+        "B": "−4",
+        "C": "1",
+        "D": "−5"
+      },
+      "correct_answer": "B",
+      "explanation": "MIN tại A trả −5 và MIN tại B trả −4. MAX chọn max(−5, −4) = −4."
+    },
+    {
+      "id": "ai-on-tap-236",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 236. Gốc MAX có hai con MIN là L và R. Lá của L là (9, 1, 5); lá của R là (4, 6, 8). MAX chọn nhánh nào?",
+      "options": {
+        "A": "L",
+        "B": "Không đủ dữ kiện",
+        "C": "R",
+        "D": "Hai nhánh bằng nhau"
+      },
+      "correct_answer": "C",
+      "explanation": "Giá trị ở L là min(9, 1, 5) = 1. Giá trị ở R là min(4, 6, 8) = 4, nên MAX chọn R."
+    },
+    {
+      "id": "ai-on-tap-237",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 237. Gốc MAX có ba con MIN. Giá trị lá của ba nút lần lượt là (0, 2), (−1, 7), (3, 4). Tính utility mà MAX có thể đảm bảo theo Minimax.",
+      "options": {
+        "A": "7",
+        "B": "3",
+        "C": "−1",
+        "D": "0"
+      },
+      "correct_answer": "B",
+      "explanation": "Ba nút MIN trả về 0, −1, 3. MAX chọn lớn nhất và đảm bảo utility 3."
+    },
+    {
+      "id": "ai-on-tap-238",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 238. Gốc MIN có ba con MAX A, B, C. Lá của A là (8, 3), B là (6, 2), C là (7, 5). MIN chọn nhánh nào?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "Cả ba nhánh bằng nhau",
+        "D": "C"
+      },
+      "correct_answer": "B",
+      "explanation": "Ba nút MAX có giá trị 8, 6, 7. MIN chọn B vì 6 nhỏ nhất."
+    },
+    {
+      "id": "ai-on-tap-239",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "easy",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 239. Cây có gốc MAX. Con MIN A có hai lá 4 và 9; con MIN B có hai lá 6 và 7. Nếu MAX chọn nhánh A, utility thấp nhất mà MIN có thể buộc MAX nhận là bao nhiêu?",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "6",
+        "D": "4"
+      },
+      "correct_answer": "D",
+      "explanation": "Trong nhánh A, MIN chọn lá nhỏ hơn giữa 4 và 9, tức 4."
+    },
+    {
+      "id": "ai-on-tap-240",
+      "topic": "Minimax và Alpha–Beta",
+      "difficulty": "medium",
+      "source_pages": [
+        28
+      ],
+      "question": "Câu 240. Gốc MAX có ba con MIN A, B, C. A có utility lá (10, 2), B có (8, 5), C có (6, 4). Tính giá trị Minimax ở gốc.",
+      "options": {
+        "A": "10",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "explanation": "Giá trị MIN của A, B, C là 2, 5, 4. Gốc MAX chọn giá trị 5."
+    },
+    {
+      "id": "ai-on-tap-241",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 241. Cho P(A ∩ B) = 0,15 và P(B) = 0,25. Tính P(A | B).",
+      "options": {
+        "A": "0,40",
+        "B": "0,60",
+        "C": "0,375",
+        "D": "0,0375"
+      },
+      "correct_answer": "B",
+      "explanation": "P(A∣B) = P(A ∩ B) / P(B) = 0,15 / 0,25 = 0,60."
+    },
+    {
+      "id": "ai-on-tap-242",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 242. Trong 80 email có từ khóa K, có 24 email là thư rác. Tính xác suất email là thư rác khi biết email có từ khóa K, theo tần suất quan sát.",
+      "options": {
+        "A": "0,24",
+        "B": "0,30",
+        "C": "0,4286",
+        "D": "0,70"
+      },
+      "correct_answer": "B",
+      "explanation": "Giới hạn mẫu số ở 80 email có K. Tần suất spam tương ứng là 24 / 80 = 0,30."
+    },
+    {
+      "id": "ai-on-tap-243",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 243. Cho P(A | B) = 0,7 và P(B) = 0,4. Tính P(A ∩ B).",
+      "options": {
+        "A": "0,175",
+        "B": "0,30",
+        "C": "0,70",
+        "D": "0,28"
+      },
+      "correct_answer": "D",
+      "explanation": "P(A ∩ B) = P(A∣B) × P(B) = 0,7 × 0,4 = 0,28."
+    },
+    {
+      "id": "ai-on-tap-244",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 244. Trong 50 sản phẩm được kiểm tra bằng cảm biến, 20 sản phẩm phát cảnh báo; trong số đó có 14 sản phẩm thực sự lỗi. Tính xác suất sản phẩm lỗi khi biết có cảnh báo theo tần suất quan sát.",
+      "options": {
+        "A": "0,40",
+        "B": "0,30",
+        "C": "0,28",
+        "D": "0,70"
+      },
+      "correct_answer": "D",
+      "explanation": "Trong 20 sản phẩm phát cảnh báo, 14 sản phẩm lỗi, nên xác suất cần tìm là 14 / 20 = 0,70."
+    },
+    {
+      "id": "ai-on-tap-245",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 245. Cho P(A ∩ B) = 0,21 và P(A) = 0,35. Tính P(B | A).",
+      "options": {
+        "A": "0,14",
+        "B": "0,35",
+        "C": "0,60",
+        "D": "0,0735"
+      },
+      "correct_answer": "C",
+      "explanation": "P(B∣A) = P(A ∩ B) / P(A) = 0,21 / 0,35 = 0,60."
+    },
+    {
+      "id": "ai-on-tap-246",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 246. Biết P(X | Y) = 0,25 và P(X ∩ Y) = 0,10. Tính P(Y).",
+      "options": {
+        "A": "0,025",
+        "B": "0,35",
+        "C": "0,15",
+        "D": "0,40"
+      },
+      "correct_answer": "D",
+      "explanation": "P(Y) = P(X ∩ Y) / P(X∣Y) = 0,10 / 0,25 = 0,40."
+    },
+    {
+      "id": "ai-on-tap-247",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 247. Một bộ dữ liệu có 120 bản ghi, trong đó 40 bản ghi thuộc nhóm B; 18 bản ghi thuộc đồng thời nhóm A và B. Tính P(A | B) theo tần suất quan sát.",
+      "options": {
+        "A": "0,15",
+        "B": "0,55",
+        "C": "0,45",
+        "D": "0,3333"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong 40 bản ghi thuộc B có 18 bản ghi cũng thuộc A, nên P(A∣B) = 18 / 40 = 0,45."
+    },
+    {
+      "id": "ai-on-tap-248",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 248. Cho P(A) = 0,5, P(B) = 0,2 và P(A ∩ B) = 0,08. Tính P(B | A).",
+      "options": {
+        "A": "0,16",
+        "B": "0,08",
+        "C": "0,10",
+        "D": "0,40"
+      },
+      "correct_answer": "A",
+      "explanation": "Điều kiện là A, nên P(B∣A) = P(A ∩ B) / P(A) = 0,08 / 0,5 = 0,16."
+    },
+    {
+      "id": "ai-on-tap-249",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 249. Trong 60 lần hệ thống phát hiện tín hiệu E, có 15 lần giả thuyết H đúng. Tính P(H | E) theo tần suất quan sát.",
+      "options": {
+        "A": "0,40",
+        "B": "0,75",
+        "C": "0,25",
+        "D": "0,15"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong 60 lần có E, H đúng 15 lần. Tần suất có điều kiện là 15 / 60 = 0,25."
+    },
+    {
+      "id": "ai-on-tap-250",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        29
+      ],
+      "question": "Câu 250. Cho P(M | N) = 0,8 và P(N) = 0,3. Tính P(M ∩ N).",
+      "options": {
+        "A": "0,30",
+        "B": "0,50",
+        "C": "0,24",
+        "D": "0,80"
+      },
+      "correct_answer": "C",
+      "explanation": "P(M ∩ N) = P(M∣N) × P(N) = 0,8 × 0,3 = 0,24."
+    },
+    {
+      "id": "ai-on-tap-251",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 251. Agent nhận hai reward liên tiếp R₁ = 8 và R₂ = 6, hệ số chiết khấu γ = 0,5. Tính return G = R₁ + γR₂.",
+      "options": {
+        "A": "10",
+        "B": "7",
+        "C": "14",
+        "D": "11"
+      },
+      "correct_answer": "D",
+      "explanation": "G = 8 + 0,5 × 6 = 11."
+    },
+    {
+      "id": "ai-on-tap-252",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 252. Agent nhận các reward lần lượt là 2, 4, 8 trong ba bước; γ = 0,5. Tính return có chiết khấu.",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "4",
+        "D": "14"
+      },
+      "correct_answer": "B",
+      "explanation": "G = 2 + 0,5 × 4 + 0,5² × 8 = 2 + 2 + 2 = 6."
+    },
+    {
+      "id": "ai-on-tap-253",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 253. Một episode hữu hạn có reward lần lượt −3, 4, 9. Với γ = 1, tính return.",
+      "options": {
+        "A": "10",
+        "B": "9",
+        "C": "16",
+        "D": "6"
+      },
+      "correct_answer": "A",
+      "explanation": "Với γ = 1, mọi hệ số chiết khấu đều bằng 1. G = −3 + 4 + 9 = 10."
+    },
+    {
+      "id": "ai-on-tap-254",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 254. Agent nhận R₁ = 5 và R₂ = −4, γ = 0,25. Tính return có chiết khấu.",
+      "options": {
+        "A": "1",
+        "B": "0,25",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "G = 5 + 0,25 × (−4) = 5 − 1 = 4."
+    },
+    {
+      "id": "ai-on-tap-255",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 255. Hai bước hành động mang lại reward R₁ = −2 và R₂ = 12, γ = 0,75. Return bằng bao nhiêu?",
+      "options": {
+        "A": "10",
+        "B": "7",
+        "C": "9",
+        "D": "11"
+      },
+      "correct_answer": "B",
+      "explanation": "G = −2 + 0,75 × 12 = −2 + 9 = 7."
+    },
+    {
+      "id": "ai-on-tap-256",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 256. Agent nhận reward lần lượt 0, −2, 16 trong ba bước, γ = 0,5. Tính return có chiết khấu.",
+      "options": {
+        "A": "7",
+        "B": "14",
+        "C": "4",
+        "D": "3"
+      },
+      "correct_answer": "D",
+      "explanation": "G = 0 + 0,5 × (−2) + 0,5² × 16 = −1 + 4 = 3."
+    },
+    {
+      "id": "ai-on-tap-257",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 257. Hai phương án có chuỗi reward: A là (6, 0), B là (2, 10). Với γ = 0,5, phương án nào có return lớn hơn?",
+      "options": {
+        "A": "B",
+        "B": "Không đủ dữ kiện",
+        "C": "A",
+        "D": "Hai phương án có return bằng nhau"
+      },
+      "correct_answer": "A",
+      "explanation": "G(A) = 6 + 0,5 × 0 = 6. G(B) = 2 + 0,5 × 10 = 7, nên B lớn hơn."
+    },
+    {
+      "id": "ai-on-tap-258",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "easy",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 258. Một episode ba bước có reward 4, 6, −2. Với γ = 0, tính return.",
+      "options": {
+        "A": "8",
+        "B": "4",
+        "C": "6",
+        "D": "0"
+      },
+      "correct_answer": "B",
+      "explanation": "Với γ = 0 chỉ giữ phần thưởng đầu tiên. G = 4 + 0 × 6 + 0² × (−2) = 4."
+    },
+    {
+      "id": "ai-on-tap-259",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 259. Hai hành động có return kỳ vọng được xác định như sau: A cho reward 5 chắc chắn; B cho reward 10 với xác suất 0,6 và −5 với xác suất 0,4. Hành động nào có reward kỳ vọng lớn hơn?",
+      "options": {
+        "A": "Hai hành động có reward kỳ vọng bằng nhau",
+        "B": "B",
+        "C": "A",
+        "D": "Không đủ dữ kiện"
+      },
+      "correct_answer": "C",
+      "explanation": "Kỳ vọng của A là 5. Kỳ vọng của B là 0,6 × 10 + 0,4 × (−5) = 4, nên A lớn hơn."
+    },
+    {
+      "id": "ai-on-tap-260",
+      "topic": "MDP và học tăng cường",
+      "difficulty": "medium",
+      "source_pages": [
+        30
+      ],
+      "question": "Câu 260. Một hành động có hai kết quả: nhận reward 8 với xác suất 0,75 hoặc −4 với xác suất 0,25. Tính reward kỳ vọng.",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "7",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "explanation": "Kỳ vọng là 0,75 × 8 + 0,25 × (−4) = 6 − 1 = 5."
+    },
+    {
+      "id": "ai-on-tap-261",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 261. Trên tập kiểm tra 40 mẫu, mô hình dự đoán đúng 34 mẫu. Tính Accuracy theo phần trăm.",
+      "options": {
+        "A": "85%",
+        "B": "80%",
+        "C": "15%",
+        "D": "90%"
+      },
+      "correct_answer": "A",
+      "explanation": "Accuracy = 34 / 40 × 100% = 85%."
+    },
+    {
+      "id": "ai-on-tap-262",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 262. Tập test có 75 mẫu, trong đó 15 mẫu bị dự đoán sai. Tính Accuracy theo phần trăm.",
+      "options": {
+        "A": "80%",
+        "B": "20%",
+        "C": "60%",
+        "D": "75%"
+      },
+      "correct_answer": "A",
+      "explanation": "Có 75 − 15 = 60 mẫu dự đoán đúng. Accuracy = 60 / 75 × 100% = 80%."
+    },
+    {
+      "id": "ai-on-tap-263",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 263. Một mô hình phân loại có Accuracy = 92% trên tập test 200 mẫu. Có bao nhiêu mẫu được dự đoán đúng?",
+      "options": {
+        "A": "180 mẫu",
+        "B": "192 mẫu",
+        "C": "16 mẫu",
+        "D": "184 mẫu"
+      },
+      "correct_answer": "D",
+      "explanation": "Số mẫu đúng = 0,92 × 200 = 184."
+    },
+    {
+      "id": "ai-on-tap-264",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 264. Một mô hình phân loại nhị phân có TP = 16, TN = 20, FP = 2, FN = 2. Tính Accuracy theo phần trăm.",
+      "options": {
+        "A": "80%",
+        "B": "95%",
+        "C": "90%",
+        "D": "40%"
+      },
+      "correct_answer": "C",
+      "explanation": "Có 16 + 20 = 36 dự đoán đúng trên 40 mẫu. Accuracy = 36 / 40 × 100% = 90%."
+    },
+    {
+      "id": "ai-on-tap-265",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 265. Một mô hình có TP = 18, FP = 6, FN = 2, TN = 14. Tính Precision theo phần trăm.",
+      "options": {
+        "A": "45%",
+        "B": "90%",
+        "C": "80%",
+        "D": "75%"
+      },
+      "correct_answer": "D",
+      "explanation": "Precision dùng tổng số dự đoán dương tính: 18 / (18 + 6) × 100% = 75%."
+    },
+    {
+      "id": "ai-on-tap-266",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 266. Cho confusion matrix nhị phân có TP = 21, FN = 9, FP = 5, TN = 15. Tính Recall theo phần trăm.",
+      "options": {
+        "A": "42%",
+        "B": "72%",
+        "C": "70%",
+        "D": "≈ 80,77%"
+      },
+      "correct_answer": "C",
+      "explanation": "Recall dùng tổng số mẫu thực sự dương tính: 21 / (21 + 9) × 100% = 70%."
+    },
+    {
+      "id": "ai-on-tap-267",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 267. Một bộ lọc thư rác dự đoán 25 email là spam, trong đó 20 email thực sự là spam. Tính Precision theo phần trăm (spam là lớp dương tính).",
+      "options": {
+        "A": "125%",
+        "B": "20%",
+        "C": "80%",
+        "D": "75%"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong 25 email được dự đoán là spam, có 20 email là spam thật. Precision = 20 / 25 × 100% = 80%."
+    },
+    {
+      "id": "ai-on-tap-268",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 268. Trong 60 email thực sự là spam, bộ lọc phát hiện đúng 48 email. Tính Recall theo phần trăm (spam là lớp dương tính).",
+      "options": {
+        "A": "48%",
+        "B": "60%",
+        "C": "80%",
+        "D": "20%"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong 60 email spam thật, bộ lọc phát hiện đúng 48. Recall = 48 / 60 × 100% = 80%."
+    },
+    {
+      "id": "ai-on-tap-269",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 269. Hai mô hình được đánh giá trên cùng 80 mẫu. Mô hình A đúng 66 mẫu, mô hình B sai 12 mẫu. Mô hình nào có Accuracy cao hơn?",
+      "options": {
+        "A": "Hai mô hình có Accuracy bằng nhau",
+        "B": "A",
+        "C": "Không đủ dữ kiện",
+        "D": "B"
+      },
+      "correct_answer": "D",
+      "explanation": "A đúng 66 / 80 = 82,5%. B đúng 68 / 80 = 85%, vì B chỉ sai 12 mẫu."
+    },
+    {
+      "id": "ai-on-tap-270",
+      "topic": "Học máy cơ bản",
+      "difficulty": "easy",
+      "source_pages": [
+        31
+      ],
+      "question": "Câu 270. Mô hình phân loại dự đoán đúng 57 mẫu trong 60 mẫu test. Có bao nhiêu dự đoán sai?",
+      "options": {
+        "A": "57 dự đoán",
+        "B": "5 dự đoán",
+        "C": "3 dự đoán",
+        "D": "60 dự đoán"
+      },
+      "correct_answer": "C",
+      "explanation": "Số dự đoán sai bằng tổng số mẫu trừ số dự đoán đúng: 60 − 57 = 3."
+    },
+    {
+      "id": "ai-on-tap-271",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 271. Một neuron có x₁ = 4, x₂ = 3, w₁ = 0,5, w₂ = −1 và bias b = 2. Tính z = w₁x₁ + w₂x₂ + b.",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "3",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "explanation": "z = 0,5 × 4 + (−1) × 3 + 2 = 2 − 3 + 2 = 1."
+    },
+    {
+      "id": "ai-on-tap-272",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 272. Neuron nhận x₁ = 5, x₂ = 2, có w₁ = 0,4, w₂ = 1,5, b = −2. Tính tổng có trọng số z.",
+      "options": {
+        "A": "7",
+        "B": "5",
+        "C": "1",
+        "D": "3"
+      },
+      "correct_answer": "D",
+      "explanation": "z = 0,4 × 5 + 1,5 × 2 − 2 = 2 + 3 − 2 = 3."
+    },
+    {
+      "id": "ai-on-tap-273",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 273. Neuron có ba đầu vào (1, 2, 3), trọng số tương ứng (2, −1, 0,5) và bias 1. Tính z trước activation.",
+      "options": {
+        "A": "1,5",
+        "B": "3,5",
+        "C": "4,5",
+        "D": "2,5"
+      },
+      "correct_answer": "D",
+      "explanation": "z = 2 × 1 + (−1) × 2 + 0,5 × 3 + 1 = 2,5."
+    },
+    {
+      "id": "ai-on-tap-274",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 274. Neuron có đầu vào x₁ = 2, x₂ = 6, trọng số w₁ = −1, w₂ = 0,5, b = −3. Tính output khi dùng ReLU.",
+      "options": {
+        "A": "2",
+        "B": "0",
+        "C": "−2",
+        "D": "1"
+      },
+      "correct_answer": "B",
+      "explanation": "z = (−1) × 2 + 0,5 × 6 − 3 = −2. ReLU(−2) = 0."
+    },
+    {
+      "id": "ai-on-tap-275",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 275. Neuron dùng ReLU, có x₁ = 3, x₂ = 4, w₁ = 2, w₂ = −0,5 và b = 1. Tính output.",
+      "options": {
+        "A": "5",
+        "B": "0",
+        "C": "4",
+        "D": "9"
+      },
+      "correct_answer": "A",
+      "explanation": "z = 2 × 3 + (−0,5) × 4 + 1 = 5. Vì z dương, ReLU trả 5."
+    },
+    {
+      "id": "ai-on-tap-276",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "easy",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 276. Một neuron có tổng trước activation z = −0,8. Tính output khi sử dụng ReLU.",
+      "options": {
+        "A": "−0,8",
+        "B": "0,8",
+        "C": "0",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanation": "ReLU lấy max(0, z), nên giá trị âm −0,8 cho đầu ra 0."
+    },
+    {
+      "id": "ai-on-tap-277",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 277. Neuron có x₁ = 2, x₂ = 4, w₁ = 1,5, w₂ = 0,5. Biết z = 8. Tính bias b.",
+      "options": {
+        "A": "8",
+        "B": "3",
+        "C": "5",
+        "D": "13"
+      },
+      "correct_answer": "B",
+      "explanation": "Phần tổng có trọng số là 1,5 × 2 + 0,5 × 4 = 5. Để z = 8, cần b = 8 − 5 = 3."
+    },
+    {
+      "id": "ai-on-tap-278",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "hard",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 278. Neuron có x₁ = 2, x₂ = 1, w₂ = 3, b = 1 và z = 12. Tính trọng số w₁.",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "6",
+        "D": "5"
+      },
+      "correct_answer": "A",
+      "explanation": "Thế số được 12 = 2w₁ + 3 × 1 + 1. Do đó 2w₁ = 8 và w₁ = 4."
+    },
+    {
+      "id": "ai-on-tap-279",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 279. Neuron dùng ReLU có x₁ = 1, x₂ = 2, w₁ = 2, w₂ = −1 và bias 0. Tính output.",
+      "options": {
+        "A": "2",
+        "B": "−2",
+        "C": "4",
+        "D": "0"
+      },
+      "correct_answer": "D",
+      "explanation": "z = 2 × 1 + (−1) × 2 + 0 = 0. ReLU(0) = 0."
+    },
+    {
+      "id": "ai-on-tap-280",
+      "topic": "Mạng nơ-ron",
+      "difficulty": "medium",
+      "source_pages": [
+        32
+      ],
+      "question": "Câu 280. Hai neuron P và Q dùng ReLU, cùng nhận đầu vào x = 3. P có w = 2, b = −1; Q có w = 1, b = 2. Neuron nào có output lớn hơn, hay hai output bằng nhau?",
+      "options": {
+        "A": "Hai output bằng nhau",
+        "B": "Q có output lớn hơn",
+        "C": "Không đủ dữ kiện",
+        "D": "P có output lớn hơn"
+      },
+      "correct_answer": "A",
+      "explanation": "P cho ReLU(2 × 3 − 1) = 5. Q cho ReLU(1 × 3 + 2) = 5."
+    },
+    {
+      "id": "ai-on-tap-281",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 281. Ba vùng A, B, C kề nhau từng đôi, miền màu là {Đỏ, Xanh, Vàng}. Nếu A = Đỏ, B = Xanh, hãy xác định màu của C để không có vùng kề nhau cùng màu.",
+      "options": {
+        "A": "Đỏ",
+        "B": "Xanh",
+        "C": "Không còn màu hợp lệ",
+        "D": "Vàng"
+      },
+      "correct_answer": "D",
+      "explanation": "C kề cả A lẫn B nên không dùng đỏ hay xanh. Miền màu còn vàng."
+    },
+    {
+      "id": "ai-on-tap-282",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 282. Ba biến X, Y, Z có cùng domain {1, 2, 3}, với X ≠ Y và Y ≠ Z. Biết X = 1, Z = 2. Domain còn lại của Y gồm những giá trị nào?",
+      "options": {
+        "A": "{3}",
+        "B": "{1, 2}",
+        "C": "{1, 3}",
+        "D": "{2, 3}"
+      },
+      "correct_answer": "A",
+      "explanation": "X = 1 loại 1 khỏi miền Y, còn Z = 2 loại 2. Chỉ còn {3}."
+    },
+    {
+      "id": "ai-on-tap-283",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 283. Hai môn M và N không được thi cùng ca; N chỉ có thể thi ca 2. Nếu M có domain {1, 2, 3}, hãy ghi domain còn lại của M.",
+      "options": {
+        "A": "{2, 3}",
+        "B": "{1, 3}",
+        "C": "{1, 2}",
+        "D": "{2}"
+      },
+      "correct_answer": "B",
+      "explanation": "N phải thi ca 2, nên M bỏ ca 2 và còn hai ca 1, 3."
+    },
+    {
+      "id": "ai-on-tap-284",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 284. CSP có A, B, C với domain {1, 2}, ràng buộc A ≠ B và B ≠ C. Nếu A = 2, hãy ghi bộ giá trị (A, B, C) thỏa mãn.",
+      "options": {
+        "A": "(2, 2, 2)",
+        "B": "(2, 1, 1)",
+        "C": "(2, 2, 1)",
+        "D": "(2, 1, 2)"
+      },
+      "correct_answer": "D",
+      "explanation": "A = 2 buộc B = 1. B = 1 lại buộc C = 2. Không có ràng buộc A ≠ C."
+    },
+    {
+      "id": "ai-on-tap-285",
+      "topic": "CSP",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 285. Ba biến P, Q, R có domain {1, 2, 3}, ràng buộc P ≠ Q, Q ≠ R và P ≠ R. Phép gán (P, Q, R) = (1, 1, 3) vi phạm bao nhiêu ràng buộc?",
+      "options": {
+        "A": "3 ràng buộc",
+        "B": "0 ràng buộc",
+        "C": "2 ràng buộc",
+        "D": "1 ràng buộc"
+      },
+      "correct_answer": "D",
+      "explanation": "P = Q = 1 vi phạm P ≠ Q. R = 3 khác cả P và Q nên hai ràng buộc kia đều thỏa."
+    },
+    {
+      "id": "ai-on-tap-286",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "easy",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 286. Cho P đúng, Q sai. Xác định giá trị chân lý của P → Q.",
+      "options": {
+        "A": "Sai, vì cả hai vế cùng sai",
+        "B": "Đúng, vì tiền đề đúng",
+        "C": "Sai, vì tiền đề đúng và hậu đề sai",
+        "D": "Đúng, vì kéo theo tương đương phép tuyển P ∨ Q"
+      },
+      "correct_answer": "C",
+      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai ở trường hợp tiền đề đúng và hậu đề sai, đúng như phép gán này."
+    },
+    {
+      "id": "ai-on-tap-287",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 287. Cho P sai, Q sai. Xác định giá trị chân lý của ¬P ∨ Q.",
+      "options": {
+        "A": "Đúng, vì ¬P đúng",
+        "B": "Đúng, vì Q đúng",
+        "C": "Sai, vì phép tuyển đòi cả hai vế đúng",
+        "D": "Sai, vì cả P và Q đều sai"
+      },
+      "correct_answer": "A",
+      "explanation": "P sai nên ¬P đúng. Phép tuyển của đúng với sai cho đúng."
+    },
+    {
+      "id": "ai-on-tap-288",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 288. Cho P đúng, Q sai, R đúng. Xác định giá trị chân lý của (P ∨ Q) ∧ R.",
+      "options": {
+        "A": "Sai, vì Q sai",
+        "B": "Sai, vì P ∨ Q sai",
+        "C": "Đúng, vì P và Q đều đúng",
+        "D": "Đúng, vì P ∨ Q đúng và R đúng"
+      },
+      "correct_answer": "D",
+      "explanation": "P đúng nên P ∨ Q đúng. Hội với R đúng cho kết quả đúng."
+    },
+    {
+      "id": "ai-on-tap-289",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 289. Cho P sai, Q đúng. Xác định giá trị chân lý của ¬(P ∨ Q).",
+      "options": {
+        "A": "Sai, vì P ∨ Q đúng",
+        "B": "Sai, vì P và Q đều đúng",
+        "C": "Đúng, vì P ∨ Q sai",
+        "D": "Đúng, vì P sai"
+      },
+      "correct_answer": "A",
+      "explanation": "Q đúng nên P ∨ Q đúng. Lấy phủ định thu được sai."
+    },
+    {
+      "id": "ai-on-tap-290",
+      "topic": "Biểu diễn tri thức và logic",
+      "difficulty": "medium",
+      "source_pages": [
+        33
+      ],
+      "question": "Câu 290. Cho P đúng, Q sai, R sai. Xác định giá trị chân lý của (P → Q) ∨ R.",
+      "options": {
+        "A": "Sai, vì P → Q đúng và R sai",
+        "B": "Sai, vì P → Q sai và R sai",
+        "C": "Đúng, vì P đúng",
+        "D": "Đúng, vì Q sai làm P → Q đúng"
+      },
+      "correct_answer": "B",
+      "explanation": "P đúng và Q sai nên P → Q sai. Tuyển với R sai cho kết quả sai."
+    },
+    {
+      "id": "ai-on-tap-291",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 291. Cho P(H) = 0,2, P(E | H) = 0,6 và P(E) = 0,3. Tính P(H | E).",
+      "options": {
+        "A": "0,60",
+        "B": "0,30",
+        "C": "0,40",
+        "D": "0,12"
+      },
+      "correct_answer": "C",
+      "explanation": "Theo Bayes, P(H∣E) = 0,2 × 0,6 / 0,3 = 0,40."
+    },
+    {
+      "id": "ai-on-tap-292",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 292. Cho P(A) = 0,4, P(B | A) = 0,5 và P(B) = 0,25. Tính P(A | B).",
+      "options": {
+        "A": "0,50",
+        "B": "0,80",
+        "C": "0,20",
+        "D": "0,625"
+      },
+      "correct_answer": "B",
+      "explanation": "Theo Bayes, P(A∣B) = 0,4 × 0,5 / 0,25 = 0,80."
+    },
+    {
+      "id": "ai-on-tap-293",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 293. Một máy có xác suất lỗi P(L) = 0,1. Xác suất phát cảnh báo E khi máy lỗi là 0,8 và khi máy không lỗi là 0,2. Tính P(E).",
+      "options": {
+        "A": "0,08",
+        "B": "0,50",
+        "C": "0,26",
+        "D": "0,18"
+      },
+      "correct_answer": "C",
+      "explanation": "Theo xác suất toàn phần, P(E) = 0,8 × 0,1 + 0,2 × 0,9 = 0,08 + 0,18 = 0,26."
+    },
+    {
+      "id": "ai-on-tap-294",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "hard",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 294. Cho P(H) = 0,25, P(E | H) = 0,8, P(E | ¬H) = 0,4. Tính P(H | E) theo phần trăm.",
+      "options": {
+        "A": "80%",
+        "B": "50%",
+        "C": "20%",
+        "D": "40%"
+      },
+      "correct_answer": "D",
+      "explanation": "P(E) = 0,8 × 0,25 + 0,4 × 0,75 = 0,50. Theo Bayes, P(H∣E) = 0,20 / 0,50 = 40%."
+    },
+    {
+      "id": "ai-on-tap-295",
+      "topic": "Xác suất và Bayes",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 295. Một hệ thống lọc email có P(S) = 0,2 (S là spam), P(K | S) = 0,9 và P(K | ¬S) = 0,15 (K là có từ khóa). Tính P(K).",
+      "options": {
+        "A": "0,21",
+        "B": "0,30",
+        "C": "0,12",
+        "D": "0,18"
+      },
+      "correct_answer": "B",
+      "explanation": "Theo xác suất toàn phần, P(K) = 0,9 × 0,2 + 0,15 × 0,8 = 0,18 + 0,12 = 0,30."
+    },
+    {
+      "id": "ai-on-tap-296",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 296. Mẫu cần phân loại có ba hàng xóm gần nhất mang nhãn lần lượt A, B, A. Với k = 3, bỏ phiếu đa số, nhãn dự đoán là gì?",
+      "options": {
+        "A": "B",
+        "B": "A và B hòa phiếu",
+        "C": "A",
+        "D": "Thiếu dữ kiện để bỏ phiếu"
+      },
+      "correct_answer": "C",
+      "explanation": "A có 2 phiếu và B có 1 phiếu trong ba hàng xóm. Nhãn dự đoán là A."
+    },
+    {
+      "id": "ai-on-tap-297",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 297. Năm mẫu có khoảng cách tới mẫu mới và nhãn: A (1; Đạt), B (2; Không đạt), C (3; Không đạt), D (4; Đạt), E (5; Đạt). Với k = 3 và bỏ phiếu đa số, hãy xác định nhãn dự đoán.",
+      "options": {
+        "A": "Không đạt",
+        "B": "Đạt",
+        "C": "Hai nhãn hòa phiếu",
+        "D": "Thiếu dữ kiện để bỏ phiếu"
+      },
+      "correct_answer": "A",
+      "explanation": "Chỉ xét A, B, C, với khoảng cách 1, 2, 3. Hai trong ba mẫu mang nhãn Không đạt."
+    },
+    {
+      "id": "ai-on-tap-298",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 298. Hai điểm X = (2, 3) và Y = (5, 7). Tính khoảng cách Euclid giữa X và Y.",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "25",
+        "D": "1"
+      },
+      "correct_answer": "A",
+      "explanation": "Khoảng cách Euclid là √((5 − 2)² + (7 − 3)²) = √(9 + 16) = 5."
+    },
+    {
+      "id": "ai-on-tap-299",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 299. Mẫu mới có tọa độ (4, 2). Hai mẫu đã biết là A = (4, 5), nhãn Đỏ và B = (5, 2), nhãn Xanh. Với k = 1 và khoảng cách Euclid, nhãn dự đoán là gì?",
+      "options": {
+        "A": "Hai nhãn hòa phiếu",
+        "B": "Xanh",
+        "C": "Đỏ",
+        "D": "Thiếu dữ kiện để xác định nhãn"
+      },
+      "correct_answer": "B",
+      "explanation": "Mẫu mới cách A 3 đơn vị và cách B 1 đơn vị. Với k = 1, lấy nhãn Xanh của B."
+    },
+    {
+      "id": "ai-on-tap-300",
+      "topic": "Học máy cơ bản",
+      "difficulty": "medium",
+      "source_pages": [
+        34
+      ],
+      "question": "Câu 300. Với k = 5, năm hàng xóm gần nhất có nhãn lần lượt X, Y, X, Y, Y. Hãy xác định nhãn dự đoán theo bỏ phiếu đa số.",
+      "options": {
+        "A": "Y",
+        "B": "Thiếu dữ kiện để bỏ phiếu",
+        "C": "X và Y hòa phiếu",
+        "D": "X"
+      },
+      "correct_answer": "A",
+      "explanation": "Y có 3 phiếu và X có 2 phiếu trong năm hàng xóm. Nhãn đa số là Y."
+    }
+  ]
+}
