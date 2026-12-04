@@ -569,15 +569,45 @@ option-group {
 .math-block {
   display: block;
   margin: 10px 0;
+  max-width: 100%;
   overflow-x: auto;
 }
 
 .math-block .katex-display {
-  margin: 0;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.explanation .math-block,
+.review-item .math-block {
+  padding: 0.65em 0.5em;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elev);
+}
+
+.review-line > span {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.review-explanation {
+  margin-top: 6px;
+  font-size: 0.96rem;
 }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 600px) {
+  .question-card,
+  .card:has(.review-item) {
+    padding: 14px;
+  }
+
+  .explanation,
+  .review-item {
+    padding: 12px;
+  }
+
   .app {
     padding: 20px 14px 48px;
   }

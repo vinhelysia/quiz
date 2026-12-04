@@ -57,16 +57,15 @@ function pushInlineSegments(out: Segment[], chunk: string): void {
   }
 }
 
-function renderMath(tex: string, displayMode: boolean): string {
+function renderMath(tex: string, displayMode: boolean): string | null {
   try {
     return katex.renderToString(tex, {
       throwOnError: false,
       displayMode,
-      output: 'html',
+      output: 'htmlAndMathml',
     });
   } catch {
-    // throwOnError:false makes this practically unreachable, but never crash.
-    return tex;
+    return null;
   }
 }
 
@@ -91,6 +90,9 @@ function MathText({ children }: MathTextProps) {
           return <span key={i}>{seg.value}</span>;
         }
         const html = renderMath(seg.value, seg.type === 'block');
+        if (html === null) {
+          return <span key={i}>{seg.value}</span>;
+        }
         if (seg.type === 'block') {
           return (
             <span

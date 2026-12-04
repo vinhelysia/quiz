@@ -18,7 +18,7 @@
       "source_pages": [
         1
       ],
-      "question": "Câu 1. Số nhị phân 1011₂ tương ứng với số thập phân nào?",
+      "question": "Câu 1. Số nhị phân $\\mathtt{1011}_2$ tương ứng với số thập phân nào?",
       "options": {
         "A": "10",
         "B": "14",
@@ -26,7 +26,7 @@
         "D": "11"
       },
       "correct_answer": "D",
-      "explanation": "1011₂ = 8 + 2 + 1 = 11₁₀."
+      "explanation": "Đọc từ trái sang phải, mỗi cột có trọng số gấp đôi cột bên phải. $$\\begin{array}{c|cccc}\\text{Bit}&1&0&1&1\\\\ 2^i&8&4&2&1\\end{array}$$ Cộng các trọng số tại bit 1 được $8+2+1=11$."
     },
     {
       "id": "ktmt-002",
@@ -43,7 +43,7 @@
         "D": "Chương trình chỉ được cấp vào bằng dây nối cứng"
       },
       "correct_answer": "C",
-      "explanation": "IAS hiện thực nguyên lý chương trình lưu trữ. Lệnh được lưu trong bộ nhớ để CPU đọc và thực hiện."
+      "explanation": "Trong máy IAS, bộ nhớ giữ cả lệnh lẫn dữ liệu. Mỗi lần nạp lệnh, CPU đọc lệnh đã lưu rồi giải mã và thực hiện. $$\\boxed{\\mathrm{Mem}}\\xrightarrow{\\mathrm{fetch}}\\boxed{\\mathrm{CPU}}$$"
     },
     {
       "id": "ktmt-003",
@@ -60,7 +60,7 @@
         "D": "Tám bit 1"
       },
       "correct_answer": "D",
-      "explanation": "Mở rộng dấu bằng cách sao chép bit cao nhất. Số âm có bit dấu 1 nên thêm tám bit 1."
+      "explanation": "Giữ nguyên tám bit ban đầu và lặp lại bit dấu ở bên trái. Với $-5$, bit dấu là 1. $$\\underbrace{\\mathtt{11111111}}_{\\text{8 bit thêm}}\\ \\underbrace{\\mathtt{11111011}}_{\\text{8 bit gốc}}$$ Mẫu bit dài hơn vẫn biểu diễn $-5$."
     },
     {
       "id": "ktmt-004",
@@ -111,7 +111,7 @@
         "D": "2"
       },
       "correct_answer": "A",
-      "explanation": "Một chữ số hexa có 16 giá trị, tương ứng 2⁴ tổ hợp của 4 bit."
+      "explanation": "Một chữ số hexa nhận 16 giá trị. Bốn bit tạo đủ $2^4=16$ tổ hợp, từ $\\mathtt{0000}$ đến $\\mathtt{1111}$."
     },
     {
       "id": "ktmt-007",
@@ -154,15 +154,15 @@
       "source_pages": [
         2
       ],
-      "question": "Câu 9. Công thức xác định giá trị lớn nhất của số nguyên không dấu n bit là gì?",
+      "question": "Câu 9. Công thức xác định giá trị lớn nhất của số nguyên không dấu $n$ bit là gì?",
       "options": {
-        "A": "n^2 − 1",
-        "B": "2^(n−1) − 1",
-        "C": "2^n",
-        "D": "2^n − 1"
+        "A": "$n^2-1$",
+        "B": "$2^{n-1}-1$",
+        "C": "$2^n$",
+        "D": "$2^n-1$"
       },
       "correct_answer": "D",
-      "explanation": "Giá trị lớn nhất có n bit đều bằng 1, bằng 1 + 2 + … + 2^(n−1) = 2^n − 1."
+      "explanation": "Giá trị lớn nhất đạt được khi cả $n$ bit đều bằng 1. $$2^{n-1}+\\cdots+2^1+2^0=2^n-1$$ Chẳng hạn với 8 bit, giá trị lớn nhất là $255$."
     },
     {
       "id": "ktmt-010",
@@ -179,7 +179,7 @@
         "D": "Dùng hai bus riêng cho dữ liệu số nguyên và dữ liệu dấu chấm động."
       },
       "correct_answer": "B",
-      "explanation": "Harvard tách bộ nhớ và đường truy cập lệnh với dữ liệu, cho phép truy cập độc lập."
+      "explanation": "Kiến trúc Harvard có bộ nhớ lệnh (IMEM) và bộ nhớ dữ liệu (DMEM), mỗi bộ có đường truy cập riêng. CPU có thể nạp lệnh đồng thời với một lần truy cập dữ liệu. $$\\begin{aligned}\\mathrm{IMEM}&\\longrightarrow\\mathrm{CPU}\\\\ \\mathrm{DMEM}&\\longleftrightarrow\\mathrm{CPU}\\end{aligned}$$"
     },
     {
       "id": "ktmt-011",
@@ -188,7 +188,7 @@
       "source_pages": [
         2
       ],
-      "question": "Câu 11. Số thập lục phân 2F₁₆ tương ứng với số thập phân nào?",
+      "question": "Câu 11. Số thập lục phân $\\mathtt{2F}_{16}$ tương ứng với số thập phân nào?",
       "options": {
         "A": "43",
         "B": "49",
@@ -196,7 +196,7 @@
         "D": "57"
       },
       "correct_answer": "C",
-      "explanation": "F có giá trị 15, nên 2F₁₆ = 2 × 16 + 15 = 47₁₀."
+      "explanation": "Trong hệ 16, chữ F có giá trị 15. $$\\mathtt{2F}_{16}=2\\times16^1+15\\times16^0=47_{10}$$"
     },
     {
       "id": "ktmt-012",
@@ -205,7 +205,7 @@
       "source_pages": [
         2
       ],
-      "question": "Câu 12. Một số IEEE 754 32 bit chuẩn hóa có S = 0, e = 129, m = 0100...0. Giá trị thập phân là bao nhiêu?",
+      "question": "Câu 12. Một số IEEE 754 32 bit chuẩn hóa có $S=0$, $e=129$, $m=\\mathtt{0100}\\ldots 0$. Giá trị thập phân là bao nhiêu?",
       "options": {
         "A": "2,5",
         "B": "10",
@@ -213,7 +213,7 @@
         "D": "5"
       },
       "correct_answer": "D",
-      "explanation": "Mũ thật là 129 − 127 = 2. Định trị là 1.01₂ = 1,25, nên giá trị là 1,25 × 2² = 5."
+      "explanation": "Số chuẩn hóa có bit 1 ẩn trước phần lẻ. Bit dấu $S=0$ cho biết số dương. $$\\begin{aligned}E&=129-127=2\\\\ M&=(1.010\\ldots)_2=1+\\tfrac14\\\\ X&=M\\times 2^E=1{,}25\\times4=\\boxed{5}\\end{aligned}$$"
     },
     {
       "id": "ktmt-013",
@@ -247,7 +247,7 @@
         "D": "32"
       },
       "correct_answer": "C",
-      "explanation": "Mỗi bit có hai trạng thái, nên 6 bit tạo ra 2⁶ = 64 tổ hợp."
+      "explanation": "Mỗi bit có hai trạng thái độc lập. Sáu vị trí cho $2^6=64$ tổ hợp, từ $\\mathtt{000000}$ đến $\\mathtt{111111}$."
     },
     {
       "id": "ktmt-015",
@@ -281,7 +281,7 @@
         "D": "Cộng 1"
       },
       "correct_answer": "D",
-      "explanation": "Để biểu diễn số âm, đảo các bit của trị tuyệt đối để có mã bù một, rồi cộng 1 để được mã bù hai."
+      "explanation": "Để mã hóa $-5$ bằng 8 bit, bắt đầu với mẫu bit của $+5$, đảo từng bit rồi cộng 1. $$\\begin{array}{r l}\\mathtt{00000101}&(+5)\\\\ \\mathtt{11111010}&\\text{bù 1}\\\\ \\mathtt{11111011}&\\text{bù hai}\\end{array}$$ Từ hàng thứ hai sang hàng cuối chỉ cần cộng 1."
     },
     {
       "id": "ktmt-017",
@@ -298,7 +298,7 @@
         "D": "11"
       },
       "correct_answer": "A",
-      "explanation": "Binary32 gồm 1 bit dấu, 8 bit số mũ và 23 bit phần lẻ."
+      "explanation": "Trong binary32, ba trường từ trái sang phải chiếm tổng cộng 32 bit. $$\\boxed{\\underbrace{S}_{1}\\mid\\underbrace{e}_{8}\\mid\\underbrace{f}_{23}}$$ Trường phần lẻ $f$ chiếm 23 bit. Bit 1 ẩn của số chuẩn hóa không nằm trong trường này."
     },
     {
       "id": "ktmt-018",
@@ -315,7 +315,7 @@
         "D": "Luôn ở địa chỉ 0"
       },
       "correct_answer": "A",
-      "explanation": "Little-endian đặt byte có trọng số thấp nhất ở địa chỉ nhỏ nhất của từ."
+      "explanation": "Little-endian đặt byte có trọng số thấp ở địa chỉ nhỏ. Ví dụ với từ $\\mathtt{1234H}$ bắt đầu tại $a$. $$\\begin{array}{c|cc}\\mathrm{Addr}&a&a+1\\\\ \\hline \\text{Byte}&\\mathtt{34H}&\\mathtt{12H}\\end{array}$$"
     },
     {
       "id": "ktmt-019",
@@ -324,7 +324,7 @@
       "source_pages": [
         3
       ],
-      "question": "Câu 19. Trong biểu thức dấu chấm động X = M × R^E, E biểu thị gì?",
+      "question": "Câu 19. Trong biểu thức dấu chấm động $X=M\\times R^E$, E biểu thị gì?",
       "options": {
         "A": "Phần mũ",
         "B": "Phần định trị",
@@ -332,7 +332,7 @@
         "D": "Cơ số"
       },
       "correct_answer": "A",
-      "explanation": "E là số mũ của cơ số R. M là phần định trị."
+      "explanation": "Trong $X=M\\times R^E$, $E$ là số mũ, cho biết phải nhân định trị $M$ với lũy thừa nào của cơ số $R$. Ví dụ $1{,}25\\times2^2=5$ có $E=2$."
     },
     {
       "id": "ktmt-020",
@@ -349,7 +349,7 @@
         "D": "Luôn ở địa chỉ bằng 0"
       },
       "correct_answer": "C",
-      "explanation": "Big-endian đặt byte có trọng số cao nhất ở địa chỉ nhỏ nhất của từ."
+      "explanation": "Big-endian đặt byte có trọng số cao ở địa chỉ nhỏ. Ví dụ với từ $\\mathtt{1234H}$ bắt đầu tại $a$. $$\\begin{array}{c|cc}\\mathrm{Addr}&a&a+1\\\\ \\hline \\text{Byte}&\\mathtt{12H}&\\mathtt{34H}\\end{array}$$"
     },
     {
       "id": "ktmt-021",
@@ -400,7 +400,7 @@
         "D": "Thương âm, dư âm"
       },
       "correct_answer": "D",
-      "explanation": "Chia hướng về 0 cho thương âm và dư cùng dấu với số bị chia. Chẳng hạn −7 = (−2) × 3 + (−1)."
+      "explanation": "Lấy ví dụ chia $-7$ cho $3$ và làm tròn thương về 0. $$-7=\\underbrace{(-2)}_{\\text{thương}}\\times3+\\underbrace{(-1)}_{\\text{dư}}$$ Thương âm và phần dư khác 0 cùng dấu với số bị chia."
     },
     {
       "id": "ktmt-024",
@@ -417,7 +417,7 @@
         "D": "Gián tiếp"
       },
       "correct_answer": "D",
-      "explanation": "Tần số cho biết số chu kỳ mỗi giây. Tốc độ chạy còn phụ thuộc số lệnh và số chu kỳ mỗi lệnh."
+      "explanation": "Tần số $f$ cho biết số chu kỳ mỗi giây. Để tính thời gian chạy còn phải biết số lệnh $N$ và số chu kỳ trung bình mỗi lệnh (CPI). $$T_{\\mathrm{CPU}}=\\frac{N\\times\\mathrm{CPI}}{f}$$ Vì vậy tần số chỉ phản ánh gián tiếp tốc độ xử lý."
     },
     {
       "id": "ktmt-025",
@@ -434,7 +434,7 @@
         "D": "Bộ vi xử lý chỉ gồm CPU và không tích hợp chức năng ngoại vi"
       },
       "correct_answer": "A",
-      "explanation": "Vi điều khiển tích hợp CPU, bộ nhớ và các ngoại vi trên một chip cho nhiệm vụ điều khiển."
+      "explanation": "Vi điều khiển tích hợp các khối cần cho một nhiệm vụ điều khiển trên cùng một chip. $$\\underbrace{\\mathrm{CPU}+\\mathrm{Mem}+\\mathrm{I/O}}_{1\\ \\text{chip}}$$"
     },
     {
       "id": "ktmt-026",
@@ -460,7 +460,7 @@
       "source_pages": [
         4
       ],
-      "question": "Câu 27. Trong cộng số nguyên không dấu n bit, Cout = 1 báo hiệu điều gì?",
+      "question": "Câu 27. Trong cộng số nguyên không dấu n bit, $C_{\\mathrm{out}}=1$ báo hiệu điều gì?",
       "options": {
         "A": "Có nhớ ra ngoài bit cao nhất",
         "B": "Kết quả luôn đúng trong n bit",
@@ -468,7 +468,7 @@
         "D": "Tổng bằng 0 về mặt toán học"
       },
       "correct_answer": "A",
-      "explanation": "Cout = 1 nghĩa là có bit nhớ vượt khỏi bit cao nhất, nên tổng không dấu cần hơn n bit."
+      "explanation": "Ví dụ với hai số không dấu 4 bit, $15+1=16$. $$\\mathtt{1111}+\\mathtt{0001}=\\underbrace{1}_{C_{\\mathrm{out}}}\\ \\underbrace{\\mathtt{0000}}_{4\\ \\text{bit}}$$ $C_{\\mathrm{out}}=1$ báo có nhớ ra ngoài bit cao nhất."
     },
     {
       "id": "ktmt-028",
@@ -479,13 +479,13 @@
       ],
       "question": "Câu 28. Biểu diễn chính xác 0,375 ở hệ nhị phân là gì?",
       "options": {
-        "A": "0.101₂",
-        "B": "0.111₂",
-        "C": "0.011₂",
-        "D": "0.110₂"
+        "A": "$\\mathtt{0.101}_2$",
+        "B": "$\\mathtt{0.111}_2$",
+        "C": "$\\mathtt{0.011}_2$",
+        "D": "$\\mathtt{0.110}_2$"
       },
       "correct_answer": "C",
-      "explanation": "0.011₂ = 0 × 1/2 + 1/4 + 1/8 = 0,375."
+      "explanation": "Ba vị trí đầu sau dấu chấm có trọng số lần lượt là $1/2$, $1/4$ và $1/8$. $$(0.011)_2=\\tfrac14+\\tfrac18=0{,}375$$"
     },
     {
       "id": "ktmt-029",
@@ -496,13 +496,13 @@
       ],
       "question": "Câu 29. Dải biểu diễn số nguyên có dấu bù hai 8 bit là gì?",
       "options": {
-        "A": "−255 đến 255",
-        "B": "−127 đến 128",
-        "C": "0 đến 255",
-        "D": "−128 đến 127"
+        "A": "$-255$ đến $255$",
+        "B": "$-127$ đến $128$",
+        "C": "$0$ đến $255$",
+        "D": "$-128$ đến $127$"
       },
       "correct_answer": "D",
-      "explanation": "Bù hai n bit có miền từ −2^(n−1) đến 2^(n−1) − 1. Với n = 8, miền là −128 đến 127."
+      "explanation": "Trong bù hai 8 bit, bit cao nhất có trọng số $-2^7$. $$\\begin{aligned}\\mathtt{10000000}_2&=-2^7=-128\\\\ \\mathtt{01111111}_2&=2^7-1=127\\end{aligned}$$ Đây là hai đầu mút của miền biểu diễn."
     },
     {
       "id": "ktmt-030",
@@ -530,13 +530,13 @@
       ],
       "question": "Câu 31. Biểu diễn −23 bằng mã bù hai 8 bit là gì?",
       "options": {
-        "A": "10010111",
-        "B": "00010111",
-        "C": "11101001",
-        "D": "11101000"
+        "A": "$\\mathtt{10010111}$",
+        "B": "$\\mathtt{00010111}$",
+        "C": "$\\mathtt{11101001}$",
+        "D": "$\\mathtt{11101000}$"
       },
       "correct_answer": "C",
-      "explanation": "23 = 00010111₂. Đảo bit thành 11101000₂, rồi cộng 1 được 11101001₂."
+      "explanation": "Bắt đầu từ 23, đảo đủ tám bit bằng NOT rồi cộng 1. $$\\begin{array}{r|l}23_{10}&\\mathtt{00010111}\\\\ \\mathrm{NOT}&\\mathtt{11101000}\\\\ +1&\\boxed{\\mathtt{11101001}}\\end{array}$$ Kiểm tra bằng trọng số bit dấu được $-128+64+32+8+1=-23$."
     },
     {
       "id": "ktmt-032",
@@ -553,7 +553,7 @@
         "D": "Xử lý theo từng bản ghi tuần tự"
       },
       "correct_answer": "C",
-      "explanation": "CRAY-1 nổi bật với các thanh ghi và lệnh vector, xử lý nhiều phần tử dữ liệu trong một lệnh."
+      "explanation": "CRAY-1 có lệnh vector. Với phép cộng hai vector, một lệnh tính trên từng cặp phần tử tương ứng. $$c_i=a_i+b_i$$"
     },
     {
       "id": "ktmt-033",
@@ -579,15 +579,15 @@
       "source_pages": [
         4
       ],
-      "question": "Câu 34. Số thập phân 25₁₀ được biểu diễn dưới dạng nhị phân là:",
+      "question": "Câu 34. Số thập phân $25_{10}$ được biểu diễn dưới dạng nhị phân là:",
       "options": {
-        "A": "10011₂",
-        "B": "11011₂",
-        "C": "11001₂",
-        "D": "10001₂"
+        "A": "$\\mathtt{10011}_2$",
+        "B": "$\\mathtt{11011}_2$",
+        "C": "$\\mathtt{11001}_2$",
+        "D": "$\\mathtt{10001}_2$"
       },
       "correct_answer": "C",
-      "explanation": "25 = 16 + 8 + 1 = 11001₂."
+      "explanation": "Tách 25 thành các lũy thừa của 2. $$\\begin{array}{c|ccccc}2^i&16&8&4&2&1\\\\ \\text{Bit}&1&1&0&0&1\\end{array}$$ Vì $25=16+8+1$, dãy bit là $\\mathtt{11001}_2$."
     },
     {
       "id": "ktmt-035",
@@ -630,15 +630,15 @@
       "source_pages": [
         5
       ],
-      "question": "Câu 37. Thực hiện phép cộng hai số nhị phân 1010₂ + 0011₂. Kết quả là:",
+      "question": "Câu 37. Thực hiện phép cộng hai số nhị phân $\\mathtt{1010}_2+\\mathtt{0011}_2$. Kết quả là:",
       "options": {
-        "A": "1111₂",
-        "B": "1000₂",
-        "C": "1001₂",
-        "D": "1101₂"
+        "A": "$\\mathtt{1111}_2$",
+        "B": "$\\mathtt{1000}_2$",
+        "C": "$\\mathtt{1001}_2$",
+        "D": "$\\mathtt{1101}_2$"
       },
       "correct_answer": "D",
-      "explanation": "1010₂ = 10 và 0011₂ = 3. Tổng 13 viết là 1101₂."
+      "explanation": "Cộng từng cột từ phải sang trái. Ở cột $2^1$, $1+1=10_2$ nên ghi 0 và nhớ 1 sang cột kế. $$\\begin{array}{rrrrr}&1&0&1&0\\\\ +&0&0&1&1\\\\ \\hline &1&1&0&1\\end{array}$$"
     },
     {
       "id": "ktmt-038",
@@ -672,7 +672,7 @@
         "D": "8"
       },
       "correct_answer": "A",
-      "explanation": "Một chữ số BCD chiếm 4 bit. Một byte 8 bit chứa hai chữ số."
+      "explanation": "Mỗi chữ số BCD cần 4 bit, nên một byte chứa hai chữ số. Với số 47, mỗi nửa byte giữ một chữ số. $$\\underbrace{\\mathtt{0100}}_{4}\\ \\underbrace{\\mathtt{0111}}_{7}$$"
     },
     {
       "id": "ktmt-040",
@@ -689,7 +689,7 @@
         "D": "Giảm số giá trị có thể biểu diễn bằng n bit"
       },
       "correct_answer": "C",
-      "explanation": "Mỗi chữ số hexa thay cho một nhóm bốn bit, giúp viết gọn cùng một giá trị nhị phân."
+      "explanation": "Chia dãy nhị phân thành từng nhóm bốn bit từ phải sang trái. Mỗi nhóm viết được bằng một chữ số hexa. $$\\underbrace{\\mathtt{1011}}_{\\mathtt B}\\ \\underbrace{\\mathtt{0100}}_{4}=\\mathtt{B4}_{16}$$"
     },
     {
       "id": "ktmt-041",
@@ -723,7 +723,7 @@
         "D": "34"
       },
       "correct_answer": "D",
-      "explanation": "53 − 19 = 34. Kết quả nằm trong miền không dấu 8 bit."
+      "explanation": "Viết theo 8 bit, thực hiện phép trừ rồi đổi về thập phân. $$\\begin{array}{r r}&\\mathtt{00110101}\\\\ -&\\mathtt{00010011}\\\\ \\hline &\\mathtt{00100010}\\end{array}$$ Kết quả là $32+2=34$."
     },
     {
       "id": "ktmt-043",
@@ -740,7 +740,7 @@
         "D": "16"
       },
       "correct_answer": "C",
-      "explanation": "Nhân phần lẻ với 2, ghi lại phần nguyên 0 hoặc 1, rồi lặp với phần lẻ còn lại."
+      "explanation": "Nhân phần lẻ với 2 và ghi lại phần nguyên sau mỗi bước. Với $0{,}375$, sau ba lần nhân ta thu được ba bit theo đúng thứ tự. $$\\begin{array}{c|c}\\text{Tích}&\\text{Bit}\\\\ \\hline 0{,}375\\times2=0{,}75&0\\\\ 0{,}75\\times2=1{,}5&1\\\\ 0{,}5\\times2=1&1\\end{array}$$"
     },
     {
       "id": "ktmt-044",
@@ -774,7 +774,7 @@
         "D": "Số lần dịch bit cần để chuẩn hóa số."
       },
       "correct_answer": "C",
-      "explanation": "Bit cao nhất bằng 1 đối với số âm, bằng 0 đối với số 0 hoặc số dương."
+      "explanation": "Trong bù hai 8 bit, trọng số của bit trái nhất là $-128$. $$\\mathtt{11111111}\\quad\\mapsto\\quad -128+127=-1$$ Khi bit dấu bằng 0, tổng các trọng số còn lại luôn không âm."
     },
     {
       "id": "ktmt-046",
@@ -808,7 +808,7 @@
         "D": "Cộng thêm 1 mà không đảo bit"
       },
       "correct_answer": "B",
-      "explanation": "Bù một được tạo bằng cách đổi mỗi bit 0 thành 1 và mỗi bit 1 thành 0."
+      "explanation": "Đảo từng vị trí, giữ nguyên độ dài. Ví dụ bù một của mẫu 4 bit $\\mathtt{0101}$ là $\\mathtt{1010}$. $$\\begin{array}{c|cccc}\\text{Gốc}&0&1&0&1\\\\ \\mathrm{NOT}&1&0&1&0\\end{array}$$"
     },
     {
       "id": "ktmt-048",
@@ -825,7 +825,7 @@
         "D": "Chuyển đổi số nguyên sang BCD"
       },
       "correct_answer": "C",
-      "explanation": "Booth là thuật toán nhân nhị phân có dấu, thường dùng với toán hạng bù hai."
+      "explanation": "Booth là thuật toán nhân số có dấu. Một dãy bit 1 liên tiếp có thể được viết thành hiệu hai lũy thừa của 2, chẳng hạn $0111_2=2^3-2^0$. Đây là cơ sở để thay nhiều phép cộng bằng các bước cộng, trừ và dịch."
     },
     {
       "id": "ktmt-049",
@@ -836,13 +836,13 @@
       ],
       "question": "Câu 49. Mã BCD của số thập phân 482 là gì?",
       "options": {
-        "A": "1000 0100 0010",
-        "B": "0100 0010 1000",
-        "C": "0101 1000 0010",
-        "D": "0100 1000 0010"
+        "A": "$\\mathtt{1000\\;0100\\;0010}$",
+        "B": "$\\mathtt{0100\\;0010\\;1000}$",
+        "C": "$\\mathtt{0101\\;1000\\;0010}$",
+        "D": "$\\mathtt{0100\\;1000\\;0010}$"
       },
       "correct_answer": "D",
-      "explanation": "Mã hóa riêng từng chữ số: 4 → 0100, 8 → 1000, 2 → 0010."
+      "explanation": "BCD mã hóa riêng từng chữ số thập phân $d$. $$\\begin{array}{c|ccc}d&4&8&2\\\\ \\hline \\text{Mã BCD}&\\mathtt{0100}&\\mathtt{1000}&\\mathtt{0010}\\end{array}$$ Ghép ba nhóm theo thứ tự cho $\\mathtt{0100\\;1000\\;0010}$."
     },
     {
       "id": "ktmt-050",
@@ -859,7 +859,7 @@
         "D": "Số hữu hạn nhỏ nhất"
       },
       "correct_answer": "B",
-      "explanation": "Mũ toàn 1 và phần lẻ toàn 0 mã hóa vô cực. Bit dấu phân biệt +∞ và −∞."
+      "explanation": "Mũ toàn 1 và phần lẻ bằng 0 mã hóa vô cực. Bit dấu $S$ chọn dấu của kết quả. $$\\begin{array}{c|c|c|c}S&e&f&X\\\\ \\hline 0&\\mathtt{11\\ldots1}&0&+\\infty\\\\ 1&\\mathtt{11\\ldots1}&0&-\\infty\\end{array}$$"
     },
     {
       "id": "ktmt-051",
@@ -876,7 +876,7 @@
         "D": "128"
       },
       "correct_answer": "D",
-      "explanation": "ASCII chuẩn dùng 7 bit, tạo ra 2⁷ = 128 mã."
+      "explanation": "ASCII chuẩn dùng 7 bit nên có $2^7=128$ mã, đánh số từ $0$ đến $127$."
     },
     {
       "id": "ktmt-052",
@@ -893,7 +893,7 @@
         "D": "15"
       },
       "correct_answer": "B",
-      "explanation": "Binary64 gồm 1 bit dấu, 11 bit số mũ và 52 bit phần lẻ."
+      "explanation": "Ba trường của binary64 có tổng cộng 64 bit. $$\\boxed{\\underbrace{S}_{1}\\mid\\underbrace{e}_{11}\\mid\\underbrace{f}_{52}}$$ Do đó trường số mũ $e$ dài 11 bit."
     },
     {
       "id": "ktmt-053",
@@ -927,7 +927,7 @@
         "D": "Số nguyên không dấu"
       },
       "correct_answer": "C",
-      "explanation": "Tổ hợp mũ toàn 1 và phần lẻ khác 0 là mã của NaN."
+      "explanation": "Với cùng trường mũ toàn 1, phần lẻ $f$ cho biết giá trị là vô cực hay NaN. $$f=0\\Rightarrow\\pm\\infty,\\qquad f\\ne0\\Rightarrow\\mathrm{NaN}$$ Đề cho phần lẻ khác 0."
     },
     {
       "id": "ktmt-055",
@@ -936,7 +936,7 @@
       "source_pages": [
         7
       ],
-      "question": "Câu 55. Trong phép trừ n bit X − Y bằng phép cộng, thao tác nào trên dãy n bit của Y tạo ra toán hạng cần cộng với X?",
+      "question": "Câu 55. Trong phép trừ n bit $X-Y$ bằng phép cộng, thao tác nào trên dãy n bit của Y tạo ra toán hạng cần cộng với X?",
       "options": {
         "A": "Giữ nguyên Y, không đổi bit nào",
         "B": "Đảo tất cả bit của Y, không cộng 1",
@@ -944,7 +944,7 @@
         "D": "Đảo tất cả bit của Y rồi cộng 1, giữ n bit"
       },
       "correct_answer": "D",
-      "explanation": "Đảo bit của Y rồi cộng 1 để tạo −Y theo modulo 2^n. Sau đó thực hiện X + (−Y)."
+      "explanation": "Trong $n$ bit, bù hai của $Y$ là đảo toàn bộ bit rồi cộng 1. $$X-Y\\equiv X+\\big(\\overline{Y}+1\\big)\\pmod{2^n}$$ Chỉ giữ $n$ bit thấp của kết quả."
     },
     {
       "id": "ktmt-056",
@@ -978,7 +978,7 @@
         "D": "Phép cộng có hai toán hạng trái dấu"
       },
       "correct_answer": "B",
-      "explanation": "Hai toán hạng cùng dấu mà tổng mang dấu ngược thì tổng toán học đã ra ngoài miền bù hai."
+      "explanation": "Hai số cùng dấu có tổng toán học cùng dấu với chúng (hoặc bằng 0). Ví dụ trong bù hai 4 bit, $7+1$ vượt mức lớn nhất là 7. $$\\mathtt{0111}+\\mathtt{0001}=\\mathtt{1000}$$ Bốn bit kết quả lại được đọc là $-8$, nên cờ tràn có dấu được đặt."
     },
     {
       "id": "ktmt-058",
@@ -987,15 +987,15 @@
       "source_pages": [
         7
       ],
-      "question": "Câu 58. Bit ở vị trí thứ −3 (sau dấu chấm nhị phân) có trọng số bao nhiêu?",
+      "question": "Câu 58. Bit ở vị trí thứ $-3$ (sau dấu chấm nhị phân) có trọng số bao nhiêu?",
       "options": {
-        "A": "1/16",
-        "B": "1/4",
-        "C": "1/8",
-        "D": "8"
+        "A": "$\\frac{1}{16}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$\\frac{1}{8}$",
+        "D": "$8$"
       },
       "correct_answer": "C",
-      "explanation": "Vị trí −3 có trọng số 2⁻³ = 1/8."
+      "explanation": "Sau dấu chấm nhị phân, số mũ giảm dần từ $-1$. $$\\begin{array}{c|ccc}i&-1&-2&-3\\\\ 2^i&1/2&1/4&1/8\\end{array}$$ Vị trí $-3$ có trọng số $2^{-3}=1/8$."
     },
     {
       "id": "ktmt-059",
@@ -1004,15 +1004,15 @@
       "source_pages": [
         7
       ],
-      "question": "Câu 59. Dãy nhị phân 1100 0111 được viết gọn trong hệ Hexa như thế nào?",
+      "question": "Câu 59. Dãy nhị phân $\\mathtt{1100\\;0111}$ được viết gọn trong hệ Hexa như thế nào?",
       "options": {
-        "A": "C6H",
-        "B": "B7H",
-        "C": "7CH",
-        "D": "C7H"
+        "A": "$\\mathtt{C6H}$",
+        "B": "$\\mathtt{B7H}$",
+        "C": "$\\mathtt{7CH}$",
+        "D": "$\\mathtt{C7H}$"
       },
       "correct_answer": "D",
-      "explanation": "Nhóm 1100₂ tương ứng C và 0111₂ tương ứng 7, nên kết quả là C7H."
+      "explanation": "Tách byte làm hai nhóm bốn bit rồi đổi từng nhóm sang hexa. $$\\underbrace{\\mathtt{1100}}_{\\mathtt C}\\ \\underbrace{\\mathtt{0111}}_{7}=\\mathtt{C7}_{16}$$"
     },
     {
       "id": "ktmt-060",
@@ -1029,7 +1029,7 @@
         "D": "1023"
       },
       "correct_answer": "B",
-      "explanation": "Trường mũ 8 bit dùng bias 2⁷ − 1 = 127."
+      "explanation": "Trường mũ của binary32 có 8 bit. Độ lệch dùng cho số chuẩn hóa là $\\mathrm{bias}=2^{8-1}-1=127$, nên mũ thật $E=e-127$."
     },
     {
       "id": "ktmt-061",
@@ -1046,7 +1046,7 @@
         "D": "Chương trình ứng dụng"
       },
       "correct_answer": "A",
-      "explanation": "Trong mô hình phân lớp nêu trong đề, hệ điều hành nằm trên phần cứng và quản lý tài nguyên cho ứng dụng."
+      "explanation": "Trong mô hình phân lớp của đề, hệ điều hành (OS) quản lý phần cứng và cung cấp dịch vụ cho ứng dụng (App). $$\\begin{array}{c}\\boxed{\\mathrm{App}}\\\\ \\updownarrow\\\\ \\boxed{\\mathrm{OS}}\\\\ \\updownarrow\\\\ \\boxed{\\mathrm{Hardware}}\\end{array}$$"
     },
     {
       "id": "ktmt-062",
@@ -1063,7 +1063,7 @@
         "D": "Có, vì nó biểu diễn chữ số 0"
       },
       "correct_answer": "A",
-      "explanation": "BCD 8421 chỉ dùng 0000 đến 1001 cho các chữ số 0 đến 9. Mã 1010 nằm ngoài dải."
+      "explanation": "BCD 8421 dùng đúng mười mẫu từ $\\mathtt{0000}_2$ đến $\\mathtt{1001}_2$ cho các chữ số 0–9. Mẫu $\\mathtt{1010}_2=10_{10}$ nằm ngoài dải đó."
     },
     {
       "id": "ktmt-063",
@@ -1080,7 +1080,7 @@
         "D": "10000"
       },
       "correct_answer": "D",
-      "explanation": "Mỗi vị trí có 10 lựa chọn, nên bốn vị trí cho 10⁴ = 10.000 giá trị từ 0000 đến 9999."
+      "explanation": "Mỗi vị trí có 10 lựa chọn, kể cả vị trí đầu tiên. $$10\\times10\\times10\\times10=10^4=10\\,000$$ Các dãy chạy từ 0000 đến 9999."
     },
     {
       "id": "ktmt-064",
@@ -1114,7 +1114,7 @@
         "D": "Little-endian"
       },
       "correct_answer": "D",
-      "explanation": "Intel 80x86 dùng Little-endian cho dữ liệu nhiều byte trong bộ nhớ."
+      "explanation": "80x86 dùng Little-endian. Khi ghi $\\mathtt{1234H}$ tại địa chỉ $a$, byte thấp $\\mathtt{34H}$ ở $a$, còn byte cao $\\mathtt{12H}$ ở $a+1$."
     },
     {
       "id": "ktmt-066",
@@ -1131,7 +1131,7 @@
         "D": "3"
       },
       "correct_answer": "D",
-      "explanation": "Năm chữ số cần 20 bit. Phải dành ⌈20/8⌉ = 3 byte."
+      "explanation": "Năm chữ số BCD cần $5\\times4=20$ bit. Vì bộ nhớ cấp phát theo byte, phải làm tròn lên. $$\\left\\lceil\\frac{20}{8}\\right\\rceil=\\boxed{3\\ \\text{byte}}$$"
     },
     {
       "id": "ktmt-067",
@@ -1148,7 +1148,7 @@
         "D": "Triệu bit truyền trong một chu kỳ"
       },
       "correct_answer": "B",
-      "explanation": "MIPS là Millions of Instructions Per Second, tức triệu lệnh thực hiện mỗi giây."
+      "explanation": "Chia số lệnh hoàn thành cho thời gian chạy tính bằng giây để có lệnh/giây, rồi đổi sang triệu lệnh/giây. $$\\mathrm{MIPS}=\\frac{N_{\\mathrm{inst}}}{T_{\\text{giây}}\\times10^6}$$"
     },
     {
       "id": "ktmt-068",
@@ -1159,13 +1159,13 @@
       ],
       "question": "Câu 68. Từ 16 bit 3A7CH lưu tại hai địa chỉ liên tiếp 200H và 201H theo Little-endian. Byte tại 201H là gì?",
       "options": {
-        "A": "7CH",
-        "B": "C3H",
-        "C": "3AH",
-        "D": "A7H"
+        "A": "$\\mathtt{7CH}$",
+        "B": "$\\mathtt{C3H}$",
+        "C": "$\\mathtt{3AH}$",
+        "D": "$\\mathtt{A7H}$"
       },
       "correct_answer": "C",
-      "explanation": "Byte thấp 7CH đặt ở 200H, còn byte cao 3AH ở 201H."
+      "explanation": "Tách từ $\\mathtt{3A7CH}$ thành byte cao $\\mathtt{3AH}$ và byte thấp $\\mathtt{7CH}$. Little-endian đặt byte thấp trước. $$\\begin{array}{c|cc}\\mathrm{Addr}&\\mathtt{200H}&\\mathtt{201H}\\\\ \\hline \\text{Byte}&\\mathtt{7CH}&\\boxed{\\mathtt{3AH}}\\end{array}$$"
     },
     {
       "id": "ktmt-069",
@@ -1216,7 +1216,7 @@
         "D": "Từ số dư cuối đến số dư đầu"
       },
       "correct_answer": "D",
-      "explanation": "Số dư đầu tiên là bit thấp nhất. Đọc các số dư từ cuối về đầu để viết số từ bit cao đến bit thấp."
+      "explanation": "Chia liên tiếp cho 2 tạo các bit từ thấp đến cao. Ví dụ với 13, các số dư theo thời gian là $1,0,1,1$. Đọc ngược lại được $\\mathtt{1101}_2$."
     },
     {
       "id": "ktmt-072",
@@ -1250,7 +1250,7 @@
         "D": "Trong thanh ghi đệm của bộ điều khiển I/O."
       },
       "correct_answer": "A",
-      "explanation": "Theo mô hình von Neumann, lệnh chương trình và dữ liệu cùng nằm trong một không gian bộ nhớ."
+      "explanation": "Trong mô hình von Neumann, bộ xử lý dùng chung một bộ nhớ cho lệnh và dữ liệu. $$\\boxed{\\mathrm{CPU}}\\longleftrightarrow\\boxed{\\substack{\\mathrm{Mem}\\\\ \\text{Instructions + Data}}}$$"
     },
     {
       "id": "ktmt-074",
@@ -1261,13 +1261,13 @@
       ],
       "question": "Câu 74. Để lưu tích của hai số nguyên không dấu n bit mà không bị mất bit trong trường hợp tổng quát, cần dành bao nhiêu bit?",
       "options": {
-        "A": "n+1 trong mọi trường hợp",
-        "B": "2n",
-        "C": "n−1",
-        "D": "n/2"
+        "A": "$n+1$ trong mọi trường hợp",
+        "B": "$2n$",
+        "C": "$n-1$",
+        "D": "$\\frac{n}{2}$"
       },
       "correct_answer": "B",
-      "explanation": "Tích lớn nhất là (2^n − 1)² < 2^(2n). Với n ≥ 2, có tích cần đủ 2n bit."
+      "explanation": "Hai số không dấu $n$ bit đều nhỏ hơn $2^n$, nên tích nhỏ hơn $2^{2n}$. Ví dụ với $n=4$, $15^2=225=\\mathtt{11100001}_2$ cần đủ 8 bit. Dành $2n$ bit chứa được mọi tích."
     },
     {
       "id": "ktmt-075",
@@ -1284,7 +1284,7 @@
         "D": "23"
       },
       "correct_answer": "A",
-      "explanation": "Trường số mũ của binary32 chiếm 8 bit."
+      "explanation": "Binary32 có 1 bit dấu và 23 bit phần lẻ. Trường mũ chiếm phần còn lại. $$32-1-23=\\boxed{8\\ \\text{bit}}$$"
     },
     {
       "id": "ktmt-076",
@@ -1301,7 +1301,7 @@
         "D": "ES"
       },
       "correct_answer": "C",
-      "explanation": "CS là Code Segment, thanh ghi đoạn mã của 8086."
+      "explanation": "Trên 8086, CS xác định đoạn mã và IP chỉ độ lệch của lệnh trong đoạn đó. Cặp dùng để nạp lệnh là $\\mathtt{CS:IP}$."
     },
     {
       "id": "ktmt-077",
@@ -1318,7 +1318,7 @@
         "D": "Nội dung dữ liệu đã được ghi vào đích"
       },
       "correct_answer": "C",
-      "explanation": "Decode giải mã opcode để xác định thao tác mà lệnh yêu cầu."
+      "explanation": "Sau khi nạp lệnh, bộ giải mã đọc trường opcode để xác định thao tác cần thực hiện. $$\\boxed{\\mathrm{Opcode}}\\xrightarrow{\\text{Decode}}\\boxed{\\text{Thao tác}}$$"
     },
     {
       "id": "ktmt-078",
@@ -1335,7 +1335,7 @@
         "D": "CMP luôn cộng hai toán hạng"
       },
       "correct_answer": "B",
-      "explanation": "CMP thực hiện phép trừ để cập nhật cờ, rồi bỏ kết quả. SUB ghi kết quả vào đích."
+      "explanation": "Giả sử $\\mathrm{AL}=\\mathrm{BL}=x$. Cả CMP AL, BL và SUB AL, BL đều tính $x-x=0$. Hai lệnh khác nhau ở việc ghi kết quả. $$\\begin{array}{c|c|c}&\\mathrm{ZF}&\\mathrm{AL}\\\\ \\hline \\mathrm{CMP}&1&x\\\\ \\mathrm{SUB}&1&0\\end{array}$$ CMP cập nhật cờ rồi bỏ hiệu."
     },
     {
       "id": "ktmt-079",
@@ -1352,7 +1352,7 @@
         "D": "Lệnh kế tiếp theo thứ tự"
       },
       "correct_answer": "D",
-      "explanation": "Nhánh không được lấy thì CPU tiếp tục ở lệnh kế tiếp theo thứ tự."
+      "explanation": "Gọi PC là địa chỉ của lệnh nhánh, $k$ là số byte của lệnh. Nếu điều kiện sai, CPU đi đến lệnh liền sau trong bộ nhớ. $$\\mathrm{PC}_{\\text{kế}}=\\begin{cases}\\text{đích nhánh}&\\text{nếu đúng}\\\\ \\mathrm{PC}+k&\\text{nếu sai}\\end{cases}$$"
     },
     {
       "id": "ktmt-080",
@@ -1363,13 +1363,13 @@
       ],
       "question": "Câu 80. Trong chế độ địa chỉ thực của 8086, địa chỉ vật lý bằng địa chỉ đoạn nhân 16 rồi cộng độ lệch. Với địa chỉ đoạn 1000H và độ lệch 0020H, địa chỉ vật lý là:",
       "options": {
-        "A": "10040H",
-        "B": "10020H",
-        "C": "01020H",
-        "D": "10100H"
+        "A": "$\\mathtt{10040H}$",
+        "B": "$\\mathtt{10020H}$",
+        "C": "$\\mathtt{01020H}$",
+        "D": "$\\mathtt{10100H}$"
       },
       "correct_answer": "B",
-      "explanation": "1000H × 10H + 0020H = 10000H + 0020H = 10020H."
+      "explanation": "Để tạo địa chỉ nền của đoạn, dịch giá trị đoạn sang trái 4 bit, rồi cộng độ lệch. $$\\begin{aligned}\\text{Nền}&=\\mathtt{1000H}\\times16=\\mathtt{10000H}\\\\ \\mathrm{Addr}&=\\mathtt{10000H}+\\mathtt{0020H}\\\\ &=\\boxed{\\mathtt{10020H}}\\end{aligned}$$"
     },
     {
       "id": "ktmt-081",
@@ -1414,13 +1414,13 @@
       ],
       "question": "Câu 83. Trong 8086, cho AX = 001DH, CL = 06H. Sau DIV CL, thương trong AL là bao nhiêu?",
       "options": {
-        "A": "03H",
-        "B": "06H",
-        "C": "04H",
-        "D": "05H"
+        "A": "$\\mathtt{03H}$",
+        "B": "$\\mathtt{06H}$",
+        "C": "$\\mathtt{04H}$",
+        "D": "$\\mathtt{05H}$"
       },
       "correct_answer": "C",
-      "explanation": "DIV CL chia AX cho CL dưới dạng không dấu. 001DH = 29, chia 6 được thương 4 trong AL và dư 5 trong AH."
+      "explanation": "DIV với toán hạng 8 bit chia AX cho CL. Ta có $\\mathtt{001DH}=29$ và $29=6\\times4+5$. $$\\boxed{\\underbrace{\\mathtt{05H}}_{\\mathrm{AH}\\ (\\text{dư})}\\mid\\underbrace{\\mathtt{04H}}_{\\mathrm{AL}\\ (\\text{thương})}}$$ Lệnh ghi thương vào AL, nên đáp án là $\\mathtt{04H}$."
     },
     {
       "id": "ktmt-084",
@@ -1454,7 +1454,7 @@
         "D": "Định địa chỉ tức thì"
       },
       "correct_answer": "A",
-      "explanation": "Địa chỉ trực tiếp đặt địa chỉ ô nhớ của toán hạng ngay trong lệnh. Định địa chỉ tức thì đặt chính giá trị toán hạng trong lệnh."
+      "explanation": "Định địa chỉ trực tiếp dùng trường địa chỉ trong lệnh làm địa chỉ ô nhớ. Ví dụ với địa chỉ $\\mathtt{1200H}$, toán hạng là $\\mathrm{Mem}[\\mathtt{1200H}]$."
     },
     {
       "id": "ktmt-086",
@@ -1471,7 +1471,7 @@
         "D": "12"
       },
       "correct_answer": "B",
-      "explanation": "Stack theo LIFO. Giá trị 35 được đưa vào sau cùng nên được lấy ra trước."
+      "explanation": "Lần PUSH cuối đặt 35 lên đỉnh, nơi SP đang trỏ tới. $$\\begin{array}{c|c}\\mathrm{SP}\\to&35\\ \\leftarrow\\mathrm{POP}\\\\ &27\\\\ \\phantom{\\mathrm{SP}}&12\\end{array}$$ POP lấy 35 ra trước, khi đó 27 trở thành phần tử trên đỉnh."
     },
     {
       "id": "ktmt-087",
@@ -1488,7 +1488,7 @@
         "D": "Ghi kết quả phép OR vào nguồn"
       },
       "correct_answer": "A",
-      "explanation": "TEST tính AND để cập nhật cờ rồi bỏ kết quả, nên giữ nguyên cả hai toán hạng."
+      "explanation": "TEST tính AND để đặt cờ. Ví dụ $\\mathtt{0101}\\land\\mathtt{0010}=\\mathtt{0000}$ cho $\\mathrm{ZF}=1$. Hai toán hạng vẫn mang giá trị ban đầu."
     },
     {
       "id": "ktmt-088",
@@ -1505,7 +1505,7 @@
         "D": "Không đổi"
       },
       "correct_answer": "C",
-      "explanation": "Stack tăng trưởng về phía địa chỉ thấp, nên PUSH giảm SP trước khi ghi. Trên 8086, PUSH một word giảm SP đi 2."
+      "explanation": "Trong stack tăng về phía địa chỉ thấp, PUSH dành chỗ trước khi ghi. Với một word trên 8086, $\\mathrm{SP}_{\\mathrm{new}}=\\mathrm{SP}_{\\text{cũ}}-2$ byte."
     },
     {
       "id": "ktmt-089",
@@ -1522,7 +1522,7 @@
         "D": "Cùng lúc bằng một CU duy nhất"
       },
       "correct_answer": "C",
-      "explanation": "Xử lý tuần tự hoàn tất trình phục vụ ngắt hiện tại trước khi chuyển sang ngắt đang chờ."
+      "explanation": "Với xử lý ngắt tuần tự, ngắt thứ hai phải chờ CPU chạy xong trình phục vụ của ngắt thứ nhất. $$\\boxed{\\mathrm{ISR}_1}\\longrightarrow\\boxed{\\mathrm{ISR}_2}$$ ISR là chương trình phục vụ ngắt."
     },
     {
       "id": "ktmt-090",
@@ -1539,7 +1539,7 @@
         "D": "Xung đột địa chỉ I/O"
       },
       "correct_answer": "A",
-      "explanation": "Lệnh sau đọc kết quả lệnh trước chưa tạo xong, tạo phụ thuộc đọc sau ghi (RAW)."
+      "explanation": "Ví dụ lệnh thứ nhất tính R1, còn lệnh kế tiếp cần đọc R1. $$\\begin{aligned}L_1&\\colon \\boxed{\\mathrm{R1}}\\leftarrow\\mathrm{R2}+\\mathrm{R3}\\\\ L_2&\\colon \\mathrm{R4}\\leftarrow\\boxed{\\mathrm{R1}}+1\\end{aligned}$$ Nếu R1 mới chưa sẵn sàng, pipeline gặp xung đột dữ liệu kiểu đọc sau ghi."
     },
     {
       "id": "ktmt-091",
@@ -1548,15 +1548,15 @@
       "source_pages": [
         11
       ],
-      "question": "Câu 91. Cho AL = 00110101. Sau SHL AL, 1, giá trị AL là gì?",
+      "question": "Câu 91. Cho AL = $\\mathtt{00110101}$. Sau SHL AL, 1, giá trị AL là gì?",
       "options": {
-        "A": "01101010",
-        "B": "00011010",
-        "C": "01101011",
-        "D": "10110101"
+        "A": "$\\mathtt{01101010}$",
+        "B": "$\\mathtt{00011010}$",
+        "C": "$\\mathtt{01101011}$",
+        "D": "$\\mathtt{10110101}$"
       },
       "correct_answer": "A",
-      "explanation": "SHL dịch các bit sang trái một vị trí và chèn 0 ở bên phải, cho 01101010."
+      "explanation": "SHL bỏ bit ở đầu trái khỏi AL, đẩy bảy bit còn lại sang trái và chèn 0 vào bên phải. $$\\boxed{0}\\mathtt{0110101}\\xrightarrow{\\mathrm{SHL}}\\mathtt{0110101}\\boxed{0}$$ AL nhận $\\mathtt{01101010}$."
     },
     {
       "id": "ktmt-092",
@@ -1582,15 +1582,15 @@
       "source_pages": [
         12
       ],
-      "question": "Câu 93. Kết quả của OR giữa 0101 và 1010 là gì?",
+      "question": "Câu 93. Kết quả của OR giữa $\\mathtt{0101}$ và $\\mathtt{1010}$ là gì?",
       "options": {
-        "A": "0000",
-        "B": "1010",
-        "C": "1111",
-        "D": "0101"
+        "A": "$\\mathtt{0000}$",
+        "B": "$\\mathtt{1010}$",
+        "C": "$\\mathtt{1111}$",
+        "D": "$\\mathtt{0101}$"
       },
       "correct_answer": "C",
-      "explanation": "OR cho 1 khi ít nhất một bit đầu vào là 1, nên 0101 OR 1010 = 1111."
+      "explanation": "Thực hiện OR theo từng cột. Mỗi cột trong ví dụ đều có ít nhất một bit 1. $$\\begin{array}{r|rrrr}A&0&1&0&1\\\\ B&1&0&1&0\\\\ \\hline A\\lor B&1&1&1&1\\end{array}$$"
     },
     {
       "id": "ktmt-094",
@@ -1607,7 +1607,7 @@
         "D": "Ghi toán hạng"
       },
       "correct_answer": "B",
-      "explanation": "FO là Fetch Operands, bước lấy toán hạng."
+      "explanation": "CO tính địa chỉ, sau đó FO (Fetch Operands) lấy toán hạng để công đoạn thực hiện lệnh sử dụng. $$\\mathrm{CO}\\longrightarrow\\boxed{\\mathrm{FO}}\\longrightarrow\\mathrm{EI}$$"
     },
     {
       "id": "ktmt-095",
@@ -1618,13 +1618,13 @@
       ],
       "question": "Câu 95. Cho AL = 12H, BL = 12H. Sau CMP AL, BL, giá trị của ZF là gì?",
       "options": {
-        "A": "12H",
-        "B": "0",
-        "C": "24H",
-        "D": "1"
+        "A": "$\\mathtt{12H}$",
+        "B": "$\\mathtt{0}$",
+        "C": "$\\mathtt{24H}$",
+        "D": "$\\mathtt{1}$"
       },
       "correct_answer": "D",
-      "explanation": "CMP tính 12H − 12H = 0 để đặt ZF = 1."
+      "explanation": "CMP tính hiệu để đặt cờ. $$\\mathtt{12H}-\\mathtt{12H}=0\\quad\\Rightarrow\\quad\\boxed{\\mathrm{ZF}=1}$$ AL và BL đều giữ giá trị $\\mathtt{12H}$."
     },
     {
       "id": "ktmt-096",
@@ -1652,13 +1652,13 @@
       ],
       "question": "Câu 97. Nếu giá trị thanh ghi cơ sở là 300H và giá trị thanh ghi chỉ số là 24H, độ lệch hiệu dụng theo phép cộng cơ sở–chỉ số là gì?",
       "options": {
-        "A": "540H",
-        "B": "276H",
-        "C": "302H",
-        "D": "324H"
+        "A": "$\\mathtt{540H}$",
+        "B": "$\\mathtt{276H}$",
+        "C": "$\\mathtt{302H}$",
+        "D": "$\\mathtt{324H}$"
       },
       "correct_answer": "D",
-      "explanation": "Cộng hai giá trị hexa cho 300H + 24H = 324H."
+      "explanation": "Độ lệch hiệu dụng (EA) là tổng giá trị thanh ghi cơ sở và thanh ghi chỉ số. Cả hai đều viết ở hệ 16. $$\\mathrm{EA}=\\mathtt{300H}+\\mathtt{24H}=\\boxed{\\mathtt{324H}}$$"
     },
     {
       "id": "ktmt-098",
@@ -1669,13 +1669,13 @@
       ],
       "question": "Câu 98. Cho BL = 08H. Sau INC BL rồi DEC BL hai lần, BL bằng bao nhiêu?",
       "options": {
-        "A": "08H",
-        "B": "06H",
-        "C": "07H",
-        "D": "09H"
+        "A": "$\\mathtt{08H}$",
+        "B": "$\\mathtt{06H}$",
+        "C": "$\\mathtt{07H}$",
+        "D": "$\\mathtt{09H}$"
       },
       "correct_answer": "C",
-      "explanation": "Chuỗi giá trị của BL là 08H → 09H → 08H → 07H."
+      "explanation": "INC tăng 1, mỗi DEC giảm 1. Theo dõi BL qua từng lệnh. $$\\mathtt{08H}\\xrightarrow{\\mathrm{INC}}\\mathtt{09H}\\xrightarrow{\\mathrm{DEC}}\\mathtt{08H}\\xrightarrow{\\mathrm{DEC}}\\mathtt{07H}$$"
     },
     {
       "id": "ktmt-099",
@@ -1703,13 +1703,13 @@
       ],
       "question": "Câu 100. Cho AX = 1234H, BX = 5678H. Sau MOV AX, BX, AX bằng bao nhiêu?",
       "options": {
-        "A": "68ACH",
-        "B": "0000H",
-        "C": "1234H",
-        "D": "5678H"
+        "A": "$\\mathtt{68ACH}$",
+        "B": "$\\mathtt{0000H}$",
+        "C": "$\\mathtt{1234H}$",
+        "D": "$\\mathtt{5678H}$"
       },
       "correct_answer": "D",
-      "explanation": "MOV AX, BX sao chép giá trị BX vào AX, nên AX nhận 5678H."
+      "explanation": "Trong cú pháp 8086, MOV ghi toán hạng nguồn bên phải vào đích bên trái. $$\\mathrm{AX}\\ \\xleftarrow{\\mathrm{MOV}}\\ \\underbrace{\\mathtt{5678H}}_{\\mathrm{BX}}$$ AX nhận $\\mathtt{5678H}$, còn BX giữ giá trị cũ."
     },
     {
       "id": "ktmt-101",
@@ -1726,7 +1726,7 @@
         "D": "Địa chỉ ngăn nhớ cần truy cập"
       },
       "correct_answer": "D",
-      "explanation": "MAR giữ địa chỉ ô nhớ mà CPU chuẩn bị đọc hoặc ghi."
+      "explanation": "MAR giữ địa chỉ, còn MBR nhận dữ liệu. Khi CPU đọc một ô nhớ, có thể theo dõi hai vai trò qua phép gán $\\mathrm{MBR}\\leftarrow\\mathrm{Mem}[\\mathrm{MAR}]$."
     },
     {
       "id": "ktmt-102",
@@ -1743,7 +1743,7 @@
         "D": "Thanh ghi chứa cờ Zero"
       },
       "correct_answer": "B",
-      "explanation": "Dấu ngoặc vuông chỉ toán hạng bộ nhớ. Giá trị BX là độ lệch hiệu dụng, với DS làm đoạn mặc định."
+      "explanation": "BX cung cấp độ lệch trong đoạn dữ liệu mặc định DS. Lệnh đọc một byte tại địa chỉ đó rồi chép vào AL. $$\\mathrm{AL}\\leftarrow\\mathrm{Mem}_8[\\mathtt{DS:BX}]$$"
     },
     {
       "id": "ktmt-103",
@@ -1760,7 +1760,7 @@
         "D": "Chuyển trực tiếp đến chương trình khởi động BIOS."
       },
       "correct_answer": "B",
-      "explanation": "CPU lưu ngữ cảnh tối thiểu cần để quay lại, rồi chuyển điều khiển đến trình phục vụ ngắt."
+      "explanation": "Khi chấp nhận ngắt, CPU lưu thông tin cần để tiếp tục chương trình, rồi chạy trình phục vụ ngắt (ISR). $$\\mathrm{Program}\\xrightarrow{\\mathrm{IRQ}}\\boxed{\\mathrm{ISR}}\\xrightarrow{\\mathrm{return}}\\mathrm{Program}$$"
     },
     {
       "id": "ktmt-104",
@@ -1777,7 +1777,7 @@
         "D": "Trực tiếp bộ nhớ"
       },
       "correct_answer": "B",
-      "explanation": "Số 5 là hằng số ghi ngay trong lệnh, nên dùng định địa chỉ tức thì."
+      "explanation": "Trong ADD R1, 5, dữ liệu thứ hai chính là hằng $5$ có sẵn trong lệnh. Thao tác là $\\mathrm{R1}\\leftarrow\\mathrm{R1}+5$, nên đây là định địa chỉ tức thì."
     },
     {
       "id": "ktmt-105",
@@ -1794,7 +1794,7 @@
         "D": "Địa chỉ thực sự của toán hạng"
       },
       "correct_answer": "D",
-      "explanation": "Định địa chỉ gián tiếp trước hết lấy địa chỉ thật rồi dùng địa chỉ đó để lấy toán hạng."
+      "explanation": "Với gián tiếp qua bộ nhớ, ô được lệnh chỉ ra chứa một địa chỉ. Gọi $p$ là địa chỉ trung gian, $a$ là địa chỉ thật và $v$ là giá trị cần lấy. $$\\begin{aligned}a&\\leftarrow\\mathrm{Mem}[p]\\\\ v&\\leftarrow\\mathrm{Mem}[a]\\end{aligned}$$"
     },
     {
       "id": "ktmt-106",
@@ -1828,7 +1828,7 @@
         "D": "Giữ tạm dữ liệu hoặc lệnh trao đổi với bộ nhớ"
       },
       "correct_answer": "D",
-      "explanation": "MBR đệm nội dung đang trao đổi với bộ nhớ, gồm dữ liệu hoặc lệnh tùy lần truy cập."
+      "explanation": "Khi đọc, MBR giữ nội dung từ bộ nhớ. Khi ghi, nó giữ nội dung sắp chuyển đến ô nhớ do MAR chọn. $$\\boxed{\\mathrm{MBR}}\\xleftrightarrow{\\mathrm{data}}\\boxed{\\mathrm{Mem}}$$"
     },
     {
       "id": "ktmt-108",
@@ -1845,7 +1845,7 @@
         "D": "Xung đột cấu trúc"
       },
       "correct_answer": "D",
-      "explanation": "Hai công đoạn tranh cùng tài nguyên phần cứng, nên đây là xung đột cấu trúc."
+      "explanation": "Giả sử bộ nhớ chỉ có một cổng $P_0$. Nếu một lệnh cần nạp mã và một lệnh khác cần đọc dữ liệu trong cùng chu kỳ, cả hai đều yêu cầu cổng đó. $$\\begin{array}{c|c}\\text{Stage}&\\text{Port}\\\\ \\hline \\text{Fetch}&P_0\\\\ \\text{Load}&P_0\\end{array}$$ Một công đoạn phải đợi vì tài nguyên phần cứng đang bận."
     },
     {
       "id": "ktmt-109",
@@ -1862,7 +1862,7 @@
         "D": "Chuyển kết quả của phép toán vào thanh ghi đích."
       },
       "correct_answer": "A",
-      "explanation": "CPU phải nạp mã lệnh từ bộ nhớ trước khi giải mã được nó."
+      "explanation": "Chu kỳ lệnh bắt đầu bằng việc nạp mã lệnh vào CPU. $$\\boxed{\\text{Fetch}}\\longrightarrow\\text{Decode}\\longrightarrow\\text{Execute}$$"
     },
     {
       "id": "ktmt-110",
@@ -1888,15 +1888,15 @@
       "source_pages": [
         14
       ],
-      "question": "Câu 111. Cho hai dãy bit A = 1010 và B = 1100. Kết quả của phép AND từng bit giữa A và B là gì?",
+      "question": "Câu 111. Cho hai dãy bit $A=\\mathtt{1010}$ và $B=\\mathtt{1100}$. Kết quả của phép AND từng bit giữa A và B là gì?",
       "options": {
-        "A": "1010",
-        "B": "1000",
-        "C": "1100",
-        "D": "1111"
+        "A": "$\\mathtt{1010}$",
+        "B": "$\\mathtt{1000}$",
+        "C": "$\\mathtt{1100}$",
+        "D": "$\\mathtt{1111}$"
       },
       "correct_answer": "B",
-      "explanation": "AND chỉ cho 1 khi cả hai bit tương ứng đều là 1. 1010 AND 1100 = 1000."
+      "explanation": "AND chỉ cho 1 nếu cả hai bit trong cùng cột đều là 1. $$\\begin{array}{r|rrrr}A&1&0&1&0\\\\ B&1&1&0&0\\\\ \\hline A\\land B&1&0&0&0\\end{array}$$"
     },
     {
       "id": "ktmt-112",
@@ -1913,7 +1913,7 @@
         "D": "Lưu địa chỉ đỉnh ngăn xếp."
       },
       "correct_answer": "C",
-      "explanation": "IR giữ lệnh hiện tại để CU giải mã và điều khiển quá trình thực hiện."
+      "explanation": "IR chứa chính mã lệnh đang xử lý. Trong một mô hình nạp lệnh, $\\mathrm{IR}\\leftarrow\\mathrm{Mem}[\\mathrm{PC}]$ cho thấy PC cung cấp địa chỉ còn IR nhận nội dung."
     },
     {
       "id": "ktmt-113",
@@ -1930,7 +1930,7 @@
         "D": "Thực hiện nhiều lệnh độc lập nhưng không phân chia thành công đoạn"
       },
       "correct_answer": "A",
-      "explanation": "Pipeline chia lệnh thành các công đoạn để những lệnh khác nhau có thể đồng thời ở các công đoạn khác nhau."
+      "explanation": "Ví dụ rút gọn pipeline còn ba công đoạn nạp (N), giải mã (G) và thực hiện (T). Mỗi cột là một chu kỳ. $$\\begin{array}{c|ccccc}&1&2&3&4&5\\\\ \\hline L_1&N&G&T&&\\\\ L_2&&N&G&T&\\\\ L_3&&&N&G&T\\end{array}$$ Ở chu kỳ 3, ba lệnh cùng tiến hành ba công đoạn khác nhau."
     },
     {
       "id": "ktmt-114",
@@ -1947,7 +1947,7 @@
         "D": "Giữa bit 6 và bit 7 (đánh số từ 0)"
       },
       "correct_answer": "C",
-      "explanation": "AF báo bit nhớ hoặc mượn qua ranh giới giữa bit 3 và bit 4, tức giữa hai nửa byte thấp."
+      "explanation": "AF ghi nhận nhớ hoặc mượn qua ranh giới giữa hai nửa byte. Ví dụ với $\\mathtt{0FH}+1=\\mathtt{10H}$, có nhớ từ bit 3 sang bit 4. $$\\underbrace{\\mathtt{0001}}_{\\text{bit 7–4}}\\mid\\underbrace{\\mathtt{0000}}_{\\text{bit 3–0}}\\qquad\\mathrm{AF}=1$$"
     },
     {
       "id": "ktmt-115",
@@ -1964,7 +1964,7 @@
         "D": "Nội dung dữ liệu ở địa chỉ đó"
       },
       "correct_answer": "C",
-      "explanation": "LEA tính địa chỉ hiệu dụng rồi ghi giá trị địa chỉ vào thanh ghi đích."
+      "explanation": "LEA chỉ thực hiện phần tính địa chỉ. Ví dụ với BX = 100H và SI = 20H, lệnh LEA AX, [BX+SI] cho $\\mathrm{AX}=\\mathtt{120H}$ mà không đọc byte nào tại đó."
     },
     {
       "id": "ktmt-116",
@@ -1992,13 +1992,13 @@
       ],
       "question": "Câu 117. Cho AX = 002AH, BX = 0009H. Sau SUB AX, BX, AX là gì?",
       "options": {
-        "A": "0029H",
-        "B": "0033H",
-        "C": "001BH",
-        "D": "0021H"
+        "A": "$\\mathtt{0029H}$",
+        "B": "$\\mathtt{0033H}$",
+        "C": "$\\mathtt{001BH}$",
+        "D": "$\\mathtt{0021H}$"
       },
       "correct_answer": "D",
-      "explanation": "SUB ghi hiệu vào AX. 002AH − 0009H = 0021H."
+      "explanation": "SUB AX, BX lấy AX trừ BX và ghi hiệu vào AX. $$\\begin{aligned}\\mathtt{002AH}-\\mathtt{0009H}&=42-9\\\\ &=33=\\boxed{\\mathtt{0021H}}\\end{aligned}$$"
     },
     {
       "id": "ktmt-118",
@@ -2015,7 +2015,7 @@
         "D": "Chế độ chạy từng lệnh"
       },
       "correct_answer": "C",
-      "explanation": "DF quy định hướng cập nhật chỉ số chuỗi. DF = 0 tăng chỉ số và DF = 1 giảm chỉ số."
+      "explanation": "DF quy định hướng cập nhật chỉ số $i$ của lệnh chuỗi. Nếu kích thước phần tử là $k$ byte thì $$\\Delta i=\\begin{cases}+k&\\mathrm{DF}=0\\\\ -k&\\mathrm{DF}=1\\end{cases}$$"
     },
     {
       "id": "ktmt-119",
@@ -2049,7 +2049,7 @@
         "D": "LIFO"
       },
       "correct_answer": "D",
-      "explanation": "LIFO nghĩa là phần tử đưa vào cuối cùng sẽ được lấy ra đầu tiên."
+      "explanation": "Stack tuân theo LIFO. Nếu lần lượt PUSH hai giá trị $a$ rồi $b$, hai lần POP sẽ trả về $b$ rồi mới đến $a$."
     },
     {
       "id": "ktmt-121",
@@ -2066,7 +2066,7 @@
         "D": "Lưu địa chỉ của lệnh tiếp theo cần được nạp"
       },
       "correct_answer": "D",
-      "explanation": "PC thường chỉ địa chỉ lệnh kế tiếp cần nạp."
+      "explanation": "PC chứa địa chỉ của lệnh sẽ được nạp. Trong luồng tuần tự, sau khi nạp lệnh dài $k$ byte, $\\mathrm{PC}_{\\mathrm{new}}=\\mathrm{PC}_{\\text{cũ}}+k$ trên máy đánh địa chỉ theo byte."
     },
     {
       "id": "ktmt-122",
@@ -2083,7 +2083,7 @@
         "D": "Tính địa chỉ toán hạng"
       },
       "correct_answer": "D",
-      "explanation": "CO là Calculate Operands, bước tính địa chỉ hiệu dụng của toán hạng."
+      "explanation": "CO là Calculate Operands. Bước này tính địa chỉ hiệu dụng, chẳng hạn $\\mathrm{EA}=\\mathrm{BX}+\\mathrm{SI}$, trước khi FO đọc toán hạng."
     },
     {
       "id": "ktmt-123",
@@ -2111,13 +2111,13 @@
       ],
       "question": "Câu 124. Trong 8086, SP = 1000H trước lệnh PUSH AX (toán hạng 16 bit). SP sau lệnh bằng bao nhiêu?",
       "options": {
-        "A": "1002H",
-        "B": "1000H",
-        "C": "0FFEH",
-        "D": "0FFFH"
+        "A": "$\\mathtt{1002H}$",
+        "B": "$\\mathtt{1000H}$",
+        "C": "$\\mathtt{0FFEH}$",
+        "D": "$\\mathtt{0FFFH}$"
       },
       "correct_answer": "C",
-      "explanation": "PUSH một từ 16 bit giảm SP đi 2 byte. 1000H − 2 = 0FFEH."
+      "explanation": "AX là một word, nên 8086 cần dành hai byte ở địa chỉ thấp hơn trước khi ghi AX lên stack. $$\\mathrm{SP}\\colon\\quad\\mathtt{1000H}\\xrightarrow{-2\\ \\text{byte}}\\boxed{\\mathtt{0FFEH}}$$"
     },
     {
       "id": "ktmt-125",
@@ -2134,7 +2134,7 @@
         "D": "AX"
       },
       "correct_answer": "B",
-      "explanation": "Trên 8086, LOOP giảm CX rồi rẽ nhánh nếu CX vẫn khác 0."
+      "explanation": "LOOP trên 8086 thực hiện hai bước theo thứ tự. $$\\mathrm{CX}\\leftarrow\\mathrm{CX}-1\\qquad\\mathrm{CX}\\ne0\\Rightarrow\\mathrm{jump}$$ Lệnh nhảy về đích nếu giá trị CX sau khi giảm vẫn khác 0."
     },
     {
       "id": "ktmt-126",
@@ -2151,7 +2151,7 @@
         "D": "TF"
       },
       "correct_answer": "B",
-      "explanation": "CF là Carry Flag. Với phép cộng không dấu, CF báo nhớ ra khỏi bit cao nhất."
+      "explanation": "Với hai số không dấu 8 bit, $\\mathtt{FFH}+\\mathtt{01H}=\\mathtt{100H}$. Byte kết quả là $\\mathtt{00H}$, còn bit nhớ vượt khỏi byte đặt $\\mathrm{CF}=1$."
     },
     {
       "id": "ktmt-127",
@@ -2162,13 +2162,13 @@
       ],
       "question": "Câu 127. Cặp thanh ghi nào xác định địa chỉ đỉnh stack trong 8086?",
       "options": {
-        "A": "SS:SP",
-        "B": "DS:SI",
-        "C": "CS:IP",
-        "D": "ES:DI"
+        "A": "$\\mathtt{SS:SP}$",
+        "B": "$\\mathtt{DS:SI}$",
+        "C": "$\\mathtt{CS:IP}$",
+        "D": "$\\mathtt{ES:DI}$"
       },
       "correct_answer": "A",
-      "explanation": "SS xác định đoạn stack, còn SP là độ lệch của đỉnh stack trong đoạn đó."
+      "explanation": "Đỉnh stack của 8086 có địa chỉ logic $\\mathtt{SS:SP}$. Đổi sang địa chỉ vật lý bằng cách lấy $\\mathrm{SS}\\times16+\\mathrm{SP}$ và giữ 20 bit thấp."
     },
     {
       "id": "ktmt-128",
@@ -2185,7 +2185,7 @@
         "D": "Định địa chỉ tức thì"
       },
       "correct_answer": "C",
-      "explanation": "Cả R1 lẫn R2 là tên thanh ghi ghi trong lệnh, nên đều dùng định địa chỉ thanh ghi."
+      "explanation": "Cả hai toán hạng đều là thanh ghi. ADD R1, R2 thực hiện $\\mathrm{R1}\\leftarrow\\mathrm{R1}+\\mathrm{R2}$."
     },
     {
       "id": "ktmt-129",
@@ -2194,15 +2194,15 @@
       "source_pages": [
         16
       ],
-      "question": "Câu 129. Cho AL = 10010110. Sau ROL AL, 1, giá trị AL là gì?",
+      "question": "Câu 129. Cho AL = $\\mathtt{10010110}$. Sau ROL AL, 1, giá trị AL là gì?",
       "options": {
-        "A": "00101100",
-        "B": "11001011",
-        "C": "01001011",
-        "D": "00101101"
+        "A": "$\\mathtt{00101100}$",
+        "B": "$\\mathtt{11001011}$",
+        "C": "$\\mathtt{01001011}$",
+        "D": "$\\mathtt{00101101}$"
       },
       "correct_answer": "D",
-      "explanation": "ROL đưa bit cao nhất 1 về bit thấp nhất, nên 10010110 → 00101101."
+      "explanation": "ROL đưa bit trái nhất vòng về đầu phải. Bảy bit còn lại dịch sang trái. $$\\boxed{1}\\mathtt{0010110}\\xrightarrow{\\mathrm{ROL}}\\mathtt{0010110}\\boxed{1}$$ AL nhận $\\mathtt{00101101}$."
     },
     {
       "id": "ktmt-130",
@@ -2219,7 +2219,7 @@
         "D": "Địa chỉ đáy của stack"
       },
       "correct_answer": "C",
-      "explanation": "CALL lưu địa chỉ trở về, thường là địa chỉ lệnh ngay sau CALL, để RET tiếp tục ở đúng chỗ."
+      "explanation": "CALL lưu địa chỉ lệnh liền sau vào stack. Khi chương trình con kết thúc, RET lấy địa chỉ đó để tiếp tục chạy ở đúng chỗ. $$\\begin{aligned}\\mathrm{CALL}&\\colon\\quad\\mathrm{PUSH}(a_{\\rm ret})\\\\ \\mathrm{RET}&\\colon\\quad\\mathrm{PC}\\leftarrow\\mathrm{POP}()\\end{aligned}$$ Ở đây $a_{\\rm ret}$ là địa chỉ trở về trong mô hình gọi gần."
     },
     {
       "id": "ktmt-131",
@@ -2253,7 +2253,7 @@
         "D": "DF"
       },
       "correct_answer": "C",
-      "explanation": "ZF là Zero Flag. Một lệnh có cập nhật ZF sẽ đặt cờ này khi kết quả bằng 0."
+      "explanation": "Gọi $r$ là kết quả của một lệnh có cập nhật ZF. Cờ này được đặt khi $r$ bằng 0. $$r=0\\quad\\Rightarrow\\quad\\mathrm{ZF}=1$$"
     },
     {
       "id": "ktmt-133",
@@ -2270,7 +2270,7 @@
         "D": "TF"
       },
       "correct_answer": "C",
-      "explanation": "Tổng 150 vượt giới hạn +127 của số có dấu 8 bit, nên cờ tràn OF được đặt."
+      "explanation": "Bù hai 8 bit chỉ biểu diễn được đến $+127$, còn $100+50=150$. $$\\underbrace{\\mathtt{01100100}}_{100}+\\underbrace{\\mathtt{00110010}}_{50}=\\underbrace{\\mathtt{10010110}}_{-106\\ \\text{trong 8 bit}}$$ Tổng của hai số dương lại có bit dấu 1 nên $\\mathrm{OF}=1$."
     },
     {
       "id": "ktmt-134",
@@ -2304,7 +2304,7 @@
         "D": "Đọc cổng DX vào AX"
       },
       "correct_answer": "A",
-      "explanation": "Với OUT DX, AX, DX giữ địa chỉ cổng I/O và AX cung cấp dữ liệu 16 bit ghi ra cổng."
+      "explanation": "Trong OUT DX, AX, DX chứa địa chỉ cổng và AX chứa dữ liệu 16 bit. $$\\boxed{\\mathrm{AX}}\\xrightarrow{\\text{ghi 16 bit}}\\boxed{\\mathrm{Port}[\\mathrm{DX}]}$$"
     },
     {
       "id": "ktmt-136",
@@ -2338,7 +2338,7 @@
         "D": "Chỉ nội dung thanh ghi cờ"
       },
       "correct_answer": "B",
-      "explanation": "Địa chỉ hiệu dụng bằng nội dung thanh ghi cơ sở hoặc chỉ số cộng hằng số dịch chuyển."
+      "explanation": "Độ lệch ghi trong lệnh được cộng vào nội dung thanh ghi. $$\\mathrm{EA}=R+d$$ Ví dụ $R=\\mathtt{1000H}$ và $d=\\mathtt{20H}$ cho $\\mathrm{EA}=\\mathtt{1020H}$."
     },
     {
       "id": "ktmt-138",
@@ -2389,7 +2389,7 @@
         "D": "Xung đột điều khiển"
       },
       "correct_answer": "D",
-      "explanation": "Lệnh nhánh làm đường đi tiếp theo của luồng lệnh chưa xác định, tạo xung đột điều khiển."
+      "explanation": "Với lệnh nhánh ở địa chỉ PC và dài $k$ byte, có hai địa chỉ có thể được nạp kế tiếp. $$\\mathrm{PC}_{\\text{kế}}\\in\\{\\text{đích nhánh},\\ \\mathrm{PC}+k\\}$$ Sự phụ thuộc vào hướng đi của lệnh tạo xung đột điều khiển."
     },
     {
       "id": "ktmt-141",
@@ -2468,13 +2468,13 @@
       ],
       "question": "Câu 145. Cho AL = 09H, AH = 04H. Sau XCHG AL, AH, AL và AH lần lượt là gì?",
       "options": {
-        "A": "09H và 04H",
-        "B": "0DH và 00H",
-        "C": "00H và 0DH",
-        "D": "04H và 09H"
+        "A": "$\\mathtt{09H}$ và $\\mathtt{04H}$",
+        "B": "$\\mathtt{0DH}$ và $\\mathtt{00H}$",
+        "C": "$\\mathtt{00H}$ và $\\mathtt{0DH}$",
+        "D": "$\\mathtt{04H}$ và $\\mathtt{09H}$"
       },
       "correct_answer": "D",
-      "explanation": "XCHG hoán đổi hai giá trị, nên AL = 04H và AH = 09H."
+      "explanation": "So sánh AL và AH trước lệnh ($t_0$) và sau lệnh ($t_1$). XCHG hoán đổi hai giá trị. $$\\begin{array}{c|cc}&\\mathrm{AL}&\\mathrm{AH}\\\\ \\hline t_0&\\mathtt{09H}&\\mathtt{04H}\\\\ t_1&\\mathtt{04H}&\\mathtt{09H}\\end{array}$$"
     },
     {
       "id": "ktmt-146",
@@ -2491,7 +2491,7 @@
         "D": "Bằng 0"
       },
       "correct_answer": "B",
-      "explanation": "Bốn bit 1 là số chẵn, nên cờ parity PF được đặt bằng 1."
+      "explanation": "PF xét số bit 1 trong tám bit thấp của kết quả. Có 4 bit 1 và $4\\bmod2=0$, nên đây là parity chẵn và $\\mathrm{PF}=1$."
     },
     {
       "id": "ktmt-147",
@@ -2502,13 +2502,13 @@
       ],
       "question": "Câu 147. Cho AL = 07H, CL = 05H. Sau MUL CL, AX nhận giá trị nào?",
       "options": {
-        "A": "000CH",
-        "B": "0035H",
-        "C": "0023H",
-        "D": "0002H"
+        "A": "$\\mathtt{000CH}$",
+        "B": "$\\mathtt{0035H}$",
+        "C": "$\\mathtt{0023H}$",
+        "D": "$\\mathtt{0002H}$"
       },
       "correct_answer": "C",
-      "explanation": "MUL CL tính AL × CL và ghi tích vào AX. 7 × 5 = 35₁₀ = 0023H."
+      "explanation": "MUL CL nhân không dấu hai toán hạng 8 bit là AL và CL, rồi ghi tích 16 bit vào AX. $$\\mathrm{AX}=7\\times5=35_{10}=\\boxed{\\mathtt{0023H}}$$"
     },
     {
       "id": "ktmt-148",
@@ -2517,15 +2517,15 @@
       "source_pages": [
         18
       ],
-      "question": "Câu 148. Kết quả của XOR giữa 1101 và 1001 là gì?",
+      "question": "Câu 148. Kết quả của XOR giữa $\\mathtt{1101}$ và $\\mathtt{1001}$ là gì?",
       "options": {
-        "A": "1111",
-        "B": "1101",
-        "C": "1001",
-        "D": "0100"
+        "A": "$\\mathtt{1111}$",
+        "B": "$\\mathtt{1101}$",
+        "C": "$\\mathtt{1001}$",
+        "D": "$\\mathtt{0100}$"
       },
       "correct_answer": "D",
-      "explanation": "XOR cho 1 tại các vị trí có hai bit khác nhau. 1101 XOR 1001 = 0100."
+      "explanation": "XOR cho 1 ở những cột có hai bit khác nhau. $$\\begin{array}{r|rrrr}A&1&1&0&1\\\\ B&1&0&0&1\\\\ \\hline A\\oplus B&0&1&0&0\\end{array}$$"
     },
     {
       "id": "ktmt-149",
@@ -2551,15 +2551,15 @@
       "source_pages": [
         18
       ],
-      "question": "Câu 150. Cho AL = 10110010. Sau SAR AL, 1, giá trị AL là gì?",
+      "question": "Câu 150. Cho AL = $\\mathtt{10110010}$. Sau SAR AL, 1, giá trị AL là gì?",
       "options": {
-        "A": "11011001",
-        "B": "01100100",
-        "C": "10110001",
-        "D": "01011001"
+        "A": "$\\mathtt{11011001}$",
+        "B": "$\\mathtt{01100100}$",
+        "C": "$\\mathtt{10110001}$",
+        "D": "$\\mathtt{01011001}$"
       },
       "correct_answer": "A",
-      "explanation": "SAR dịch phải và lặp lại bit dấu 1 ở bên trái, nên 10110010 → 11011001."
+      "explanation": "SAR dịch phải và sao chép bit dấu cũ vào bit cao nhất. $$\\boxed{1}\\mathtt{0110010}\\xrightarrow{\\mathrm{SAR}}\\boxed{1}\\mathtt{1011001}$$ Vì vậy AL là $\\mathtt{11011001}$."
     },
     {
       "id": "ktmt-151",
@@ -2593,7 +2593,7 @@
         "D": "Các track ở các bán kính khác nhau trên một mặt"
       },
       "correct_answer": "C",
-      "explanation": "Cylinder là tập hợp các track cùng bán kính trên các bề mặt đĩa."
+      "explanation": "Hình dung trục quay đi qua tâm của chồng mặt đĩa. Tại cùng bán kính $r$, mỗi mặt đĩa ($H_0$, $H_1$, …) đóng góp một track. $$\\begin{array}{c|c}H_0&\\text{track }r\\\\ H_1&\\text{track }r\\\\ \\vdots&\\vdots\\end{array}$$ Tập hợp các track thẳng hàng đó tạo thành một cylinder."
     },
     {
       "id": "ktmt-153",
@@ -2627,7 +2627,7 @@
         "D": "Cách sắp xếp các bit thành từ nhớ"
       },
       "correct_answer": "D",
-      "explanation": "Tổ chức bộ nhớ xem xét cách bố trí các bit thành từ nhớ và cách truy cập các từ đó."
+      "explanation": "Nếu bộ nhớ ghi $N\\times w$, nó được tổ chức thành $N$ từ, mỗi từ $w$ bit. Chẳng hạn $1024\\times8$ có 1.024 từ nhớ 8 bit."
     },
     {
       "id": "ktmt-155",
@@ -2644,7 +2644,7 @@
         "D": "Giảm"
       },
       "correct_answer": "D",
-      "explanation": "Các tầng thấp ưu tiên dung lượng lớn, dùng công nghệ có chi phí lưu trữ trên mỗi bit thấp hơn."
+      "explanation": "Càng xuống thấp trong phân cấp, chi phí cho mỗi bit thường giảm. $$\\mathrm{Reg}\\rightarrow\\text{cache}\\rightarrow\\text{RAM}\\rightarrow\\mathrm{SSD/HDD}$$ Đó cũng là chiều dung lượng thường tăng."
     },
     {
       "id": "ktmt-156",
@@ -2661,7 +2661,7 @@
         "D": "32"
       },
       "correct_answer": "A",
-      "explanation": "Bốn băng, mỗi băng cung cấp 8 bit, cho tổng cộng 4 × 8 = 32 bit đồng thời."
+      "explanation": "Mỗi băng đóng góp 8 bit vào cùng một từ trong một lần đọc. $$\\underbrace{8+8+8+8}_{4\\ \\text{băng}}=32\\ \\text{bit}$$ Do đó cần 4 băng hoạt động đồng thời."
     },
     {
       "id": "ktmt-157",
@@ -2678,7 +2678,7 @@
         "D": "512"
       },
       "correct_answer": "C",
-      "explanation": "Mỗi set có 4 line, nên số set là 128/4 = 32."
+      "explanation": "Một set chứa 4 line, nên chia tổng số line cho số line mỗi set. $$\\frac{128\\ \\text{line}}{4\\ \\text{line/set}}=\\boxed{32\\ \\text{set}}$$"
     },
     {
       "id": "ktmt-158",
@@ -2689,13 +2689,13 @@
       ],
       "question": "Câu 158. Giả sử thời gian kiểm tra cache là 2 ns, khi miss cần thêm 50 ns để lấy dữ liệu, tỷ lệ hit 90%. Thời gian truy cập trung bình là bao nhiêu?",
       "options": {
-        "A": "7 ns",
-        "B": "5 ns",
-        "C": "52 ns",
-        "D": "4,5 ns"
+        "A": "$7\\,\\mathrm{ns}$",
+        "B": "$5\\,\\mathrm{ns}$",
+        "C": "$52\\,\\mathrm{ns}$",
+        "D": "$4{,}5\\,\\mathrm{ns}$"
       },
       "correct_answer": "A",
-      "explanation": "Chi phí kiểm tra 2 ns áp dụng cho mọi lượt. Miss thêm 50 ns với xác suất 10%, nên trung bình là 2 + 0,10 × 50 = 7 ns."
+      "explanation": "Mọi lượt đều mất 2 ns tra cache. Chỉ 10% số lượt bị miss phải trả thêm 50 ns. $$\\begin{array}{c|c|c}&p&t\\\\ \\hline \\text{Hit}&90\\%&2\\ \\mathrm{ns}\\\\ \\text{Miss}&10\\%&52\\ \\mathrm{ns}\\end{array}$$ Trung bình là $0{,}9\\times2+0{,}1\\times52=\\boxed{7\\ \\mathrm{ns}}$."
     },
     {
       "id": "ktmt-159",
@@ -2729,7 +2729,7 @@
         "D": "Thời gian ghi dữ liệu vào PC"
       },
       "correct_answer": "A",
-      "explanation": "Độ trễ quay là thời gian chờ sector đích quay đến dưới đầu đọc."
+      "explanation": "Sau khi đầu đọc tới đúng track, nó vẫn phải đợi sector đích quay tới. Trong ba phần của thời gian đọc, đó là phần giữa. $$T_{\\rm read}\\approx T_{\\rm seek}+\\boxed{T_{\\rm rot}}+T_{\\rm transfer}$$ Với vị trí ban đầu ngẫu nhiên, độ trễ quay trung bình bằng nửa vòng quay."
     },
     {
       "id": "ktmt-161",
@@ -2746,7 +2746,7 @@
         "D": "Mạch Flip-Flop và thanh ghi"
       },
       "correct_answer": "A",
-      "explanation": "Laser chiếu lên bề mặt đĩa, còn hệ thấu kính và cảm biến thu tín hiệu ánh sáng phản xạ."
+      "explanation": "Tia laser chiếu lên đĩa. Hệ quang học dẫn ánh sáng phản xạ tới cảm biến để đọc dữ liệu. $$\\text{Laser}\\rightarrow\\boxed{\\mathrm{CD}}\\xrightarrow{\\text{reflection}}\\text{Sensor}$$"
     },
     {
       "id": "ktmt-162",
@@ -2763,7 +2763,7 @@
         "D": "Chỉ lưu parity trong thanh ghi CPU"
       },
       "correct_answer": "B",
-      "explanation": "RAID 5 phân bố các khối parity giữa các đĩa, giúp tránh dồn các lần ghi parity vào một đĩa riêng."
+      "explanation": "Trong RAID 5, vị trí chứa parity (P) thay đổi theo dải. Ví dụ với ba đĩa, $D_i$ là các khối dữ liệu. $$\\begin{array}{c|ccc}&\\text{Đĩa 0}&\\text{Đĩa 1}&\\text{Đĩa 2}\\\\ \\hline 1&D_0&D_1&P_1\\\\ 2&D_2&P_2&D_3\\\\ 3&P_3&D_4&D_5\\end{array}$$ Các lần ghi parity vì thế được phân bố trên nhiều đĩa."
     },
     {
       "id": "ktmt-163",
@@ -2797,7 +2797,7 @@
         "D": "Chỉ khi CPU khởi động lại"
       },
       "correct_answer": "A",
-      "explanation": "Một khối đã sửa phải được ghi về bộ nhớ trước khi dòng chứa khối đó được dùng để thay thế."
+      "explanation": "Trong write-back, một lần ghi vào cache đánh dấu dòng đã thay đổi bằng bit dirty. Trước khi dùng dòng ấy cho khối mới, cache phải ghi trả khối cũ. $$\\boxed{\\text{Dòng dirty}}\\xrightarrow{\\text{write-back}}\\boxed{\\mathrm{RAM}}$$"
     },
     {
       "id": "ktmt-165",
@@ -2848,7 +2848,7 @@
         "D": "6"
       },
       "correct_answer": "B",
-      "explanation": "Offset cần log₂16 = 4 bit, chỉ số set cần log₂64 = 6 bit. Tag còn 20 − 4 − 6 = 10 bit."
+      "explanation": "Một line có 16 byte nên cần $\\log_2 16=4$ bit chọn byte. Có 64 set nên cần $\\log_2 64=6$ bit chọn set. $$\\boxed{\\underbrace{\\mathrm{Tag}}_{10}\\mid\\underbrace{\\mathrm{Set}}_{6}\\mid\\underbrace{\\mathrm{Offset}}_{4}}$$ Tag nhận $20-6-4=\\boxed{10}$ bit. Hai way được so tag trong cùng set."
     },
     {
       "id": "ktmt-168",
@@ -2865,7 +2865,7 @@
         "D": "1"
       },
       "correct_answer": "C",
-      "explanation": "Mỗi way cung cấp một line trong mỗi set, nên cache 4-way có 4 line mỗi set."
+      "explanation": "Cache 4-way có bốn vị trí đặt khối trong mỗi set. $$1\\ \\mathrm{set}\\quad\\boxed{L_0\\mid L_1\\mid L_2\\mid L_3}$$ Mỗi $L_i$ là một line."
     },
     {
       "id": "ktmt-169",
@@ -2899,7 +2899,7 @@
         "D": "Bộ giải mã địa chỉ RAM"
       },
       "correct_answer": "C",
-      "explanation": "SAN cung cấp lưu trữ mức khối. Máy chủ dùng các khối đó để tổ chức và quản lý hệ thống tập tin."
+      "explanation": "SAN cung cấp giao diện mức khối. Hệ thống tập tin chạy trên máy chủ, nơi tên tệp và vị trí trong tệp được đổi thành yêu cầu khối. $$\\boxed{\\mathrm{Host}}\\xrightarrow{\\text{block I/O}}\\boxed{\\mathrm{SAN}}$$"
     },
     {
       "id": "ktmt-171",
@@ -2916,7 +2916,7 @@
         "D": "95%"
       },
       "correct_answer": "B",
-      "explanation": "Tỷ lệ hit là số lần hit chia tổng số lần truy cập: 80/100 = 80%."
+      "explanation": "Lấy số lần tìm thấy dữ liệu trong cache chia cho tổng số lần truy cập. $$h=\\frac{80}{100}=0{,}8=\\boxed{80\\%}$$"
     },
     {
       "id": "ktmt-172",
@@ -2925,15 +2925,15 @@
       "source_pages": [
         21
       ],
-      "question": "Câu 172. Cho thời gian truy cập trung bình 2 ms, tốc độ truyền 2 Mbit/s. Theo TN = TA + N/R, đọc 8000 bit cần bao lâu?",
+      "question": "Câu 172. Cho thời gian truy cập trung bình 2 ms, tốc độ truyền 2 Mbit/s. Theo $T_N=T_A+\\frac{N}{R}$, đọc 8000 bit cần bao lâu?",
       "options": {
-        "A": "2 ms",
-        "B": "4 ms",
-        "C": "10 ms",
-        "D": "6 ms"
+        "A": "$2\\,\\mathrm{ms}$",
+        "B": "$4\\,\\mathrm{ms}$",
+        "C": "$10\\,\\mathrm{ms}$",
+        "D": "$6\\,\\mathrm{ms}$"
       },
       "correct_answer": "D",
-      "explanation": "Truyền 8.000 bit ở 2.000.000 bit/s mất 4 ms. Cộng 2 ms truy cập được 6 ms."
+      "explanation": "Tách thời gian chờ truy cập và thời gian truyền. Vì $R$ đã tính theo bit/s, tử số cũng dùng bit. $$\\begin{aligned}T_{\\text{truyền}}&=\\frac{8\\,000}{2\\,000\\,000}\\ \\mathrm{s}=4\\ \\mathrm{ms}\\\\ T_N&=2\\ \\mathrm{ms}+4\\ \\mathrm{ms}=\\boxed{6\\ \\mathrm{ms}}\\end{aligned}$$"
     },
     {
       "id": "ktmt-173",
@@ -2967,7 +2967,7 @@
         "D": "Tính địa chỉ CHS của đĩa từ"
       },
       "correct_answer": "A",
-      "explanation": "Khối có thể nằm ở bất kỳ dòng nào, nên tra cứu nhanh thường đòi hỏi so sánh song song các tag."
+      "explanation": "Với ánh xạ liên kết toàn phần, một khối có thể nằm ở bất kỳ line nào. Khi tra nhanh, cùng một tag phải được so với nhiều tag song song. $$\\mathrm{hit}=\\mathrm{match}_0\\lor\\mathrm{match}_1\\lor\\cdots$$ Mỗi phép so sánh cần phần cứng, và line khớp phải hợp lệ."
     },
     {
       "id": "ktmt-175",
@@ -3001,7 +3001,7 @@
         "D": "Mỗi chip có một không gian địa chỉ hoàn toàn khác nhau"
       },
       "correct_answer": "C",
-      "explanation": "Các chip nhận chung địa chỉ để cung cấp những nhóm bit khác nhau của cùng một từ nhớ."
+      "explanation": "Ghép chip để mở rộng độ dài từ thì cùng một địa chỉ phải chọn đồng thời một từ trên mỗi chip. Ví dụ ghép hai chip rộng 4 bit. $$\\underbrace{D_7\\ldots D_4}_{\\text{chip 1}}\\mid\\underbrace{D_3\\ldots D_0}_{\\text{chip 0}}$$ Hai nhóm bit ghép thành một từ 8 bit."
     },
     {
       "id": "ktmt-177",
@@ -3018,7 +3018,7 @@
         "D": "Khối được đưa vào sớm nhất trong phạm vi xét"
       },
       "correct_answer": "D",
-      "explanation": "FIFO chọn khối vào sớm nhất trong tập hoặc phạm vi đang xét, theo thứ tự nạp."
+      "explanation": "Giả sử ba khối vào set theo thứ tự A, B, C. Khi set đầy và cần chỗ cho D, FIFO loại khối vào đầu tiên. $$[A,B,C]\\xrightarrow{+D}[B,C,D]$$"
     },
     {
       "id": "ktmt-178",
@@ -3069,7 +3069,7 @@
         "D": "Luôn bằng 0"
       },
       "correct_answer": "C",
-      "explanation": "Các tầng thấp thường có chi phí mỗi bit thấp hơn nên có thể bố trí dung lượng lớn hơn."
+      "explanation": "Thứ tự đi xuống trong phân cấp bộ nhớ có thể minh họa bằng $\\mathrm{Reg}\\rightarrow\\text{cache}\\rightarrow\\text{RAM}\\rightarrow\\mathrm{SSD/HDD}$. Những tầng sau thường có dung lượng lớn hơn."
     },
     {
       "id": "ktmt-181",
@@ -3086,7 +3086,7 @@
         "D": "Thời gian xóa cache"
       },
       "correct_answer": "C",
-      "explanation": "Seek time là thời gian đầu đọc/ghi di chuyển đến track đích."
+      "explanation": "Seek là thời gian dịch đầu đọc theo bán kính đến track đích. Đợi một sector quay đến dưới đầu đọc là giai đoạn sau. $$\\text{seek}\\longrightarrow\\text{rotation}\\longrightarrow\\text{transfer}$$"
     },
     {
       "id": "ktmt-182",
@@ -3137,7 +3137,7 @@
         "D": "Để chọn dung lượng bộ nhớ chính"
       },
       "correct_answer": "B",
-      "explanation": "Khi mọi line trong set đã bận, chính sách thay thế chọn line bị đẩy ra để nạp khối mới."
+      "explanation": "Ví dụ khối cần nạp ánh xạ vào set 2 của cache 2-way. $$\\text{Set 2}\\quad\\boxed{A\\mid B}\\quad\\leftarrow C$$ Nếu cả A và B đều hợp lệ, chính sách thay thế phải chọn một trong hai vị trí này."
     },
     {
       "id": "ktmt-185",
@@ -3154,7 +3154,7 @@
         "D": "20 triệu"
       },
       "correct_answer": "A",
-      "explanation": "Nếu mỗi chu kỳ nhớ truyền một lần, tốc độ lý tưởng là 1/(20 × 10⁻⁹ s) = 50 triệu lần/s."
+      "explanation": "Mỗi lần truyền chiếm một chu kỳ nhớ. Lấy nghịch đảo thời gian chu kỳ, sau khi đổi nano giây sang giây. $$\\frac{1}{20\\times10^{-9}\\ \\mathrm{s}}=50\\times10^6\\ \\mathrm{s}^{-1}$$ Tốc độ lý tưởng là 50 triệu lần truyền mỗi giây."
     },
     {
       "id": "ktmt-186",
@@ -3205,7 +3205,7 @@
         "D": "16"
       },
       "correct_answer": "C",
-      "explanation": "Chỉ số dòng dùng log₂256 = 8 bit, offset dùng log₂16 = 4 bit. Tag có 24 − 8 − 4 = 12 bit."
+      "explanation": "Một địa chỉ có 24 bit. Có $256=2^8$ line và $16=2^4$ byte mỗi line. $$\\boxed{\\underbrace{\\mathrm{Tag}}_{12}\\mid\\underbrace{\\mathrm{Line}}_{8}\\mid\\underbrace{\\mathrm{Offset}}_{4}}$$ Số bit tag là $24-8-4=\\boxed{12}$."
     },
     {
       "id": "ktmt-189",
@@ -3216,13 +3216,13 @@
       ],
       "question": "Câu 189. Chip nhớ có 12 đường địa chỉ và 16 đường dữ liệu, mỗi địa chỉ ứng với một từ. Dung lượng là bao nhiêu?",
       "options": {
-        "A": "4 KiB",
-        "B": "32 KiB",
-        "C": "16 KiB",
-        "D": "8 KiB"
+        "A": "$4\\,\\mathrm{KiB}$",
+        "B": "$32\\,\\mathrm{KiB}$",
+        "C": "$16\\,\\mathrm{KiB}$",
+        "D": "$8\\,\\mathrm{KiB}$"
       },
       "correct_answer": "D",
-      "explanation": "Có 2¹² = 4.096 địa chỉ và mỗi địa chỉ chứa 16 bit = 2 byte. Tổng là 8.192 byte = 8 KiB."
+      "explanation": "Mười hai đường địa chỉ chọn được $2^{12}$ từ. Mỗi từ có 16 bit, tức 2 byte. $$\\begin{aligned}C&=2^{12}\\times2\\ \\text{byte}\\\\ &=8\\,192\\ \\text{byte}=\\boxed{8\\ \\mathrm{KiB}}\\end{aligned}$$"
     },
     {
       "id": "ktmt-190",
@@ -3239,7 +3239,7 @@
         "D": "Khối có số lần truy cập nhiều nhất"
       },
       "correct_answer": "C",
-      "explanation": "LRU chọn khối có lần truy cập gần nhất xảy ra lâu nhất so với các khối còn lại."
+      "explanation": "Ví dụ trong một set, CPU lần lượt dùng A, B rồi lại dùng A. $$A\\longrightarrow B\\longrightarrow A$$ Khi cần thay một trong hai khối, LRU loại B vì lần dùng B gần nhất đã xa hơn lần dùng A."
     },
     {
       "id": "ktmt-191",
@@ -3256,7 +3256,7 @@
         "D": "2"
       },
       "correct_answer": "A",
-      "explanation": "Hai bit đầu vào tạo 2² = 4 tổ hợp, tương ứng 4 đầu ra chọn."
+      "explanation": "Hai bit đầu vào có bốn tổ hợp khác nhau. $$\\mathtt{00},\\ \\mathtt{01},\\ \\mathtt{10},\\ \\mathtt{11}$$ Mỗi tổ hợp chọn một trong $2^2=4$ đầu ra."
     },
     {
       "id": "ktmt-192",
@@ -3358,7 +3358,7 @@
         "D": "Sao chép dữ liệu giữa các đĩa (Mirroring)"
       },
       "correct_answer": "D",
-      "explanation": "RAID 1 lưu bản sao dữ liệu trên các đĩa, cho phép đọc bản còn lại khi một đĩa hỏng."
+      "explanation": "RAID 1 ghi cùng một khối lên hai đĩa trong một cặp gương. $$\\begin{array}{c|cc}&\\text{Đĩa 0}&\\text{Đĩa 1}\\\\ \\hline \\text{Khối}&D_0&D_0\\end{array}$$ Khi một đĩa hỏng, bản sao trên đĩa còn lại vẫn đọc được."
     },
     {
       "id": "ktmt-198",
@@ -3375,7 +3375,7 @@
         "D": "4"
       },
       "correct_answer": "D",
-      "explanation": "Mỗi chip có 2K từ 8 bit. Cần 8K/2K = 4 chip để tăng số từ và giữ độ rộng 8 bit."
+      "explanation": "Độ rộng mỗi chip đã bằng độ rộng từ cần có là 8 bit. Chỉ cần tăng số địa chỉ. $$\\frac{8\\mathrm K\\ \\text{word}}{2\\mathrm K\\ \\text{word/chip}}=\\boxed{4\\ \\text{chip}}$$ Mỗi chip phụ trách một dải địa chỉ."
     },
     {
       "id": "ktmt-199",
@@ -3392,7 +3392,7 @@
         "D": "6"
       },
       "correct_answer": "B",
-      "explanation": "Cần 5 bit để chọn một trong 32 byte của dòng vì 2⁵ = 32."
+      "explanation": "Offset chọn một byte bên trong line. Cần đủ mẫu bit cho các vị trí từ 0 đến 31. $$2^b=32\\quad\\Rightarrow\\quad b=\\log_2 32=\\boxed{5}$$"
     },
     {
       "id": "ktmt-200",
@@ -3420,13 +3420,13 @@
       ],
       "question": "Câu 201. Giả sử một track có 120 sector dữ liệu, mỗi sector 512 byte. Dung lượng dữ liệu của track là bao nhiêu?",
       "options": {
-        "A": "30 KiB",
-        "B": "512 KiB",
-        "C": "60 KiB",
-        "D": "120 KiB"
+        "A": "$30\\,\\mathrm{KiB}$",
+        "B": "$512\\,\\mathrm{KiB}$",
+        "C": "$60\\,\\mathrm{KiB}$",
+        "D": "$120\\,\\mathrm{KiB}$"
       },
       "correct_answer": "C",
-      "explanation": "Dung lượng là 120 × 512 = 61.440 byte. Chia cho 1.024 được 60 KiB."
+      "explanation": "Nhân số sector trên track với dữ liệu trong một sector, rồi chia cho 1.024 để đổi byte sang KiB. $$120\\times512=61\\,440\\ \\text{byte}=60\\ \\mathrm{KiB}$$"
     },
     {
       "id": "ktmt-202",
@@ -3443,7 +3443,7 @@
         "D": "Địa chỉ byte vật lý của mô-đun RAM"
       },
       "correct_answer": "C",
-      "explanation": "NAS cung cấp truy cập ở mức tệp. File được nhận diện bằng tên hoặc đường dẫn, còn độ lệch chỉ vị trí dữ liệu trong file."
+      "explanation": "NAS cung cấp giao diện mức tệp. Ví dụ một yêu cầu có thể chỉ ra cặp $(\\text{file name},\\ \\text{byte offset})$ để thiết bị tìm dữ liệu trong hệ thống tập tin."
     },
     {
       "id": "ktmt-203",
@@ -3460,7 +3460,7 @@
         "D": "Chỉ thanh ghi PC"
       },
       "correct_answer": "C",
-      "explanation": "Với write-through, lần ghi trúng cache cập nhật dòng cache và gửi cùng thay đổi xuống bộ nhớ chính."
+      "explanation": "Khi write-through ghi trúng cache, dòng cache được cập nhật và lần ghi cũng được gửi xuống bộ nhớ chính. $$\\text{Ghi}\\longrightarrow\\boxed{\\text{Cache}}\\longrightarrow\\boxed{\\mathrm{RAM}}$$"
     },
     {
       "id": "ktmt-204",
@@ -3494,7 +3494,7 @@
         "D": "5"
       },
       "correct_answer": "D",
-      "explanation": "Chỉ số set là 29 mod 8 = 5."
+      "explanation": "Chia số khối cho số set rồi lấy phần dư. $$29=3\\times8+\\boxed{5}$$ Khối 29 ánh xạ vào set 5 vì các set được đánh số từ 0."
     },
     {
       "id": "ktmt-206",
@@ -3630,7 +3630,7 @@
         "D": "Dữ liệu cần truy cập có trong cache"
       },
       "correct_answer": "D",
-      "explanation": "Cache hit xảy ra khi cache đã có khối hợp lệ mang tag khớp với địa chỉ yêu cầu."
+      "explanation": "Cache hit cần một line hợp lệ có tag trùng với tag đang tìm trong set được chọn. $$\\mathrm{hit}=(V=1)\\land (\\mathrm{tag}_{\\text{line}}=\\mathrm{tag}_{\\text{yêu cầu}})$$"
     },
     {
       "id": "ktmt-214",
@@ -3664,7 +3664,7 @@
         "D": "Số cổng I/O và số lần truyền"
       },
       "correct_answer": "B",
-      "explanation": "Dung lượng bit bằng số từ nhớ nhân số bit trong mỗi từ nhớ."
+      "explanation": "Nếu có $N$ từ và mỗi từ chứa $w$ bit thì dung lượng bộ nhớ là $C=N\\times w$ bit. Ví dụ $1024\\times8=8192$ bit."
     },
     {
       "id": "ktmt-216",
@@ -3681,7 +3681,7 @@
         "D": "4"
       },
       "correct_answer": "D",
-      "explanation": "Giữ nguyên 2K địa chỉ và ghép song song 16/4 = 4 chip để mỗi địa chỉ có 16 bit."
+      "explanation": "Mọi chip nhận chung một trong 2K địa chỉ. Mỗi chip đóng góp 4 bit cho cùng một từ. $$\\underbrace{4+4+4+4}_{4\\ \\text{chip}}=16\\ \\text{bit}$$"
     },
     {
       "id": "ktmt-217",
@@ -3698,7 +3698,7 @@
         "D": "Toàn bộ chương trình đang chạy"
       },
       "correct_answer": "C",
-      "explanation": "Một lần đọc miss thường nạp cả khối chứa địa chỉ cần đọc để khai thác tính cục bộ không gian."
+      "explanation": "Ví dụ line rộng 16 byte và CPU cần byte tại $\\mathtt{23H}$. Khi miss, cache nạp khối chứa cả dải $\\mathtt{20H}$ đến $\\mathtt{2FH}$, rồi trả byte có offset 3."
     },
     {
       "id": "ktmt-218",
@@ -3715,7 +3715,7 @@
         "D": "Địa chỉ vật lý lớn nhất"
       },
       "correct_answer": "A",
-      "explanation": "LFU là Least Frequently Used, chọn khối có bộ đếm số lần truy cập thấp nhất."
+      "explanation": "LFU so số lần truy cập trong các khối có thể thay. Ví dụ với $f(A)=5$, $f(B)=2$ và $f(C)=7$, LFU loại B vì bộ đếm của B nhỏ nhất."
     },
     {
       "id": "ktmt-219",
@@ -3732,7 +3732,7 @@
         "D": "Dòng 7"
       },
       "correct_answer": "B",
-      "explanation": "Ánh xạ trực tiếp lấy số khối modulo số dòng. 35 mod 16 = 3."
+      "explanation": "Ánh xạ trực tiếp lấy phần dư khi chia số khối cho số dòng. $$35=2\\times16+\\boxed{3}$$ Vì vậy khối 35 chỉ có thể đặt ở dòng 3."
     },
     {
       "id": "ktmt-220",
@@ -3749,7 +3749,7 @@
         "D": "4"
       },
       "correct_answer": "A",
-      "explanation": "Cần 4 nhóm để tăng từ 1K lên 4K từ và 4 chip mỗi nhóm để tăng độ rộng từ 4 lên 16 bit, tổng là 16 chip."
+      "explanation": "Mở rộng theo cả hai chiều của mô-đun. $$\\begin{aligned}N_{\\text{nhóm}}&=4\\mathrm K/1\\mathrm K=4\\\\ N_{\\text{chip/nhóm}}&=16/4=4\\\\ N_{\\text{chip}}&=4\\times4=\\boxed{16}\\end{aligned}$$"
     },
     {
       "id": "ktmt-221",
@@ -3766,7 +3766,7 @@
         "D": "Một parity độc lập thứ hai"
       },
       "correct_answer": "D",
-      "explanation": "RAID 6 bổ sung parity độc lập thứ hai, nhờ đó chịu được lỗi đồng thời của hai đĩa."
+      "explanation": "Trong mỗi dải, RAID 6 lưu hai khối kiểm tra độc lập P và Q. $$\\underbrace{D_0\\quad D_1\\quad\\cdots}_{\\mathrm{data}}\\quad\\boxed{P}\\quad\\boxed{Q}$$ Hai quan hệ độc lập cho phép phục hồi khi hai đĩa cùng hỏng."
     },
     {
       "id": "ktmt-222",
@@ -3783,7 +3783,7 @@
         "D": "Không có dung lượng dư thừa"
       },
       "correct_answer": "D",
-      "explanation": "RAID 0 chỉ phân dải dữ liệu qua các đĩa và không dành dung lượng cho bản sao hay parity."
+      "explanation": "RAID 0 phân dải dữ liệu. Với hai đĩa, các khối có thể xen kẽ như sau. $$\\begin{array}{c|cc}&\\text{Đĩa 0}&\\text{Đĩa 1}\\\\ \\hline 1&D_0&D_1\\\\ 2&D_2&D_3\\end{array}$$ Mọi vị trí đều chứa dữ liệu, nên dung lượng dư cho phục hồi là 0."
     },
     {
       "id": "ktmt-223",
@@ -3800,7 +3800,7 @@
         "D": "Số thứ tự của thanh ghi CPU"
       },
       "correct_answer": "A",
-      "explanation": "Tag phân biệt các khối bộ nhớ chính có thể nằm trong cùng dòng hoặc set cache."
+      "explanation": "Ví dụ cache ánh xạ trực tiếp có 8 dòng. Khối 3 và khối 11 đều vào dòng 3 vì $3\\bmod8=11\\bmod8=3$. Chỉ số dòng giống nhau, còn tag phân biệt khối nào đang ở đó."
     },
     {
       "id": "ktmt-224",
@@ -3817,7 +3817,7 @@
         "D": "Một dòng phụ thuộc vào giá trị dữ liệu của khối."
       },
       "correct_answer": "C",
-      "explanation": "Mỗi số khối quy về một dòng cố định, thường theo công thức số khối modulo số dòng cache."
+      "explanation": "Nếu cache có $L$ dòng, khối số $j$ luôn được đặt vào dòng $j\\bmod L$. Vì phần dư chỉ có một giá trị nên ánh xạ trực tiếp chỉ có một dòng đích."
     },
     {
       "id": "ktmt-225",
@@ -3834,7 +3834,7 @@
         "D": "1024 dòng"
       },
       "correct_answer": "C",
-      "explanation": "Theo quy ước dung lượng cache của đề, 8 KB = 8.192 byte. Số dòng là 8.192/64 = 128."
+      "explanation": "Theo quy ước của đề, 8 KB cache bằng $8\\times1024$ byte dữ liệu. $$\\frac{8\\times1024\\ \\text{byte}}{64\\ \\text{byte/dòng}}=\\boxed{128\\ \\text{dòng}}$$"
     },
     {
       "id": "ktmt-226",
@@ -3851,7 +3851,7 @@
         "D": "Số giao dịch bus trong một giây"
       },
       "correct_answer": "A",
-      "explanation": "Độ rộng bus dữ liệu là số bit có thể truyền song song mỗi lần, tương ứng số đường dữ liệu."
+      "explanation": "Trên bus dữ liệu song song, mỗi đường mang một bit tại một thời điểm. Với $w$ đường, độ rộng là $w$ bit và một lần truyền đầy đủ mang $w/8$ byte nếu $w$ chia hết cho 8."
     },
     {
       "id": "ktmt-227",
@@ -3868,7 +3868,7 @@
         "D": "Bộ điều khiển ngắt"
       },
       "correct_answer": "C",
-      "explanation": "Cần mạch chuyển đổi giữa dãy bit truyền lần lượt và nhóm bit truyền song song, tùy hướng truyền."
+      "explanation": "Bộ chuyển đổi nhận một nhóm bit song song rồi lần lượt đẩy từng bit lên đường nối tiếp. Ví dụ nếu gửi bit cao trước, nhóm 1011 thành chuỗi theo thời gian. $$\\boxed{\\mathtt{1011}}\\longrightarrow 1\\rightarrow0\\rightarrow1\\rightarrow1$$ Ở chiều nhận, mạch ghép các bit trở lại thành nhóm."
     },
     {
       "id": "ktmt-228",
@@ -3885,7 +3885,7 @@
         "D": "DMAC chỉ quản lý thứ tự ngắt mà không trao đổi dữ liệu."
       },
       "correct_answer": "A",
-      "explanation": "CPU thiết lập giao dịch, sau đó bộ điều khiển DMA chuyển dữ liệu giữa I/O và bộ nhớ mà CPU không phải chép từng đơn vị."
+      "explanation": "CPU thiết lập địa chỉ, số lượng và hướng truyền. Sau đó DMA phụ trách trao đổi giữa thiết bị và RAM. $$\\begin{aligned}\\mathrm{CPU}&\\xrightarrow{\\rm setup}\\mathrm{DMAC}\\\\ \\mathrm{I/O}&\\xleftrightarrow{\\mathrm{DMA}}\\mathrm{RAM}\\end{aligned}$$ CPU không cần chép từng đơn vị dữ liệu qua thanh ghi của nó."
     },
     {
       "id": "ktmt-229",
@@ -3936,7 +3936,7 @@
         "D": "Bộ nhớ cache trực tiếp"
       },
       "correct_answer": "B",
-      "explanation": "Mô-đun I/O gửi lệnh điều khiển, còn logic trên thiết bị diễn giải lệnh và thực hiện thao tác tương ứng."
+      "explanation": "Mô-đun I/O gửi yêu cầu tới logic điều khiển của thiết bị. Khối này diễn giải lệnh và điều khiển phần cứng tương ứng. $$\\text{Mô-đun I/O}\\xrightarrow{\\mathrm{inst}}\\boxed{\\text{Device logic}}$$"
     },
     {
       "id": "ktmt-232",
@@ -3970,7 +3970,7 @@
         "D": "Truyền tín hiệu yêu cầu ghi bộ nhớ."
       },
       "correct_answer": "C",
-      "explanation": "Bus địa chỉ xác định ô nhớ hoặc cổng I/O là đối tượng của giao dịch."
+      "explanation": "Khi đọc bộ nhớ, bus địa chỉ mang giá trị $a$ để chọn ô cần đọc. Sau đó bus dữ liệu mới mang nội dung $\\mathrm{Mem}[a]$ về CPU."
     },
     {
       "id": "ktmt-234",
@@ -3981,13 +3981,13 @@
       ],
       "question": "Câu 234. Đĩa có 4 head và 32 sector/track, C và H từ 0, S từ 1. LBA = 70 tương ứng CHS nào?",
       "options": {
-        "A": "(0, 2, 7)",
-        "B": "(0, 3, 7)",
-        "C": "(1, 2, 7)",
-        "D": "(0, 2, 6)"
+        "A": "$(0, 2, 7)$",
+        "B": "$(0, 3, 7)$",
+        "C": "$(1, 2, 7)$",
+        "D": "$(0, 2, 6)$"
       },
       "correct_answer": "A",
-      "explanation": "Mỗi cylinder có 4 × 32 = 128 sector. LBA 70 cho C = 0, H = 70 chia nguyên cho 32 = 2, S = (70 mod 32) + 1 = 7."
+      "explanation": "Một cylinder có $4\\times32=128$ sector. Chia LBA cho 128 để tìm cylinder, rồi chia phần dư cho 32 để tìm head và sector. $$\\begin{aligned}70&=0\\times128+70\\\\ 70&=2\\times32+6\\\\ (C,H,S)&=(0,2,6+1)=\\boxed{(0,2,7)}\\end{aligned}$$ Cộng 1 ở bước cuối vì sector bắt đầu từ 1."
     },
     {
       "id": "ktmt-235",
@@ -4021,7 +4021,7 @@
         "D": "Một đường truyền dùng chung cho từng bit theo thứ tự"
       },
       "correct_answer": "C",
-      "explanation": "Muốn gửi nhiều bit cùng thời điểm, truyền song song dùng nhiều đường dữ liệu song song."
+      "explanation": "Ví dụ gửi nhóm 1011 trên bốn đường song song. Tại cùng thời điểm, mỗi đường mang một bit. $$\\begin{array}{cccc}D_3&D_2&D_1&D_0\\\\ \\hline 1&0&1&1\\end{array}$$ Trên một đường nối tiếp, bốn bit đi lần lượt."
     },
     {
       "id": "ktmt-237",
@@ -4038,7 +4038,7 @@
         "D": "Lưu mã điều khiển thay cho khối logic điều khiển"
       },
       "correct_answer": "C",
-      "explanation": "Bộ đệm giữ dữ liệu tạm thời, giúp bù chênh lệch tốc độ giữa thiết bị và mô-đun I/O."
+      "explanation": "Bộ đệm giữ tạm dữ liệu khi hai bên làm việc ở tốc độ khác nhau. $$\\text{Device}\\longleftrightarrow\\boxed{\\text{Buffer}}\\longleftrightarrow\\mathrm{I/O}$$"
     },
     {
       "id": "ktmt-238",
@@ -4055,7 +4055,7 @@
         "D": "Thanh ghi SP"
       },
       "correct_answer": "C",
-      "explanation": "USB hub tạo thêm các cổng USB hạ lưu từ một kết nối USB phía máy chủ."
+      "explanation": "USB hub chia một kết nối phía máy chủ thành nhiều cổng hạ lưu để gắn thiết bị. $$\\text{Host}\\rightarrow\\boxed{\\text{Hub}}\\rightarrow\\begin{cases}\\text{Bàn phím}\\\\ \\text{Mouse}\\end{cases}$$"
     },
     {
       "id": "ktmt-239",
@@ -4089,7 +4089,7 @@
         "D": "Khởi động lại CPU"
       },
       "correct_answer": "A",
-      "explanation": "Trong mô hình đếm số đơn vị còn lại của đề, bộ đếm về 0 khi truyền xong và DMAC gửi ngắt báo CPU."
+      "explanation": "Trong mô hình đếm của đề, $N$ là số word còn lại. Khi $N=0$, DMAC đã truyền xong và gửi ngắt báo CPU. $$\\mathrm{DMAC}\\xrightarrow{\\text{ngắt hoàn tất}}\\mathrm{CPU}$$"
     },
     {
       "id": "ktmt-241",
@@ -4100,13 +4100,13 @@
       ],
       "question": "Câu 241. Với PCI 32 bit, xung 33 MHz, giả sử mỗi chu kỳ truyền đủ 32 bit và không có overhead. Băng thông lý tưởng là bao nhiêu?",
       "options": {
-        "A": "33 MB/s",
-        "B": "132 MB/s",
-        "C": "66 MB/s",
-        "D": "264 MB/s"
+        "A": "$33\\,\\mathrm{MB/s}$",
+        "B": "$132\\,\\mathrm{MB/s}$",
+        "C": "$66\\,\\mathrm{MB/s}$",
+        "D": "$264\\,\\mathrm{MB/s}$"
       },
       "correct_answer": "B",
-      "explanation": "32 bit = 4 byte mỗi chu kỳ. Băng thông lý tưởng là 33 triệu × 4 = 132 MB/s."
+      "explanation": "PCI truyền đủ 32 bit trong mỗi chu kỳ theo giả thiết của đề. Đổi sang 4 byte trước khi nhân với tần số. $$\\begin{aligned}32\\ \\text{bit}&=4\\ \\text{byte}\\\\ B&=33\\times10^6\\times4\\ \\text{byte/s}\\\\ &=\\boxed{132\\ \\mathrm{MB/s}}\\end{aligned}$$"
     },
     {
       "id": "ktmt-242",
@@ -4123,7 +4123,7 @@
         "D": "Yêu cầu quyền điều khiển bus"
       },
       "correct_answer": "D",
-      "explanation": "BRQ là tín hiệu một mô-đun phát để xin quyền làm chủ bus."
+      "explanation": "BRQ đi từ mô-đun muốn làm chủ bus đến bộ phân xử. BGT đi theo chiều ngược lại khi yêu cầu được chấp thuận. $$\\text{Mô-đun}\\xrightarrow{\\mathrm{BRQ}}\\text{Arbiter}$$"
     },
     {
       "id": "ktmt-243",
@@ -4140,7 +4140,7 @@
         "D": "Xác nhận đã chấp nhận ngắt"
       },
       "correct_answer": "C",
-      "explanation": "BGT là tín hiệu báo quyền sử dụng bus được cấp cho mô-đun yêu cầu."
+      "explanation": "BGT là tín hiệu cấp quyền sau khi bộ phân xử chọn một mô-đun. $$\\text{Arbiter}\\xrightarrow{\\mathrm{BGT}}\\text{Mô-đun}$$ Mô-đun nhận quyền mới được bắt đầu giao dịch trên bus."
     },
     {
       "id": "ktmt-244",
@@ -4191,7 +4191,7 @@
         "D": "Hai đường chọn sector"
       },
       "correct_answer": "B",
-      "explanation": "Cáp USB bốn dây kiểu này có cặp dữ liệu D+ và D−, dây nguồn VBUS và dây mass GND."
+      "explanation": "Bốn dây của sơ đồ USB trong đề được chia thành hai cặp chức năng. $$\\underbrace{\\mathrm{D+}\\quad\\mathrm{D-}}_{\\text{data}}\\qquad\\underbrace{\\mathrm{VBUS}\\quad\\mathrm{GND}}_{\\text{nguồn và mass}}$$"
     },
     {
       "id": "ktmt-247",
@@ -4208,7 +4208,7 @@
         "D": "111"
       },
       "correct_answer": "A",
-      "explanation": "Bộ đếm số word còn lại giảm từ 80 xuống 80 − 31 = 49."
+      "explanation": "Mỗi word truyền xong làm bộ đếm giảm một đơn vị. $$80-31=\\boxed{49\\ \\mathrm{word}}$$"
     },
     {
       "id": "ktmt-248",
@@ -4242,7 +4242,7 @@
         "D": "Memory interleaving"
       },
       "correct_answer": "A",
-      "explanation": "Một cổng nối trực tiếp với một thiết bị là kết nối điểm-điểm (point-to-point)."
+      "explanation": "Trong kết nối điểm-điểm, một cổng trao đổi trực tiếp với đúng một thiết bị. $$\\boxed{\\text{Port}}\\longleftrightarrow\\boxed{\\text{Device}}$$"
     },
     {
       "id": "ktmt-250",
@@ -4259,7 +4259,7 @@
         "D": "Tốc độ quay đĩa"
       },
       "correct_answer": "C",
-      "explanation": "Bus đồng bộ quy định thời điểm truyền và lấy mẫu tín hiệu dựa trên các chu kỳ của xung nhịp chung."
+      "explanation": "Bus đồng bộ dùng xung nhịp chung làm mốc. Nếu chu kỳ là $T$, các cạnh cùng loại kế tiếp xuất hiện tại $t_0$, $t_0+T$, $t_0+2T$, … Hai bên dựa vào các mốc đó để đặt và lấy mẫu tín hiệu."
     },
     {
       "id": "ktmt-251",
@@ -4276,7 +4276,7 @@
         "D": "Dựa vào việc hoàn tất sự kiện trước"
       },
       "correct_answer": "D",
-      "explanation": "Bus bất đồng bộ thường dùng bắt tay. Bên nhận xác nhận bước hiện tại để bên gửi có thể tiếp tục bước kế tiếp."
+      "explanation": "Bên gửi (TX) phát yêu cầu REQ. Bên nhận (RX) phản hồi bằng tín hiệu xác nhận ACK khi đã sẵn sàng. $$\\begin{aligned}\\mathrm{TX}&\\xrightarrow{\\mathrm{REQ}}\\mathrm{RX}\\\\ \\mathrm{TX}&\\xleftarrow{\\mathrm{ACK}}\\mathrm{RX}\\end{aligned}$$ Việc hoàn tất bước trước cho phép giao dịch chuyển sang bước sau."
     },
     {
       "id": "ktmt-252",
@@ -4344,7 +4344,7 @@
         "D": "Mã xác định hướng truyền dữ liệu"
       },
       "correct_answer": "B",
-      "explanation": "Bộ đếm được nạp số word cần truyền và theo dõi số word còn lại trong mô hình của đề."
+      "explanation": "Thanh ghi đếm của DMAC theo dõi lượng dữ liệu còn phải truyền. Ví dụ khối dài 5 word có bộ đếm lần lượt là $5\\rightarrow4\\rightarrow3\\rightarrow2\\rightarrow1\\rightarrow0$."
     },
     {
       "id": "ktmt-256",
@@ -4395,7 +4395,7 @@
         "D": "Tăng một đơn vị"
       },
       "correct_answer": "C",
-      "explanation": "Trong mô hình của đề, mỗi word truyền thành công làm số word còn lại giảm đi 1."
+      "explanation": "Sau khi truyền thành công một word, bộ đếm số word còn lại cập nhật theo $N_{\\mathrm{new}}=N_{\\text{cũ}}-1$."
     },
     {
       "id": "ktmt-259",
@@ -4412,7 +4412,7 @@
         "D": "Yêu cầu ghi I/O"
       },
       "correct_answer": "A",
-      "explanation": "INTA là Interrupt Acknowledge, tín hiệu CPU phát để xác nhận đã chấp nhận yêu cầu ngắt."
+      "explanation": "Thiết bị gửi yêu cầu ngắt. Khi nhận ngắt, CPU phát tín hiệu INTA xác nhận. $$\\begin{aligned}\\text{Device}&\\xrightarrow{\\mathrm{IRQ}}\\mathrm{CPU}\\\\ \\text{Device}&\\xleftarrow{\\mathrm{INTA}}\\mathrm{CPU}\\end{aligned}$$"
     },
     {
       "id": "ktmt-260",
@@ -4429,7 +4429,7 @@
         "D": "Chuyển tín hiệu đến mô-đun kế tiếp"
       },
       "correct_answer": "D",
-      "explanation": "Mô-đun không yêu cầu ngắt chuyển INTA xuống thiết bị tiếp theo trong chuỗi."
+      "explanation": "Trong daisy chain, mô-đun ở đầu chuỗi được xét trước. Nếu mô-đun 1 không yêu cầu ngắt, nó chuyển INTA tiếp như sau. $$\\mathrm{CPU}\\xrightarrow{\\mathrm{INTA}}M_1\\xrightarrow{\\mathrm{INTA}}M_2$$"
     },
     {
       "id": "ktmt-261",
@@ -4440,13 +4440,13 @@
       ],
       "question": "Câu 261. Bus dữ liệu 64 bit truyền tối đa bao nhiêu byte trong một lần truyền song song lý tưởng?",
       "options": {
-        "A": "16 byte",
-        "B": "4 byte",
-        "C": "8 byte",
-        "D": "64 byte"
+        "A": "$16\\,\\text{byte}$",
+        "B": "$4\\,\\text{byte}$",
+        "C": "$8\\,\\text{byte}$",
+        "D": "$64\\,\\text{byte}$"
       },
       "correct_answer": "C",
-      "explanation": "64 bit chia 8 bit mỗi byte được 8 byte mỗi lần truyền lý tưởng."
+      "explanation": "Mỗi byte gồm tám bit. $$\\frac{64\\ \\text{bit/lần}}{8\\ \\text{bit/byte}}=\\boxed{8\\ \\text{byte/lần}}$$"
     },
     {
       "id": "ktmt-262",
@@ -4497,7 +4497,7 @@
         "D": "Đọc cổng vào-ra"
       },
       "correct_answer": "B",
-      "explanation": "IOW là I/O Write, báo giao dịch ghi dữ liệu vào một cổng I/O."
+      "explanation": "IOW báo ghi cổng I/O. Trong một lần CPU xuất dữ liệu, hướng truyền là $\\mathrm{CPU}\\rightarrow\\mathrm{Port}$ và đường điều khiển ghi cổng được kích hoạt."
     },
     {
       "id": "ktmt-265",
@@ -4514,7 +4514,7 @@
         "D": "Vị trí chương trình phục vụ ngắt tương ứng"
       },
       "correct_answer": "D",
-      "explanation": "Vector ngắt xác định vị trí trình phục vụ ngắt, chẳng hạn bằng cách chọn mục tương ứng trong bảng vector."
+      "explanation": "Số hiệu ngắt $i$ chọn mục tương ứng trong bảng vector (IVT). Mục này cho CPU biết địa chỉ trình phục vụ. $$i\\longrightarrow\\boxed{\\mathrm{IVT}[i]}\\longrightarrow\\mathrm{ISR}_i$$ ISR là chương trình phục vụ ngắt cần chạy."
     },
     {
       "id": "ktmt-266",
@@ -4531,7 +4531,7 @@
         "D": "Chu kỳ CPU không sử dụng bus"
       },
       "correct_answer": "D",
-      "explanation": "Transparent DMA tận dụng các chu kỳ bus mà CPU không sử dụng."
+      "explanation": "Transparent DMA chỉ lấy các chu kỳ CPU bỏ trống bus. Ví dụ lịch sử dụng bus dưới đây có khoảng trống ở chu kỳ 2 và 4. $$\\begin{array}{cccc}1&2&3&4\\\\ \\hline\\mathrm{CPU}&\\mathrm{DMA}&\\mathrm{CPU}&\\mathrm{DMA}\\end{array}$$"
     },
     {
       "id": "ktmt-267",
@@ -4548,7 +4548,7 @@
         "D": "Xung nhịp 8 MHz bắt buộc"
       },
       "correct_answer": "B",
-      "explanation": "PCIe x8 gộp 8 làn truyền nối tiếp (lane) trong một liên kết."
+      "explanation": "Dấu $\\times8$ chỉ một liên kết ghép tám lane. Ở cùng một thế hệ và tốc độ mỗi lane, băng thông lý thuyết mỗi chiều là $8\\times B_{1\\ \\mathrm{lane}}$."
     },
     {
       "id": "ktmt-268",
@@ -4565,7 +4565,7 @@
         "D": "Không có bus điều khiển"
       },
       "correct_answer": "A",
-      "explanation": "Isolated I/O dành một không gian địa chỉ riêng cho các cổng, phân biệt với không gian địa chỉ bộ nhớ."
+      "explanation": "Ở hệ có I/O riêng biệt, cùng một số địa chỉ có thể chỉ hai đích khác nhau. Ví dụ $\\mathrm{Mem}[a]$ là ô nhớ, còn $\\mathrm{Port}[a]$ là cổng I/O. Loại lệnh và tín hiệu điều khiển xác định đích cần truy cập."
     },
     {
       "id": "ktmt-269",
@@ -4599,7 +4599,7 @@
         "D": "1"
       },
       "correct_answer": "C",
-      "explanation": "Ở cấu hình một bus với DMAC và I/O tách rời, dữ liệu đi qua DMAC. Một lần dùng bus cho chặng giữa thiết bị I/O và DMAC, một lần cho chặng giữa DMAC và bộ nhớ."
+      "explanation": "Với DMAC và mô-đun I/O tách riêng trên một bus, một word phải đi qua hai chặng. Ví dụ khi đọc thiết bị. $$\\boxed{\\mathrm{I/O}}\\xrightarrow{1}\\boxed{\\mathrm{DMAC}}\\xrightarrow{2}\\boxed{\\mathrm{RAM}}$$ Cả hai mũi tên dùng cùng bus hệ thống, vì vậy cần hai lượt bus cho một word trong cấu hình này."
     },
     {
       "id": "ktmt-271",
@@ -4667,7 +4667,7 @@
         "D": "Chỉ đọc thanh ghi dữ liệu mà không xác định trạng thái sẵn sàng."
       },
       "correct_answer": "B",
-      "explanation": "CPU đọc lặp lại thanh ghi trạng thái đến khi thiết bị báo sẵn sàng. Cơ chế này gọi là polling."
+      "explanation": "Với polling, CPU đọc thanh ghi trạng thái nhiều lần cho tới khi bit sẵn sàng được đặt. $$\\begin{aligned}\\mathrm{Ready}=0&\\Rightarrow\\mathrm{poll}\\\\ \\mathrm{Ready}=1&\\Rightarrow\\text{truyền}\\end{aligned}$$"
     },
     {
       "id": "ktmt-275",
@@ -4701,7 +4701,7 @@
         "D": "IN và OUT"
       },
       "correct_answer": "D",
-      "explanation": "Trên 8086, IN đọc từ cổng được định địa chỉ riêng và OUT ghi dữ liệu ra cổng."
+      "explanation": "IN và OUT truy cập cổng trong không gian I/O riêng của 8086. $$\\begin{aligned}\\mathrm{IN}\\colon&\\quad\\text{Port}\\rightarrow\\mathrm{CPU}\\\\ \\mathrm{OUT}\\colon&\\quad\\mathrm{CPU}\\rightarrow\\text{Port}\\end{aligned}$$"
     },
     {
       "id": "ktmt-277",
@@ -4718,7 +4718,7 @@
         "D": "Địa chỉ lệnh tiếp theo của CPU"
       },
       "correct_answer": "A",
-      "explanation": "Thanh ghi địa chỉ của DMAC giữ địa chỉ bộ nhớ cho đơn vị dữ liệu hiện tại hoặc tiếp theo, tùy thời điểm quan sát."
+      "explanation": "Thanh ghi địa chỉ chỉ ô nhớ sẽ tham gia lần truyền DMA. Chẳng hạn trong chế độ tăng địa chỉ, nếu mỗi word gồm 2 byte thì $a_{\\rm next}=a_{\\rm now}+2$ trên bộ nhớ đánh địa chỉ theo byte."
     },
     {
       "id": "ktmt-278",
@@ -4735,7 +4735,7 @@
         "D": "Bus thanh ghi cờ"
       },
       "correct_answer": "B",
-      "explanation": "Cấu hình có bus I/O riêng đặt các thiết bị ngoại vi trên bus vào-ra tách khỏi bus hệ thống."
+      "explanation": "Trong cấu hình có bus vào-ra riêng, chặng ngoại vi đi qua bus I/O. $$\\begin{aligned}\\mathrm{I/O}&\\xleftrightarrow{\\text{I/O bus}}\\mathrm{DMAC}\\\\ \\mathrm{DMAC}&\\xleftrightarrow{\\text{system bus}}\\mathrm{RAM}\\end{aligned}$$ Hai đoạn trong sơ đồ thuộc hai bus khác nhau."
     },
     {
       "id": "ktmt-279",
@@ -4752,7 +4752,7 @@
         "D": "Yêu cầu CPU trực tiếp chuyển từng word bằng lệnh vào-ra"
       },
       "correct_answer": "A",
-      "explanation": "Cycle stealing cấp bus cho DMA theo từng chu kỳ truyền, sau đó các bên khác có thể sử dụng bus."
+      "explanation": "Cycle stealing cho phép DMAC lấy quyền bus để truyền từng word. Ví dụ giữa hai chu kỳ bus của CPU có thể xen một chu kỳ DMA. $$\\mathrm{CPU}\\ \\mid\\ \\underbrace{\\mathrm{DMA}}_{1\\ \\text{word}}\\ \\mid\\ \\mathrm{CPU}$$"
     },
     {
       "id": "ktmt-280",
@@ -4786,7 +4786,7 @@
         "D": "Mỗi cổng bắt buộc nối đúng một thiết bị"
       },
       "correct_answer": "A",
-      "explanation": "Kết nối điểm-đa điểm cho phép nhiều thiết bị dùng chung một cổng hoặc một tuyến kết nối."
+      "explanation": "Trong kết nối điểm-đa điểm, nhiều thiết bị dùng chung một cổng. $$\\boxed{\\text{Port}}\\longleftrightarrow\\begin{cases}D_1\\\\ D_2\\\\ D_3\\end{cases}$$"
     },
     {
       "id": "ktmt-282",
@@ -4803,7 +4803,7 @@
         "D": "Point-to-Point Serial Links"
       },
       "correct_answer": "D",
-      "explanation": "PCIe dùng các liên kết nối tiếp điểm-điểm giữa từng cặp thiết bị hoặc với switch."
+      "explanation": "PCIe dùng liên kết nối tiếp điểm-điểm. Khi kết nối qua switch, mỗi chặng là một liên kết riêng. $$\\text{Root port}\\longleftrightarrow\\boxed{\\text{Switch}}\\longleftrightarrow\\text{Device}$$"
     },
     {
       "id": "ktmt-283",
@@ -4820,7 +4820,7 @@
         "D": "Chỉ các lệnh nhảy và gọi chương trình con"
       },
       "correct_answer": "C",
-      "explanation": "Cổng nằm trong không gian địa chỉ bộ nhớ, nên CPU truy cập bằng lệnh đọc/ghi bộ nhớ thông thường."
+      "explanation": "Cổng I/O ánh xạ bộ nhớ có địa chỉ trong không gian bộ nhớ. Khi CPU thực hiện lệnh đọc/ghi tại địa chỉ đã gán cho thiết bị, bộ giải mã chọn thanh ghi I/O tương ứng. $$\\mathrm{Load/Store}\\rightarrow\\boxed{\\mathrm{Addr}}\\rightarrow\\text{Device}$$"
     },
     {
       "id": "ktmt-284",
@@ -4854,7 +4854,7 @@
         "D": "CPU giảm số lượng cổng I/O cần đánh địa chỉ."
       },
       "correct_answer": "B",
-      "explanation": "Thiết bị báo sẵn sàng bằng ngắt, nhờ đó CPU có thể làm việc khác trong thời gian chờ."
+      "explanation": "CPU giao việc cho thiết bị rồi tiếp tục làm việc khác. Khi thiết bị sẵn sàng, nó báo về bằng ngắt. $$\\mathrm{Ready}=1\\xrightarrow{\\mathrm{IRQ}}\\boxed{\\mathrm{CPU}}$$"
     },
     {
       "id": "ktmt-286",
@@ -4922,7 +4922,7 @@
         "D": "Ghi cổng vào-ra"
       },
       "correct_answer": "B",
-      "explanation": "MEMR là Memory Read, tín hiệu yêu cầu bộ nhớ đưa dữ liệu của địa chỉ đang chọn lên bus dữ liệu."
+      "explanation": "MEMR yêu cầu đọc bộ nhớ. Bộ nhớ được chọn đưa dữ liệu lên bus cho bên yêu cầu. $$\\boxed{\\mathrm{Mem}[a]}\\xrightarrow{\\mathrm{data}}\\mathrm{CPU}$$"
     },
     {
       "id": "ktmt-290",
@@ -4933,13 +4933,13 @@
       ],
       "question": "Câu 290. Một hệ thống có 16 đường địa chỉ, đánh địa chỉ theo byte. Không gian địa chỉ tối đa là bao nhiêu?",
       "options": {
-        "A": "256 KB",
-        "B": "64 KB",
-        "C": "8 KB",
-        "D": "512 KB"
+        "A": "$256\\,\\mathrm{KB}$",
+        "B": "$64\\,\\mathrm{KB}$",
+        "C": "$8\\,\\mathrm{KB}$",
+        "D": "$512\\,\\mathrm{KB}$"
       },
       "correct_answer": "B",
-      "explanation": "Có 2¹⁶ = 65.536 địa chỉ, mỗi địa chỉ ứng với một byte. Tổng là 64 KiB, ghi là 64 KB trong đề."
+      "explanation": "Mười sáu đường địa chỉ tạo $2^{16}$ tổ hợp. Vì mỗi địa chỉ ứng với một byte nên $$2^{16}\\ \\text{byte}=65\\,536\\ \\text{byte}=\\boxed{64\\ \\mathrm{KiB}}$$ Đề ghi dung lượng này là 64 KB."
     },
     {
       "id": "ktmt-291",
@@ -4973,7 +4973,7 @@
         "D": "Mức ưu tiên do PIC lựa chọn thay vì thứ tự hỏi"
       },
       "correct_answer": "C",
-      "explanation": "CPU hỏi các mô-đun theo thứ tự phần mềm quy định. Mô-đun có yêu cầu được hỏi trước sẽ được chọn trước."
+      "explanation": "Phần mềm quy định thứ tự hỏi. Ví dụ nếu CPU hỏi $M_0\\rightarrow M_1\\rightarrow M_2$ và cả $M_1,M_2$ đều yêu cầu ngắt, $M_1$ được phát hiện trước."
     },
     {
       "id": "ktmt-293",
@@ -5024,7 +5024,7 @@
         "D": "CPU trực tiếp thực hiện từng lần chuyển dữ liệu"
       },
       "correct_answer": "A",
-      "explanation": "Ở chế độ truyền khối, DMAC giữ quyền bus để truyền cả khối trước khi nhả bus trong mô hình của đề."
+      "explanation": "Ở chế độ truyền khối, DMAC liên tục giữ quyền bus để truyền nhiều word. $$\\mathrm{CPU}\\mid\\underbrace{W_1\\ W_2\\ \\ldots\\ W_n}_{\\mathrm{DMA}}\\mid\\mathrm{CPU}$$ Sau word cuối của khối, DMAC mới nhả bus trong mô hình của đề."
     },
     {
       "id": "ktmt-296",
@@ -5058,7 +5058,7 @@
         "D": "Truy nhập không gian bộ nhớ hay không gian vào-ra"
       },
       "correct_answer": "D",
-      "explanation": "Tín hiệu điều khiển giúp giải mã giao dịch hướng tới bộ nhớ hay cổng I/O, dù giá trị địa chỉ có thể giống nhau."
+      "explanation": "Địa chỉ $a$ có thể xuất hiện ở cả không gian nhớ và không gian cổng. Tín hiệu điều khiển cho biết sẽ truy cập $\\mathrm{Mem}[a]$ hay $\\mathrm{Port}[a]$."
     },
     {
       "id": "ktmt-298",
@@ -5075,7 +5075,7 @@
         "D": "Mỗi mô-đun truyền dữ liệu qua một tuyến bus độc lập với bus hệ thống."
       },
       "correct_answer": "A",
-      "explanation": "Trong mô hình đơn bus của đề, các mô-đun chia sẻ một tuyến bus và mỗi thời điểm bus phục vụ một yêu cầu."
+      "explanation": "Trên một bus dùng chung, các mô-đun phải chờ đến lượt. Ví dụ A được cấp bus cho giao dịch đầu và B cho giao dịch tiếp theo. $$\\begin{array}{c|cc}\\text{Transaction}&1&2\\\\ \\hline\\text{Master}&A&B\\end{array}$$"
     },
     {
       "id": "ktmt-299",
@@ -5109,7 +5109,7 @@
         "D": "292"
       },
       "correct_answer": "D",
-      "explanation": "Dùng LBA = (C × số head + H) × số sector/track + (S − 1). Thay số được (2 × 4 + 1) × 32 + 4 = 292."
+      "explanation": "Trước cylinder 2 có $2\\times4=8$ track. Trong cylinder 2, trước head 1 còn 1 track. Sector mang số 5 có độ lệch 4 vì sector đầu mang số 1. $$\\begin{aligned}n_{\\mathrm{track}}&=2\\times4+1=9\\\\ \\mathrm{LBA}&=9\\times32+(5-1)\\\\ &=288+4=\\boxed{292}\\end{aligned}$$"
     }
   ]
 }

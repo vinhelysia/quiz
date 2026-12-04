@@ -72,7 +72,7 @@ function ResultsScreen({
           return (
             <div key={q.id} className="review-item">
               <div className="review-q">
-                <strong>Câu {i + 1}.</strong>{' '}
+                {!/^Câu \d+\./.test(q.question) && <strong>Câu {i + 1}. </strong>}
                 <MathText>{q.question}</MathText>
               </div>
               <div className="review-line">
@@ -92,7 +92,7 @@ function ResultsScreen({
                   <MathText>{q.options[q.correct_answer]}</MathText>
                 </span>
               </div>
-              <div className="review-line" style={{ marginTop: 6 }}>
+              <div className="review-explanation">
                 <MathText>{q.explanation}</MathText>
               </div>
             </div>
