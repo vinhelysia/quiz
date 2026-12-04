@@ -43,7 +43,7 @@
         "D": "C"
       },
       "correct_answer": "D",
-      "explanation": "Stack lấy phần tử thêm sau cùng trước. C nằm ở đỉnh nên được lấy trước."
+      "explanation": "Stack lấy phần tử thêm sau cùng trước. C nằm ở đỉnh nên được lấy trước. $$[A,B,\\boxed C]\\to[A,B]$$"
     },
     {
       "id": "ai-on-tap-003",
@@ -71,13 +71,13 @@
       ],
       "question": "Câu 4. Biết parent(G)=M, parent(M)=K, parent(K)=S. Đường đi khôi phục từ S tới G là gì?",
       "options": {
-        "A": "K–S–G–M",
-        "B": "S–M–K–G",
-        "C": "S–K–M–G",
-        "D": "G–K–M–S"
+        "A": "$K\\to S\\to G\\to M$",
+        "B": "$S\\to M\\to K\\to G$",
+        "C": "$S\\to K\\to M\\to G$",
+        "D": "$G\\to K\\to M\\to S$"
       },
       "correct_answer": "C",
-      "explanation": "Lần ngược các nút cha được G → M → K → S. Đảo thứ tự được S → K → M → G."
+      "explanation": "Lần ngược các nút cha được G → M → K → S. Đảo thứ tự được S → K → M → G. $$\\begin{gathered}G\\to M\\to K\\to S\\\\[3pt]S\\to K\\to M\\to G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-005",
@@ -94,7 +94,7 @@
         "D": "R"
       },
       "correct_answer": "A",
-      "explanation": "UCS lấy nút có chi phí tích lũy g nhỏ nhất. Q có g = 2."
+      "explanation": "UCS lấy nút có chi phí tích lũy g nhỏ nhất. Q có g = 2. $$\\underbrace{2}_{Q}<\\underbrace{6}_{R}<\\underbrace{9}_{P}$$"
     },
     {
       "id": "ai-on-tap-006",
@@ -145,7 +145,7 @@
         "D": "Cập nhật chi phí tốt hơn thành 7"
       },
       "correct_answer": "D",
-      "explanation": "Đường mới giảm g từ 12 xuống 7, nên cần cập nhật chi phí và nút cha theo đường mới."
+      "explanation": "Đường mới giảm g từ 12 xuống 7, nên cần cập nhật chi phí và nút cha theo đường mới. $$g=\\min(12,7)=7$$"
     },
     {
       "id": "ai-on-tap-009",
@@ -196,7 +196,7 @@
         "D": "N"
       },
       "correct_answer": "C",
-      "explanation": "N được thêm ở cuối queue. FIFO vẫn lấy K ở đầu queue trước."
+      "explanation": "N được thêm ở cuối queue. FIFO vẫn lấy K ở đầu queue trước. $$[\\boxed K,L,M,N]\\to[L,M,N]$$"
     },
     {
       "id": "ai-on-tap-012",
@@ -207,13 +207,13 @@
       ],
       "question": "Câu 12. Đồ thị vô hướng có các cạnh S–U, U–V, V–G, S–W, W–X, X–Y, Y–G. Mọi cạnh cùng chi phí. BFS tìm được đường S đến G ít nhất bao nhiêu cạnh?",
       "options": {
-        "A": "3",
-        "B": "5",
-        "C": "7",
-        "D": "6"
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$7$",
+        "D": "$6$"
       },
       "correct_answer": "A",
-      "explanation": "S → U → V → G có 3 cạnh, còn nhánh S → W → X → Y → G có 4 cạnh."
+      "explanation": "S → U → V → G có 3 cạnh, còn nhánh S → W → X → Y → G có 4 cạnh. $$\\begin{gathered}S\\to U\\to V\\to G\\\\[3pt]S\\to W\\to X\\to Y\\to G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-013",
@@ -222,15 +222,15 @@
       "source_pages": [
         2
       ],
-      "question": "Câu 13. Đồ thị có S→X chi phí 4, X→G chi phí 2, S→Y chi phí 1, Y→G chi phí 8, S→G chi phí",
+      "question": "Câu 13. Đồ thị có S→X chi phí 4, X→G chi phí 2, S→Y chi phí 1, Y→G chi phí 8, S→G chi phí 10. UCS trả về tổng chi phí nào?",
       "options": {
-        "A": "6",
-        "B": "4",
-        "C": "9",
-        "D": "10"
+        "A": "$6$",
+        "B": "$4$",
+        "C": "$9$",
+        "D": "$10$"
       },
       "correct_answer": "A",
-      "explanation": "Các đường qua X, qua Y và đi thẳng có chi phí lần lượt 6, 9 và 10. UCS trả về 6."
+      "explanation": "Mỗi số trên mũi tên là chi phí một cạnh. Cộng theo từng đường rồi chọn tổng nhỏ nhất, qua X. $$\\begin{gathered}S\\xrightarrow{4}X\\xrightarrow{2}G\\\\[3pt]S\\xrightarrow{1}Y\\xrightarrow{8}G\\\\[3pt]S\\xrightarrow{10}G\\\\[3pt]\\min(6,9,10)=\\boxed{6}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-014",
@@ -275,13 +275,13 @@
       ],
       "question": "Câu 16. Một đường đi gồm ba hành động có chi phí 4, 6 và 1. Path cost của đường này là bao nhiêu?",
       "options": {
-        "A": "6",
-        "B": "24",
-        "C": "7",
-        "D": "11"
+        "A": "$6$",
+        "B": "$24$",
+        "C": "$7$",
+        "D": "$11$"
       },
       "correct_answer": "D",
-      "explanation": "Chi phí đường đi bằng tổng chi phí các hành động: 4 + 6 + 1 = 11."
+      "explanation": "Cộng chi phí của cả ba hành động trên đường đi. $$4+6+1=\\boxed{11}$$"
     },
     {
       "id": "ai-on-tap-017",
@@ -292,10 +292,10 @@
       ],
       "question": "Câu 17. Một cây tìm kiếm có mỗi node tối đa 4 node con. Branching factor tối đa b bằng bao nhiêu?",
       "options": {
-        "A": "16",
-        "B": "4",
-        "C": "1",
-        "D": "8"
+        "A": "$16$",
+        "B": "$4$",
+        "C": "$1$",
+        "D": "$8$"
       },
       "correct_answer": "B",
       "explanation": "Branching factor tối đa là số nút con lớn nhất của một nút, bằng 4."
@@ -451,7 +451,7 @@
         "D": "Không thể kiểm tra nếu chưa biết số node"
       },
       "correct_answer": "B",
-      "explanation": "Điều kiện yêu cầu 8 ≤ 3 + 4 = 7. Bất đẳng thức sai nên heuristic thiếu nhất quán trên cạnh này."
+      "explanation": "Điều kiện yêu cầu 8 ≤ 3 + 4 = 7. Bất đẳng thức sai nên heuristic thiếu nhất quán trên cạnh này. $$h(X)=8>3+4=7$$"
     },
     {
       "id": "ai-on-tap-027",
@@ -479,13 +479,13 @@
       ],
       "question": "Câu 28. Một node trong A* có chi phí đã đi là 8 và chi phí ước lượng còn lại là 5. Tính f(n).",
       "options": {
-        "A": "40",
-        "B": "3",
-        "C": "8",
-        "D": "13"
+        "A": "$40$",
+        "B": "$3$",
+        "C": "$8$",
+        "D": "$13$"
       },
       "correct_answer": "D",
-      "explanation": "A* dùng f(n) = g(n) + h(n) = 8 + 5 = 13."
+      "explanation": "A* cộng chi phí đã đi với chi phí ước lượng còn lại. $$f=g+h=8+5=\\boxed{13}$$"
     },
     {
       "id": "ai-on-tap-029",
@@ -519,7 +519,7 @@
         "D": "X"
       },
       "correct_answer": "A",
-      "explanation": "Greedy ưu tiên h nhỏ nhất trong frontier. Y có h = 3, nhỏ hơn 5 và 8."
+      "explanation": "Greedy ưu tiên h nhỏ nhất trong frontier. Y có h = 3, nhỏ hơn 5 và 8. $$h(Y)<h(Z)<h(X)$$"
     },
     {
       "id": "ai-on-tap-031",
@@ -536,7 +536,7 @@
         "D": "Mọi h(n) phải bằng 0"
       },
       "correct_answer": "C",
-      "explanation": "Cộng các bất đẳng thức nhất quán dọc đường tối ưu và dùng h(goal) = 0 cho h(n) ≤ chi phí tối ưu còn lại."
+      "explanation": "Cộng các bất đẳng thức nhất quán dọc đường tối ưu. Vì h ở đích bằng 0, ước lượng không vượt chi phí tối ưu còn lại h*. $$h(n)\\le h^*(n)$$"
     },
     {
       "id": "ai-on-tap-032",
@@ -621,7 +621,7 @@
         "D": "A* chỉ xét tên node"
       },
       "correct_answer": "B",
-      "explanation": "Greedy chỉ so h. A* so g + h nên phân biệt được hai nút có cùng h nhưng khác g."
+      "explanation": "Greedy chỉ so h. A* so g + h nên phân biệt được hai nút có cùng h nhưng khác g. $$\\begin{gathered}f_{\\rm Greedy}=h\\\\[3pt]f_{A^*}=g+h\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-037",
@@ -655,7 +655,7 @@
         "D": "h(n) chỉ phụ thuộc độ sâu"
       },
       "correct_answer": "C",
-      "explanation": "Admissibility yêu cầu h(n) không vượt chi phí tối ưu thực tế từ n đến đích."
+      "explanation": "Ước lượng được phép thấp hơn hoặc bằng chi phí tối ưu còn lại h*. $$h(n)\\le h^*(n)$$"
     },
     {
       "id": "ai-on-tap-039",
@@ -734,13 +734,13 @@
       ],
       "question": "Câu 43. Gốc MAX có hai con MIN. Nhánh thứ nhất có lá 8 và 4; nhánh thứ hai có lá 6 và 9. Giá trị Minimax tại gốc là bao nhiêu?",
       "options": {
-        "A": "13",
-        "B": "8",
-        "C": "6",
-        "D": "9"
+        "A": "$13$",
+        "B": "$8$",
+        "C": "$6$",
+        "D": "$9$"
       },
       "correct_answer": "C",
-      "explanation": "Hai nút MIN trả về min(8, 4) = 4 và min(6, 9) = 6. Gốc MAX chọn 6."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh B. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{6}\\\\[3pt]\\begin{array}{cc}\\nearrow&\\nwarrow\\\\A=4&B=6\\\\\\uparrow&\\uparrow\\\\\\scriptstyle (8, 4)&\\scriptstyle (6, 9)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-044",
@@ -791,7 +791,7 @@
         "D": "Bắt buộc duyệt lại mọi lá đã xét"
       },
       "correct_answer": "C",
-      "explanation": "Khi α ≥ β, phần còn lại của nhánh đang xét không thể cải thiện lựa chọn của tổ tiên, nên có thể cắt."
+      "explanation": "Khi α ≥ β, phần còn lại của nhánh đang xét không thể cải thiện lựa chọn của tổ tiên, nên có thể cắt. $$\\alpha\\ge\\beta$$"
     },
     {
       "id": "ai-on-tap-047",
@@ -1012,7 +1012,7 @@
         "D": "Có, tô tất cả xanh"
       },
       "correct_answer": "C",
-      "explanation": "Ba vùng tạo thành tam giác. Mỗi cặp cần khác màu nên phải có ít nhất ba màu."
+      "explanation": "Ba vùng tạo thành tam giác. Mỗi cặp cần khác màu nên phải có ít nhất ba màu. $$\\begin{array}{ccc}&A&\\\\\\diagup&&\\diagdown\\\\B&-&C\\end{array}$$"
     },
     {
       "id": "ai-on-tap-060",
@@ -1080,7 +1080,7 @@
         "D": "C"
       },
       "correct_answer": "A",
-      "explanation": "MRV chọn biến có ít giá trị hợp lệ còn lại nhất. B chỉ còn 1 giá trị."
+      "explanation": "MRV chọn biến có ít giá trị hợp lệ còn lại nhất. B chỉ còn 1 giá trị. $$\\underbrace{4}_A,\\quad\\underbrace{\\boxed1}_B,\\quad\\underbrace{3}_C$$"
     },
     {
       "id": "ai-on-tap-064",
@@ -1199,7 +1199,7 @@
         "D": "Q"
       },
       "correct_answer": "D",
-      "explanation": "Từ P đi lên Q vì 7 > 1. Hai hàng xóm của Q là P = 1 và R = 3, đều thấp hơn 7."
+      "explanation": "Từ P đi lên Q vì 7 > 1. Hai hàng xóm của Q là P = 1 và R = 3, đều thấp hơn 7. $$P_1\\to\\boxed{Q_7}\\not\\to R_3$$"
     },
     {
       "id": "ai-on-tap-071",
@@ -1250,7 +1250,7 @@
         "D": "Đúng"
       },
       "correct_answer": "C",
-      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai khi tiền đề đúng và hậu quả sai."
+      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai khi tiền đề đúng và hậu quả sai. Quy ước 1 là đúng, 0 là sai. $$1\\to0\\ \\equiv\\ 0$$"
     },
     {
       "id": "ai-on-tap-074",
@@ -1295,13 +1295,13 @@
       ],
       "question": "Câu 76. Bảng chân trị đầy đủ của ba mệnh đề nguyên tử có bao nhiêu tổ hợp gán chân trị?",
       "options": {
-        "A": "9",
-        "B": "6",
-        "C": "3",
-        "D": "8"
+        "A": "$9$",
+        "B": "$6$",
+        "C": "$3$",
+        "D": "$8$"
       },
       "correct_answer": "D",
-      "explanation": "Mỗi mệnh đề nguyên tử nhận hai giá trị chân trị, nên có 2³ = 8 tổ hợp."
+      "explanation": "Mỗi mệnh đề nguyên tử nhận hai giá trị chân trị, nên có 2³ = 8 tổ hợp. $$2\\times2\\times2=8$$"
     },
     {
       "id": "ai-on-tap-077",
@@ -1437,7 +1437,7 @@
         "D": "Không, vì Q bắt buộc đúng"
       },
       "correct_answer": "C",
-      "explanation": "Khi P sai, P → Q đúng dù Q đúng hay sai. Vì vậy chưa suy được ¬Q."
+      "explanation": "Khi P sai, P → Q đúng dù Q đúng hay sai. Vì vậy chưa suy được ¬Q. Quy ước 1 là đúng, 0 là sai. $$\\begin{gathered}(0\\to0)\\equiv 1\\\\[3pt](0\\to1)\\equiv 1\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-085",
@@ -1454,7 +1454,7 @@
         "D": "A trở thành sai"
       },
       "correct_answer": "A",
-      "explanation": "Từ A và A → B suy B đúng. Kết hợp B với B → C suy C đúng."
+      "explanation": "Từ A và A → B suy B đúng. Kết hợp B với B → C suy C đúng. $$A\\Rightarrow B\\Rightarrow C$$"
     },
     {
       "id": "ai-on-tap-086",
@@ -1482,10 +1482,10 @@
       ],
       "question": "Câu 87. Phát biểu “có ít nhất một sinh viên đạt” phù hợp với lượng từ nào?",
       "options": {
-        "A": "¬",
-        "B": "∀",
-        "C": "∃",
-        "D": "↔"
+        "A": "$\\neg$",
+        "B": "$\\forall$",
+        "C": "$\\exists$",
+        "D": "$\\leftrightarrow$"
       },
       "correct_answer": "C",
       "explanation": "∃ là lượng từ tồn tại, dùng để khẳng định có ít nhất một đối tượng thỏa tính chất."
@@ -1505,7 +1505,7 @@
         "D": "Khi ít nhất một biến chưa biết"
       },
       "correct_answer": "B",
-      "explanation": "P ↔ Q tương đương cả hai chiều kéo theo, đúng khi P và Q cùng đúng hoặc cùng sai."
+      "explanation": "P ↔ Q tương đương cả hai chiều kéo theo, đúng khi P và Q cùng đúng hoặc cùng sai. $$\\begin{gathered}(P\\leftrightarrow Q)\\\\[3pt]{}\\equiv(P\\to Q)\\land(Q\\to P)\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-089",
@@ -1556,7 +1556,7 @@
         "D": "Sai"
       },
       "correct_answer": "A",
-      "explanation": "P ∨ Q sai vì cả P lẫn Q đều sai. Phủ định của biểu thức đó là đúng."
+      "explanation": "P ∨ Q sai vì cả P lẫn Q đều sai. Phủ định của biểu thức đó là đúng. Quy ước 1 là đúng, 0 là sai. $$\\neg(0\\lor0)=\\neg0=1$$"
     },
     {
       "id": "ai-on-tap-092",
@@ -1567,13 +1567,13 @@
       ],
       "question": "Câu 92. Từ P → Q và ¬Q, kết luận nào hợp lệ theo Modus Tollens?",
       "options": {
-        "A": "¬P",
-        "B": "P ∧ Q",
-        "C": "Q",
-        "D": "P"
+        "A": "$\\neg P$",
+        "B": "$P \\land  Q$",
+        "C": "$Q$",
+        "D": "$P$"
       },
       "correct_answer": "A",
-      "explanation": "Nếu P đúng thì Q phải đúng, mâu thuẫn với ¬Q. Theo Modus Tollens, suy ra ¬P."
+      "explanation": "Nếu P đúng thì Q phải đúng, mâu thuẫn với ¬Q. Theo Modus Tollens, suy ra ¬P. $$\\frac{P\\to Q\\qquad\\neg Q}{\\neg P}$$"
     },
     {
       "id": "ai-on-tap-093",
@@ -1590,7 +1590,7 @@
         "D": "Có, vì mọi kéo theo đều hai chiều"
       },
       "correct_answer": "A",
-      "explanation": "Q đúng vẫn có thể đi cùng P sai và P → Q đúng. Suy P từ Q là lỗi khẳng định hậu quả."
+      "explanation": "Q đúng vẫn có thể đi cùng P sai và P → Q đúng. Suy P từ Q là lỗi khẳng định hậu quả. Quy ước 1 là đúng, 0 là sai. $$\\begin{gathered}(0\\to1)\\equiv 1\\\\[3pt](1\\to1)\\equiv 1\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-094",
@@ -1652,10 +1652,10 @@
       ],
       "question": "Câu 97. Giá trị nào không thể là xác suất của một biến cố?",
       "options": {
-        "A": "1",
-        "B": "0",
-        "C": "1,2",
-        "D": "0,45"
+        "A": "$1$",
+        "B": "$0$",
+        "C": "$1{,}2$",
+        "D": "$0{,}45$"
       },
       "correct_answer": "C",
       "explanation": "Xác suất phải thuộc [0, 1]. Giá trị 1,2 vượt cận trên."
@@ -1703,13 +1703,13 @@
       ],
       "question": "Câu 100. Cho P(H)=0,25, P(E∣H)=0,6 và P(E)=0,5. Dùng Bayes tính mức tin tưởng cập nhật vào H.",
       "options": {
-        "A": "0,15",
-        "B": "0,75",
-        "C": "0,30",
-        "D": "0,50"
+        "A": "$0{,}15$",
+        "B": "$0{,}75$",
+        "C": "$0{,}30$",
+        "D": "$0{,}50$"
       },
       "correct_answer": "C",
-      "explanation": "Theo Bayes, P(H∣E) = P(E∣H) × P(H) / P(E) = 0,6 × 0,25 / 0,5 = 0,30."
+      "explanation": "Lấy xác suất H và E cùng xảy ra chia cho xác suất có bằng chứng E. $$\\begin{gathered}P(H\\mid E)=\\frac{P(E\\mid H)P(H)}{P(E)}\\\\[3pt]\\frac{0{,}6\\times0{,}25}{0{,}5}=\\boxed{0{,}30}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-101",
@@ -1737,13 +1737,13 @@
       ],
       "question": "Câu 102. Bảng phân phối chung cho P(A∩B)=0,15 và P(A∩¬B)=0,25. Xác suất biên P(A) là bao nhiêu?",
       "options": {
-        "A": "0,0375",
-        "B": "0,40",
-        "C": "0,10",
-        "D": "0,25"
+        "A": "$0{,}0375$",
+        "B": "$0{,}40$",
+        "C": "$0{,}10$",
+        "D": "$0{,}25$"
       },
       "correct_answer": "B",
-      "explanation": "B và ¬B chia biến cố A thành hai phần rời nhau. P(A) = 0,15 + 0,25 = 0,40."
+      "explanation": "B và ¬B chia biến cố A thành hai phần rời nhau. P(A) = 0,15 + 0,25 = 0,40. $$P(A)=P(A\\cap B)+P(A\\cap\\neg B)$$"
     },
     {
       "id": "ai-on-tap-103",
@@ -1805,13 +1805,13 @@
       ],
       "question": "Câu 106. Một biến nhị phân X có P(X=đúng∣Y)=0,7. Trong cùng điều kiện Y, P(X=sai∣Y) là bao nhiêu?",
       "options": {
-        "A": "0,49",
-        "B": "1,7",
-        "C": "0,3",
-        "D": "0,7"
+        "A": "$0{,}49$",
+        "B": "$1{,}7$",
+        "C": "$0{,}3$",
+        "D": "$0{,}7$"
       },
       "correct_answer": "C",
-      "explanation": "X chỉ có hai giá trị nên P(X=sai∣Y) = 1 − 0,7 = 0,3."
+      "explanation": "X chỉ có hai giá trị nên P(X=sai∣Y) = 1 − 0,7 = 0,3. $$1-0{,}7=0{,}3$$"
     },
     {
       "id": "ai-on-tap-107",
@@ -1822,13 +1822,13 @@
       ],
       "question": "Câu 107. Giả sử P(H)=0,2, P(E∣H)=0,8 và P(E∣¬H)=0,1. Xác suất toàn phần P(E) là bao nhiêu?",
       "options": {
-        "A": "0,90",
-        "B": "0,18",
-        "C": "0,16",
-        "D": "0,24"
+        "A": "$0{,}90$",
+        "B": "$0{,}18$",
+        "C": "$0{,}16$",
+        "D": "$0{,}24$"
       },
       "correct_answer": "D",
-      "explanation": "Theo xác suất toàn phần, P(E) = 0,8 × 0,2 + 0,1 × 0,8 = 0,24."
+      "explanation": "Cộng xác suất có E trong hai trường hợp H đúng và H sai. $$\\begin{gathered}\\underbrace{0{,}8\\times0{,}2}_{H}+\\underbrace{0{,}1\\times0{,}8}_{\\neg H}\\\\[3pt]=0{,}16+0{,}08=\\boxed{0{,}24}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-108",
@@ -1839,13 +1839,13 @@
       ],
       "question": "Câu 108. Biết P(X ∩ Y) = 0,18 và P(Y) = 0,45. Tính P(X∣Y).",
       "options": {
-        "A": "0,081",
-        "B": "0,27",
-        "C": "0,63",
-        "D": "0,40"
+        "A": "$0{,}081$",
+        "B": "$0{,}27$",
+        "C": "$0{,}63$",
+        "D": "$0{,}40$"
       },
       "correct_answer": "D",
-      "explanation": "P(X∣Y) = P(X ∩ Y) / P(Y) = 0,18 / 0,45 = 0,40."
+      "explanation": "Chia xác suất của giao cho xác suất của điều kiện Y. $$P(X\\mid Y)=\\frac{0{,}18}{0{,}45}=0{,}40$$"
     },
     {
       "id": "ai-on-tap-109",
@@ -1890,13 +1890,13 @@
       ],
       "question": "Câu 111. Nếu xác suất máy bị lỗi là 0,08, xác suất máy không bị lỗi là bao nhiêu?",
       "options": {
-        "A": "1,08",
-        "B": "0,92",
-        "C": "0,84",
-        "D": "0,08"
+        "A": "$1{,}08$",
+        "B": "$0{,}92$",
+        "C": "$0{,}84$",
+        "D": "$0{,}08$"
       },
       "correct_answer": "B",
-      "explanation": "Không lỗi là biến cố bù của lỗi, nên xác suất là 1 − 0,08 = 0,92."
+      "explanation": "Không lỗi là biến cố bù của lỗi, nên xác suất là 1 − 0,08 = 0,92. $$1-0{,}08=0{,}92$$"
     },
     {
       "id": "ai-on-tap-112",
@@ -1907,13 +1907,13 @@
       ],
       "question": "Câu 112. Hai biến cố độc lập có P(A)=0,5 và P(B)=0,2. Tính P(A∩B).",
       "options": {
-        "A": "0,50",
-        "B": "0,10",
-        "C": "0,70",
-        "D": "0,30"
+        "A": "$0{,}50$",
+        "B": "$0{,}10$",
+        "C": "$0{,}70$",
+        "D": "$0{,}30$"
       },
       "correct_answer": "B",
-      "explanation": "Vì hai biến cố độc lập, P(A ∩ B) = 0,5 × 0,2 = 0,10."
+      "explanation": "Vì hai biến cố độc lập, P(A ∩ B) = 0,5 × 0,2 = 0,10. $$P(A\\cap B)=P(A)P(B)$$"
     },
     {
       "id": "ai-on-tap-113",
@@ -1930,7 +1930,7 @@
         "D": "Có, vì mọi xác suất đều dương"
       },
       "correct_answer": "C",
-      "explanation": "Độc lập đòi hỏi P(A ∩ B) = P(A)P(B) = 0,20, khác 0,30 theo đề."
+      "explanation": "Độc lập đòi hỏi P(A ∩ B) = P(A)P(B) = 0,20, khác 0,30 theo đề. $$0{,}4\\times0{,}5\\ne0{,}3$$"
     },
     {
       "id": "ai-on-tap-114",
@@ -1992,13 +1992,13 @@
       ],
       "question": "Câu 117. Một action có đúng hai kết quả với xác suất lần lượt 0,7 và p. Giá trị p là bao nhiêu?",
       "options": {
-        "A": "0,3",
-        "B": "0,7",
-        "C": "0,49",
-        "D": "1,7"
+        "A": "$0{,}3$",
+        "B": "$0{,}7$",
+        "C": "$0{,}49$",
+        "D": "$1{,}7$"
       },
       "correct_answer": "A",
-      "explanation": "Hai kết quả loại trừ nhau và bao quát mọi khả năng, nên p = 1 − 0,7 = 0,3."
+      "explanation": "Hai kết quả loại trừ nhau và bao quát mọi khả năng, nên p = 1 − 0,7 = 0,3. $$0{,}7+p=1$$"
     },
     {
       "id": "ai-on-tap-118",
@@ -2032,7 +2032,7 @@
         "D": "Số lượng action đã bị cấm"
       },
       "correct_answer": "C",
-      "explanation": "Giá trị V theo một policy là kỳ vọng tổng phần thưởng tương lai, tính theo quy ước chiết khấu, khi xuất phát từ trạng thái đó."
+      "explanation": "Giá trị V theo một policy là kỳ vọng tổng phần thưởng tương lai, tính theo quy ước chiết khấu, khi xuất phát từ trạng thái đó. $$V^\\pi(s)=\\mathbb E_\\pi[G_t\\mid S_t=s]$$"
     },
     {
       "id": "ai-on-tap-120",
@@ -2100,7 +2100,7 @@
         "D": "Được coi trọng hơn so với hiện tại"
       },
       "correct_answer": "D",
-      "explanation": "Ở bước tương lai cách k bước với k ≥ 1, trọng số γᵏ tăng khi γ tăng từ 0,2 lên 0,9."
+      "explanation": "Ở bước tương lai cách k bước với k ≥ 1, trọng số γᵏ tăng khi γ tăng từ 0,2 lên 0,9. $$1,\\ \\gamma,\\ \\gamma^2,\\ \\gamma^3,\\ldots$$"
     },
     {
       "id": "ai-on-tap-124",
@@ -2111,8 +2111,8 @@
       ],
       "question": "Câu 124. Trong cập nhật Q-learning khi state kế tiếp là terminal, phần giá trị tương lai của state kế tiếp được lấy bằng bao nhiêu?",
       "options": {
-        "A": "0",
-        "B": "1",
+        "A": "$0$",
+        "B": "$1$",
         "C": "Reward hiện tại",
         "D": "Q cũ"
       },
@@ -2145,13 +2145,13 @@
       ],
       "question": "Câu 126. Action có xác suất 0,6 nhận 10 điểm và 0,4 nhận 0 điểm. Phần thưởng kỳ vọng là bao nhiêu?",
       "options": {
-        "A": "6",
-        "B": "4",
-        "C": "10",
-        "D": "0,6"
+        "A": "$6$",
+        "B": "$4$",
+        "C": "$10$",
+        "D": "$0{,}6$"
       },
       "correct_answer": "A",
-      "explanation": "Phần thưởng kỳ vọng là trung bình có trọng số xác suất: 0,6 × 10 + 0,4 × 0 = 6."
+      "explanation": "Phần thưởng kỳ vọng là trung bình có trọng số xác suất: 0,6 × 10 + 0,4 × 0 = 6. $$0{,}6\\times10+0{,}4\\times0=6$$"
     },
     {
       "id": "ai-on-tap-127",
@@ -2162,13 +2162,13 @@
       ],
       "question": "Câu 127. Q cũ = 2, reward = 4, γ=0,5, max Q ở state mới = 6 và learning rate α=0,5. Q-learning cập nhật Q thành bao nhiêu?",
       "options": {
-        "A": "7",
-        "B": "6",
-        "C": "4,5",
-        "D": "2,5"
+        "A": "$7$",
+        "B": "$6$",
+        "C": "$4{,}5$",
+        "D": "$2{,}5$"
       },
       "correct_answer": "C",
-      "explanation": "Mục tiêu cập nhật là 4 + 0,5 × 6 = 7. Q mới = 2 + 0,5 × (7 − 2) = 4,5."
+      "explanation": "Mục tiêu y gồm thưởng hiện tại và giá trị tương lai đã chiết khấu. Với α = 0,5, Q đi nửa quãng đường từ 2 đến 7. $$\\begin{gathered}y=4+0{,}5\\times6=7\\\\[3pt]Q'=Q+\\alpha(y-Q)\\\\[3pt]=2+0{,}5(7-2)=\\boxed{4{,}5}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-128",
@@ -2264,13 +2264,13 @@
       ],
       "question": "Câu 133. Với hai reward lần lượt là 6 và 8, γ = 0,25, tính return G = R₁ + γR₂.",
       "options": {
-        "A": "10,5",
-        "B": "3,5",
-        "C": "8",
-        "D": "14"
+        "A": "$10{,}5$",
+        "B": "$3{,}5$",
+        "C": "$8$",
+        "D": "$14$"
       },
       "correct_answer": "C",
-      "explanation": "Thay vào công thức: G = 6 + 0,25 × 8 = 8."
+      "explanation": "Giữ nguyên thưởng đầu tiên và nhân thưởng thứ hai với γ. $$G=6+0{,}25\\times8=8$$"
     },
     {
       "id": "ai-on-tap-134",
@@ -2315,13 +2315,13 @@
       ],
       "question": "Câu 136. Nếu γ=0, phần thưởng ở các bước sau bước hiện tại được tính với trọng số nào?",
       "options": {
-        "A": "−1",
-        "B": "2",
-        "C": "1",
-        "D": "0"
+        "A": "$-1$",
+        "B": "$2$",
+        "C": "$1$",
+        "D": "$0$"
       },
       "correct_answer": "D",
-      "explanation": "Các phần thưởng sau bước hiện tại nhân với γᵏ, k ≥ 1. Khi γ = 0, các trọng số này bằng 0."
+      "explanation": "Các phần thưởng sau bước hiện tại nhân với γᵏ, k ≥ 1. Khi γ = 0, các trọng số này bằng 0. $$1,\\ 0,\\ 0,\\ldots$$"
     },
     {
       "id": "ai-on-tap-137",
@@ -2502,13 +2502,13 @@
       ],
       "question": "Câu 147. Một bộ phát hiện có TP=36 và FN=12. Recall là bao nhiêu?",
       "options": {
-        "A": "33,3%",
-        "B": "90%",
-        "C": "25%",
-        "D": "75%"
+        "A": "$33{,}3\\%$",
+        "B": "$90\\%$",
+        "C": "$25\\%$",
+        "D": "$75\\%$"
       },
       "correct_answer": "D",
-      "explanation": "Recall = TP / (TP + FN) = 36 / (36 + 12) = 75%."
+      "explanation": "Recall đo tỷ lệ phát hiện đúng trong số mẫu dương tính thật. $$\\frac{TP}{TP+FN}=\\frac{36}{48}=75\\%$$"
     },
     {
       "id": "ai-on-tap-148",
@@ -2553,13 +2553,13 @@
       ],
       "question": "Câu 150. Một bộ phát hiện có TP=24 và FP=6. Precision là bao nhiêu?",
       "options": {
-        "A": "25%",
-        "B": "60%",
-        "C": "75%",
-        "D": "80%"
+        "A": "$25\\%$",
+        "B": "$60\\%$",
+        "C": "$75\\%$",
+        "D": "$80\\%$"
       },
       "correct_answer": "D",
-      "explanation": "Precision = TP / (TP + FP) = 24 / (24 + 6) = 80%."
+      "explanation": "Precision đo tỷ lệ đúng trong số dự đoán dương tính. $$\\frac{TP}{TP+FP}=\\frac{24}{30}=80\\%$$"
     },
     {
       "id": "ai-on-tap-151",
@@ -2587,13 +2587,13 @@
       ],
       "question": "Câu 152. Trong 50 mẫu kiểm tra, bộ phân loại nhận diện đúng 41 mẫu. Accuracy là bao nhiêu?",
       "options": {
-        "A": "84%",
-        "B": "78%",
-        "C": "92%",
-        "D": "82%"
+        "A": "$84\\%$",
+        "B": "$78\\%$",
+        "C": "$92\\%$",
+        "D": "$82\\%$"
       },
       "correct_answer": "D",
-      "explanation": "Accuracy = số dự đoán đúng / tổng số mẫu = 41 / 50 = 82%."
+      "explanation": "Accuracy là số dự đoán đúng chia cho tổng số mẫu. $$\\frac{41}{50}=82\\%$$"
     },
     {
       "id": "ai-on-tap-153",
@@ -2604,13 +2604,13 @@
       ],
       "question": "Câu 153. Trong K-means một cụm có các điểm một chiều 2,4,9. Tâm cụm mới theo trung bình là bao nhiêu?",
       "options": {
-        "A": "15",
-        "B": "4",
-        "C": "5",
-        "D": "6"
+        "A": "$15$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$6$"
       },
       "correct_answer": "C",
-      "explanation": "K-means đặt tâm tại trung bình các điểm trong cụm: (2 + 4 + 9) / 3 = 5."
+      "explanation": "K-means đặt tâm tại trung bình các điểm trong cụm: (2 + 4 + 9) / 3 = 5. $$\\mu=\\frac{2+4+9}{3}=5$$"
     },
     {
       "id": "ai-on-tap-154",
@@ -2644,7 +2644,7 @@
         "D": "Không thể dự đoán do k=3"
       },
       "correct_answer": "A",
-      "explanation": "Trong ba hàng xóm gần nhất, X có 2 phiếu và Y có 1 phiếu, nên chọn X."
+      "explanation": "Trong ba hàng xóm gần nhất, X có 2 phiếu và Y có 1 phiếu, nên chọn X. $$X:2\\quad Y:1$$"
     },
     {
       "id": "ai-on-tap-156",
@@ -2746,7 +2746,7 @@
         "D": "Xác định số mẫu trong một batch"
       },
       "correct_answer": "C",
-      "explanation": "Hạng tử wᵢxᵢ là phần đóng góp của đầu vào i. Trọng số chi phối độ lớn và hướng đóng góp."
+      "explanation": "Hạng tử wᵢxᵢ là phần đóng góp của đầu vào i. Trọng số chi phối độ lớn và hướng đóng góp. $$z=\\sum_i w_i x_i+b$$"
     },
     {
       "id": "ai-on-tap-162",
@@ -2808,13 +2808,13 @@
       ],
       "question": "Câu 165. Cho w=3, gradient=2 và learning rate=0,1. Sau một bước w ← w − η·gradient, w bằng bao nhiêu?",
       "options": {
-        "A": "2",
-        "B": "0,2",
-        "C": "2,8",
-        "D": "3,2"
+        "A": "$2$",
+        "B": "$0{,}2$",
+        "C": "$2{,}8$",
+        "D": "$3{,}2$"
       },
       "correct_answer": "C",
-      "explanation": "w mới = 3 − 0,1 × 2 = 2,8."
+      "explanation": "Trừ tích của tốc độ học và gradient khỏi trọng số cũ. $$\\begin{gathered}w'=w-\\eta\\nabla L\\\\[3pt]=3-0{,}1\\times2=\\boxed{2{,}8}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-166",
@@ -2831,7 +2831,7 @@
         "D": "Luôn nằm nghiêm ngặt giữa 0 và 1"
       },
       "correct_answer": "A",
-      "explanation": "ReLU(z) = max(0, z), nên z âm cho 0 và z không âm được giữ nguyên."
+      "explanation": "ReLU(z) = max(0, z), nên z âm cho 0 và z không âm được giữ nguyên. $$\\mathrm{ReLU}(z)=\\begin{cases}0&z<0\\\\z&z\\ge0\\end{cases}$$"
     },
     {
       "id": "ai-on-tap-167",
@@ -2842,13 +2842,13 @@
       ],
       "question": "Câu 167. Neuron có x₁ = 3, x₂ = 2, w₁ = 2, w₂ = −1, b = 1. Tính tổng có trọng số z trước activation.",
       "options": {
-        "A": "6",
-        "B": "5",
-        "C": "9",
-        "D": "7"
+        "A": "$6$",
+        "B": "$5$",
+        "C": "$9$",
+        "D": "$7$"
       },
       "correct_answer": "B",
-      "explanation": "z = 2 × 3 + (−1) × 2 + 1 = 5."
+      "explanation": "Nhân từng đầu vào với trọng số tương ứng rồi cộng bias. $$z=\\underbrace{6}_{w_1x_1}-2+1=\\boxed5$$"
     },
     {
       "id": "ai-on-tap-168",
@@ -2916,7 +2916,7 @@
         "D": "Là số node của game tree"
       },
       "correct_answer": "C",
-      "explanation": "Neuron cộng b vào tổng có trọng số trước activation, nhờ đó có thể dịch ngưỡng kích hoạt."
+      "explanation": "Neuron cộng b vào tổng có trọng số trước activation, nhờ đó có thể dịch ngưỡng kích hoạt. $$z=\\sum_i w_i x_i+b$$"
     },
     {
       "id": "ai-on-tap-172",
@@ -2984,7 +2984,7 @@
         "D": "Hướng ngược gradient của hàm cần tối thiểu hóa"
       },
       "correct_answer": "D",
-      "explanation": "Gradient chỉ hướng tăng nhanh nhất cục bộ. Gradient descent trừ một bội của gradient để tìm giá trị loss thấp hơn."
+      "explanation": "Gradient chỉ hướng tăng nhanh nhất cục bộ. Gradient descent trừ một bội của gradient để tìm giá trị loss thấp hơn. $$\\theta'=\\theta-\\eta\\nabla L(\\theta)$$"
     },
     {
       "id": "ai-on-tap-176",
@@ -3012,13 +3012,13 @@
       ],
       "question": "Câu 177. Tập train có 100 mẫu, batch size=20 và mỗi batch cập nhật một lần. Một epoch gồm bao nhiêu iteration?",
       "options": {
-        "A": "2",
-        "B": "20",
-        "C": "100",
-        "D": "5"
+        "A": "$2$",
+        "B": "$20$",
+        "C": "$100$",
+        "D": "$5$"
       },
       "correct_answer": "D",
-      "explanation": "Một lượt qua 100 mẫu với 20 mẫu mỗi batch có 100 / 20 = 5 batch, nên có 5 iteration."
+      "explanation": "Một lượt qua 100 mẫu với 20 mẫu mỗi batch có 100 / 20 = 5 batch, nên có 5 iteration. $$\\frac{100}{20}=5$$"
     },
     {
       "id": "ai-on-tap-178",
@@ -3080,13 +3080,13 @@
       ],
       "question": "Câu 181. Với đầu vào hữu hạn, output của sigmoid thuộc khoảng nào?",
       "options": {
-        "A": "(0,1)",
-        "B": "[−1,1]",
-        "C": "(−∞,0)",
-        "D": "[1,+∞)"
+        "A": "$(0,1)$",
+        "B": "$[-1,1]$",
+        "C": "$(-\\infty ,0)$",
+        "D": "$[1,+\\infty )$"
       },
       "correct_answer": "A",
-      "explanation": "Với z hữu hạn, exp(−z) dương và hữu hạn. Vì vậy sigmoid(z) = 1 / (1 + exp(−z)) nằm giữa 0 và 1."
+      "explanation": "Với z hữu hạn, exp(−z) dương và hữu hạn. Vì vậy sigmoid(z) = 1 / (1 + exp(−z)) nằm giữa 0 và 1. $$0<\\frac{1}{1+e^{-z}}<1$$"
     },
     {
       "id": "ai-on-tap-182",
@@ -3426,7 +3426,7 @@
         "D": "3 cạnh"
       },
       "correct_answer": "A",
-      "explanation": "BFS từ S lần lượt có các lớp {A, D}, {B, E}, {C, F}, rồi gặp G ở lớp 4 qua S → A → B → C → G."
+      "explanation": "BFS từ S lần lượt có các lớp {A, D}, {B, E}, {C, F}, rồi gặp G ở lớp 4 qua S → A → B → C → G. $$S\\to A\\to B\\to C\\to G$$"
     },
     {
       "id": "ai-on-tap-202",
@@ -3443,7 +3443,7 @@
         "D": "4 cạnh"
       },
       "correct_answer": "A",
-      "explanation": "P → Q → T → V và P → R → U → V đều có 3 cạnh. Không có đường tới V ở hai lớp đầu."
+      "explanation": "P → Q → T → V và P → R → U → V đều có 3 cạnh. Không có đường tới V ở hai lớp đầu. $$\\begin{gathered}P\\to Q\\to T\\to V\\\\[3pt]P\\to R\\to U\\to V\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-203",
@@ -3454,13 +3454,13 @@
       ],
       "question": "Câu 203. Đồ thị có hướng gồm S→A, S→B, A→C, C→D, D→G, B→G. Dùng BFS từ S đến G với mọi cạnh cùng chi phí. Hãy ghi đường đi tìm được.",
       "options": {
-        "A": "S → A → G",
-        "B": "S → B → D → G",
-        "C": "S → B → G",
-        "D": "S → A → C → D → G"
+        "A": "$S\\to A\\to G$",
+        "B": "$S\\to B\\to D\\to G$",
+        "C": "$S\\to B\\to G$",
+        "D": "$S\\to A\\to C\\to D\\to G$"
       },
       "correct_answer": "C",
-      "explanation": "Sau khi xét A và B ở lớp 1, BFS phát hiện G từ B ở lớp 2. Đường qua A mất 4 cạnh."
+      "explanation": "Sau khi xét A và B ở lớp 1, BFS phát hiện G từ B ở lớp 2. Đường qua A mất 4 cạnh. $$\\begin{gathered}S\\to B\\to G\\\\[3pt]S\\to A\\to C\\to D\\to G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-204",
@@ -3471,13 +3471,13 @@
       ],
       "question": "Câu 204. Đồ thị có hướng gồm S→B, S→C, B→D, C→E, D→G, E→G. BFS duyệt các nút kề theo thứ tự chữ cái và không thêm lại nút đã phát hiện. Hãy ghi đường đi từ S đến G mà BFS tìm được.",
       "options": {
-        "A": "S → C → D → G",
-        "B": "S → B → E → G",
-        "C": "S → B → D → G",
-        "D": "S → C → E → G"
+        "A": "$S\\to C\\to D\\to G$",
+        "B": "$S\\to B\\to E\\to G$",
+        "C": "$S\\to B\\to D\\to G$",
+        "D": "$S\\to C\\to E\\to G$"
       },
       "correct_answer": "C",
-      "explanation": "B vào queue trước C nên D vào trước E. D phát hiện G trước, và nút G không được thêm lại từ E."
+      "explanation": "B vào queue trước C nên D vào trước E. D phát hiện G trước, và nút G không được thêm lại từ E. $$\\begin{gathered}S\\to B\\to D\\to G\\\\[3pt]S\\to C\\to E\\to G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-205",
@@ -3488,13 +3488,13 @@
       ],
       "question": "Câu 205. Đồ thị có hướng gồm S→A, S→C, A→B, C→D. BFS bắt đầu tại S, duyệt nút kề theo thứ tự chữ cái. Sau khi mở rộng S và A, queue (đầu đến cuối) gồm những nút nào?",
       "options": {
-        "A": "[B, C]",
-        "B": "[A, C, B]",
-        "C": "[C, D]",
-        "D": "[C, B]"
+        "A": "$[B, C]$",
+        "B": "$[A, C, B]$",
+        "C": "$[C, D]$",
+        "D": "$[C, B]$"
       },
       "correct_answer": "D",
-      "explanation": "Mở rộng S tạo [A, C]. Lấy A ở đầu rồi thêm B ở cuối tạo [C, B]."
+      "explanation": "Mở rộng S tạo [A, C]. Lấy A ở đầu rồi thêm B ở cuối tạo [C, B]. $$[S]\\to[A,C]\\to[C,B]$$"
     },
     {
       "id": "ai-on-tap-206",
@@ -3511,7 +3511,7 @@
         "D": "S, A, B, C, D, E"
       },
       "correct_answer": "D",
-      "explanation": "Queue lấy theo từng lớp. Sau S là A, B, rồi C, D, cuối cùng E do C sinh."
+      "explanation": "Các số dưới mỗi nhóm là độ sâu. BFS lấy hết một lớp trước khi sang lớp tiếp theo. $$\\underbrace{S}_0\\quad\\underbrace{A,B}_1\\quad\\underbrace{C,D}_2\\quad\\underbrace{E}_3$$"
     },
     {
       "id": "ai-on-tap-207",
@@ -3522,13 +3522,13 @@
       ],
       "question": "Câu 207. Đồ thị vô hướng gồm S–A, S–B, A–C, B–C, C–D. BFS bắt đầu ở S. Nút D nằm ở độ sâu nào nếu S có độ sâu 0?",
       "options": {
-        "A": "2",
-        "B": "3",
-        "C": "4",
-        "D": "1"
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$1$"
       },
       "correct_answer": "B",
-      "explanation": "S ở độ sâu 0, A và B ở độ sâu 1, C ở độ sâu 2 và D ở độ sâu 3."
+      "explanation": "S ở độ sâu 0, A và B ở độ sâu 1, C ở độ sâu 2 và D ở độ sâu 3. $$\\underbrace{S}_0\\quad\\underbrace{A,B}_1\\quad\\underbrace{C}_2\\quad\\underbrace{D}_3$$"
     },
     {
       "id": "ai-on-tap-208",
@@ -3545,7 +3545,7 @@
         "D": "4 cạnh"
       },
       "correct_answer": "B",
-      "explanation": "S → A → B gồm 2 cạnh, ngắn hơn nhánh S → C → D → E → B gồm 4 cạnh."
+      "explanation": "S → A → B gồm 2 cạnh, ngắn hơn nhánh S → C → D → E → B gồm 4 cạnh. $$\\begin{gathered}S\\to A\\to B\\\\[3pt]S\\to C\\to D\\to E\\to B\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-209",
@@ -3556,13 +3556,13 @@
       ],
       "question": "Câu 209. Queue BFS đang là [M, N, P] (đầu đến cuối). Khi mở rộng M, hai nút mới Q và R được thêm lần lượt vào cuối queue. Hãy ghi queue sau bước này.",
       "options": {
-        "A": "[Q, R, N, P]",
-        "B": "[N, P, R, Q]",
-        "C": "[N, P, Q, R]",
-        "D": "[M, N, P, Q, R]"
+        "A": "$[Q, R, N, P]$",
+        "B": "$[N, P, R, Q]$",
+        "C": "$[N, P, Q, R]$",
+        "D": "$[M, N, P, Q, R]$"
       },
       "correct_answer": "C",
-      "explanation": "Lấy M khỏi đầu queue rồi thêm Q, sau đó R ở cuối."
+      "explanation": "Lấy M khỏi đầu queue rồi thêm Q, sau đó R ở cuối. $$\\begin{gathered}[M,N,P]\\to[N,P]\\\\[3pt][N,P]\\to[N,P,Q,R]\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-210",
@@ -3573,13 +3573,13 @@
       ],
       "question": "Câu 210. Đồ thị có hướng gồm S→A, S→B, A→C, B→C, C→D. BFS duyệt nút kề theo thứ tự chữ cái, mỗi nút chỉ đưa vào queue một lần. Sau khi mở rộng S, A và B, queue còn những nút nào?",
       "options": {
-        "A": "[C, C]",
-        "B": "[D]",
-        "C": "[C]",
-        "D": "[B, C]"
+        "A": "$[C, C]$",
+        "B": "$[D]$",
+        "C": "$[C]$",
+        "D": "$[B, C]$"
       },
       "correct_answer": "C",
-      "explanation": "A phát hiện C trước, B không thêm C lần nữa. D chỉ được sinh khi mở rộng C."
+      "explanation": "A phát hiện C trước, B không thêm C lần nữa. D chỉ được sinh khi mở rộng C. $$[S]\\to[A,B]\\to[B,C]\\to[C]$$"
     },
     {
       "id": "ai-on-tap-211",
@@ -3590,13 +3590,13 @@
       ],
       "question": "Câu 211. Đồ thị có hướng với chi phí S→A = 3, A→G = 6, S→G = 12. UCS từ S đến G trả về tổng chi phí nhỏ nhất bằng bao nhiêu?",
       "options": {
-        "A": "12",
-        "B": "9",
-        "C": "6",
-        "D": "15"
+        "A": "$12$",
+        "B": "$9$",
+        "C": "$6$",
+        "D": "$15$"
       },
       "correct_answer": "B",
-      "explanation": "Đi qua A có chi phí 3 + 6 = 9, thấp hơn cạnh trực tiếp giá 12."
+      "explanation": "Đi qua A có chi phí 3 + 6 = 9, thấp hơn cạnh trực tiếp giá 12. $$\\begin{gathered}S\\xrightarrow{3} A\\xrightarrow{6} G\\\\[3pt]9<12\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-212",
@@ -3607,13 +3607,13 @@
       ],
       "question": "Câu 212. Các cạnh có hướng và chi phí: S→A = 1, A→G = 9, S→B = 5, B→G = 2. Hãy ghi đường đi có chi phí nhỏ nhất mà UCS tìm được từ S tới G.",
       "options": {
-        "A": "S → A → B → G",
-        "B": "S → G",
-        "C": "S → B → G",
-        "D": "S → A → G"
+        "A": "$S\\to A\\to B\\to G$",
+        "B": "$S\\to G$",
+        "C": "$S\\to B\\to G$",
+        "D": "$S\\to A\\to G$"
       },
       "correct_answer": "C",
-      "explanation": "Đường qua B tốn 5 + 2 = 7, còn đường qua A tốn 1 + 9 = 10."
+      "explanation": "Đường qua B tốn 5 + 2 = 7, còn đường qua A tốn 1 + 9 = 10. $$\\begin{gathered}S\\xrightarrow{5} B\\xrightarrow{2} G\\\\[3pt]S\\xrightarrow{1} A\\xrightarrow{9} G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-213",
@@ -3624,13 +3624,13 @@
       ],
       "question": "Câu 213. Cho S→A = 4, S→B = 2, B→A = 1, A→G = 3, B→G = 8. Các cạnh có hướng. UCS tìm đường từ S đến G với tổng chi phí bao nhiêu?",
       "options": {
-        "A": "6",
-        "B": "10",
-        "C": "5",
-        "D": "7"
+        "A": "$6$",
+        "B": "$10$",
+        "C": "$5$",
+        "D": "$7$"
       },
       "correct_answer": "A",
-      "explanation": "Qua S → B → A → G tốn 2 + 1 + 3 = 6, thấp hơn 7 khi đi qua cạnh S → A và 10 khi đi thẳng từ B đến G."
+      "explanation": "Qua B, chi phí đến A giảm từ 4 xuống 3. Từ A đến G tốn thêm 3. $$\\begin{gathered}S\\xrightarrow{2} B\\xrightarrow{1} A\\xrightarrow{3} G\\\\[3pt]2+1+3=\\boxed6\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-214",
@@ -3647,7 +3647,7 @@
         "D": "A"
       },
       "correct_answer": "A",
-      "explanation": "B có g = 4, nhỏ nhất trong các giá trị 11, 4, 7, 9."
+      "explanation": "B có g = 4, nhỏ nhất trong các giá trị 11, 4, 7, 9. $$g(B)<g(C)<g(D)<g(A)$$"
     },
     {
       "id": "ai-on-tap-215",
@@ -3658,13 +3658,13 @@
       ],
       "question": "Câu 215. UCS đã tìm thấy nút X với g(X) = 14. Khi mở rộng Y có g(Y) = 5, thuật toán phát hiện cạnh Y→X chi phí 4. Giá trị g(X) sau cập nhật là bao nhiêu?",
       "options": {
-        "A": "9",
-        "B": "4",
-        "C": "19",
-        "D": "14"
+        "A": "$9$",
+        "B": "$4$",
+        "C": "$19$",
+        "D": "$14$"
       },
       "correct_answer": "A",
-      "explanation": "Đường tới X qua Y có chi phí g(Y) + 4 = 5 + 4 = 9. Vì 9 < 14 nên cập nhật g(X) thành 9."
+      "explanation": "Đường tới X qua Y có chi phí g(Y) + 4 = 5 + 4 = 9. Vì 9 < 14 nên cập nhật g(X) thành 9. $$g(X)=\\min(14,5+4)=9$$"
     },
     {
       "id": "ai-on-tap-216",
@@ -3675,13 +3675,13 @@
       ],
       "question": "Câu 216. Đồ thị có hướng gồm S→A = 2, S→B = 6, A→B = 3, A→G = 10, B→G = 2. Ghi đường đi UCS từ S đến G có tổng chi phí nhỏ nhất.",
       "options": {
-        "A": "S → A → B → G",
-        "B": "S → A → G",
-        "C": "S → B → G",
-        "D": "S → B → A → G"
+        "A": "$S\\to A\\to B\\to G$",
+        "B": "$S\\to A\\to G$",
+        "C": "$S\\to B\\to G$",
+        "D": "$S\\to B\\to A\\to G$"
       },
       "correct_answer": "A",
-      "explanation": "S → A → B → G tốn 2 + 3 + 2 = 7. Hai đường còn lại khả dụng tốn 8 và 12."
+      "explanation": "S → A → B → G tốn 2 + 3 + 2 = 7. Hai đường còn lại khả dụng tốn 8 và 12. $$S\\xrightarrow{2} A\\xrightarrow{3} B\\xrightarrow{2} G$$"
     },
     {
       "id": "ai-on-tap-217",
@@ -3698,7 +3698,7 @@
         "D": "S"
       },
       "correct_answer": "A",
-      "explanation": "Sau khi mở rộng S và A, frontier còn B với g = 7 và C với g = 4 + 2 = 6, nên lấy C."
+      "explanation": "Sau khi mở rộng S và A, frontier còn B với g = 7 và C với g = 4 + 2 = 6, nên lấy C. $$g(C)=4+2<g(B)=7$$"
     },
     {
       "id": "ai-on-tap-218",
@@ -3709,13 +3709,13 @@
       ],
       "question": "Câu 218. Đồ thị có hướng gồm S→G = 15, S→A = 6, A→B = 2, B→G = 3. UCS dừng khi lấy G ra khỏi priority queue. Chi phí lời giải là bao nhiêu?",
       "options": {
-        "A": "8",
-        "B": "11",
-        "C": "14",
-        "D": "15"
+        "A": "$8$",
+        "B": "$11$",
+        "C": "$14$",
+        "D": "$15$"
       },
       "correct_answer": "B",
-      "explanation": "G ban đầu có g = 15. Đường S → A → B → G hạ g xuống 6 + 2 + 3 = 11 trước khi lấy G ra."
+      "explanation": "G ban đầu có g = 15. Đường S → A → B → G hạ g xuống 6 + 2 + 3 = 11 trước khi lấy G ra. $$\\begin{gathered}S\\xrightarrow{6} A\\xrightarrow{2} B\\xrightarrow{3} G\\\\[3pt]11<15\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-219",
@@ -3726,13 +3726,13 @@
       ],
       "question": "Câu 219. UCS đang có frontier A: 5, G: 13, B: 9. Mở rộng A sinh ra G qua cạnh A→G chi phí 4. Hãy ghi giá trị g(G) sau cập nhật.",
       "options": {
-        "A": "4",
-        "B": "13",
-        "C": "17",
-        "D": "9"
+        "A": "$4$",
+        "B": "$13$",
+        "C": "$17$",
+        "D": "$9$"
       },
       "correct_answer": "D",
-      "explanation": "Đường mới đến G qua A có g = 5 + 4 = 9. Vì 9 < 13 nên cập nhật."
+      "explanation": "Đường mới đến G qua A có g = 5 + 4 = 9. Vì 9 < 13 nên cập nhật. $$g(G)=\\min(13,5+4)=9$$"
     },
     {
       "id": "ai-on-tap-220",
@@ -3743,13 +3743,13 @@
       ],
       "question": "Câu 220. Đồ thị có hướng gồm S→A = 2, A→B = 2, B→G = 4, S→C = 5, C→G = 4. Tính tổng chi phí của đường đi mà UCS trả về từ S đến G.",
       "options": {
-        "A": "17",
-        "B": "8",
-        "C": "9",
-        "D": "4"
+        "A": "$17$",
+        "B": "$8$",
+        "C": "$9$",
+        "D": "$4$"
       },
       "correct_answer": "B",
-      "explanation": "Đường qua A, B tốn 2 + 2 + 4 = 8. Đường qua C tốn 5 + 4 = 9, nên UCS trả về 8."
+      "explanation": "Đường qua A, B tốn 2 + 2 + 4 = 8. Đường qua C tốn 5 + 4 = 9, nên UCS trả về 8. $$\\begin{gathered}S\\xrightarrow{2} A\\xrightarrow{2} B\\xrightarrow{4} G\\\\[3pt]S\\xrightarrow{5} C\\xrightarrow{4} G\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-221",
@@ -3760,13 +3760,13 @@
       ],
       "question": "Câu 221. Trong A*, nút N có g(N) = 6 và h(N) = 9. Tính giá trị f(N).",
       "options": {
-        "A": "9",
-        "B": "15",
-        "C": "54",
-        "D": "3"
+        "A": "$9$",
+        "B": "$15$",
+        "C": "$54$",
+        "D": "$3$"
       },
       "correct_answer": "B",
-      "explanation": "A* tính f(N) = g(N) + h(N) = 6 + 9 = 15."
+      "explanation": "A* tính f(N) = g(N) + h(N) = 6 + 9 = 15. $$f=g+h=6+9=15$$"
     },
     {
       "id": "ai-on-tap-222",
@@ -3783,7 +3783,7 @@
         "D": "C"
       },
       "correct_answer": "A",
-      "explanation": "f(A) = 12, f(B) = 9, f(C) = 10. A* lấy B vì có f nhỏ nhất."
+      "explanation": "A* chọn B vì tổng g + h nhỏ nhất. $$\\begin{array}{c|ccc}n&g&h&f=g+h\\\\\\hline A&4&8&12\\\\B&7&2&\\boxed{9}\\\\C&3&7&10\\end{array}$$"
     },
     {
       "id": "ai-on-tap-223",
@@ -3794,13 +3794,13 @@
       ],
       "question": "Câu 223. Một nút M trong A* có f(M) = 17, g(M) = 11. Tính h(M).",
       "options": {
-        "A": "28",
-        "B": "6",
-        "C": "11",
-        "D": "17"
+        "A": "$28$",
+        "B": "$6$",
+        "C": "$11$",
+        "D": "$17$"
       },
       "correct_answer": "B",
-      "explanation": "Từ f(M) = g(M) + h(M) suy h(M) = 17 − 11 = 6."
+      "explanation": "Từ f(M) = g(M) + h(M) suy h(M) = 17 − 11 = 6. $$h=f-g=17-11=6$$"
     },
     {
       "id": "ai-on-tap-224",
@@ -3811,13 +3811,13 @@
       ],
       "question": "Câu 224. Đã biết h(P) = 5 và f(P) = 14. Chi phí thực đã đi g(P) là bao nhiêu?",
       "options": {
-        "A": "9",
-        "B": "5",
-        "C": "19",
-        "D": "14"
+        "A": "$9$",
+        "B": "$5$",
+        "C": "$19$",
+        "D": "$14$"
       },
       "correct_answer": "A",
-      "explanation": "g(P) = f(P) − h(P) = 14 − 5 = 9."
+      "explanation": "g(P) = f(P) − h(P) = 14 − 5 = 9. $$g=f-h=14-5=9$$"
     },
     {
       "id": "ai-on-tap-225",
@@ -3828,13 +3828,13 @@
       ],
       "question": "Câu 225. Trong A*, g(A) = 4. Cạnh A→B có chi phí 3; h(B) = 6. Nếu B được xét qua A, tính f(B) của đường đi này.",
       "options": {
-        "A": "10",
-        "B": "9",
-        "C": "13",
-        "D": "7"
+        "A": "$10$",
+        "B": "$9$",
+        "C": "$13$",
+        "D": "$7$"
       },
       "correct_answer": "C",
-      "explanation": "Đi qua A cho g(B) = 4 + 3 = 7. Cộng h(B) = 6 được f(B) = 13."
+      "explanation": "Đi qua A cho g(B) = 4 + 3 = 7. Cộng h(B) = 6 được f(B) = 13. $$f(B)=\\underbrace{4+3}_{g(B)}+\\underbrace{6}_{h(B)}=13$$"
     },
     {
       "id": "ai-on-tap-226",
@@ -3851,7 +3851,7 @@
         "D": "B"
       },
       "correct_answer": "C",
-      "explanation": "f(A) = 8 + 1 = 9 và f(B) = 2 + 10 = 12. A có f nhỏ hơn."
+      "explanation": "A có chi phí đã đi cao hơn nhưng tổng ước lượng nhỏ hơn, nên được lấy trước. $$\\begin{array}{c|ccc}n&g&h&f=g+h\\\\\\hline A&8&1&\\boxed{9}\\\\B&2&10&12\\end{array}$$"
     },
     {
       "id": "ai-on-tap-227",
@@ -3862,13 +3862,13 @@
       ],
       "question": "Câu 227. Nút X ban đầu có g = 12, h = 4. Tìm được đường đi mới tới X có chi phí 7. Tính f(X) sau khi cập nhật theo đường rẻ hơn.",
       "options": {
-        "A": "3",
-        "B": "11",
-        "C": "7",
-        "D": "16"
+        "A": "$3$",
+        "B": "$11$",
+        "C": "$7$",
+        "D": "$16$"
       },
       "correct_answer": "B",
-      "explanation": "Đường rẻ hơn giảm g(X) xuống 7, h vẫn là 4. f(X) = 7 + 4 = 11."
+      "explanation": "Đường rẻ hơn giảm g(X) xuống 7, h vẫn là 4. f(X) = 7 + 4 = 11. $$f(X)=\\min(12,7)+4=11$$"
     },
     {
       "id": "ai-on-tap-228",
@@ -3885,7 +3885,7 @@
         "D": "L, K, M"
       },
       "correct_answer": "C",
-      "explanation": "f(K) = 11, f(L) = 14 và f(M) = 7. Ưu tiên giảm dần nghĩa là lấy f tăng dần: M, K, L."
+      "explanation": "Ưu tiên cao nhất thuộc về f nhỏ nhất. Đọc bảng từ trên xuống. $$\\begin{array}{c|ccc}n&g&h&f=g+h\\\\\\hline M&6&1&\\boxed{7}\\\\K&9&2&11\\\\L&5&9&14\\end{array}$$"
     },
     {
       "id": "ai-on-tap-229",
@@ -3896,13 +3896,13 @@
       ],
       "question": "Câu 229. Một đường đi S→A→B có chi phí từng cạnh lần lượt 2 và 5. Biết h(B) = 3, tính f(B) của đường đi qua A.",
       "options": {
-        "A": "10",
-        "B": "7",
-        "C": "8",
-        "D": "5"
+        "A": "$10$",
+        "B": "$7$",
+        "C": "$8$",
+        "D": "$5$"
       },
       "correct_answer": "A",
-      "explanation": "g(B) = 2 + 5 = 7 dọc S → A → B. f(B) = 7 + 3 = 10."
+      "explanation": "g(B) = 2 + 5 = 7 dọc S → A → B. f(B) = 7 + 3 = 10. $$f(B)=\\underbrace{2+5}_{g(B)}+3=10$$"
     },
     {
       "id": "ai-on-tap-230",
@@ -3914,12 +3914,12 @@
       "question": "Câu 230. Nút đích G có h(G) = 0. A* đã tìm được đường đi đến G có g(G) = 19. Tính f(G).",
       "options": {
         "A": "Không đủ dữ kiện",
-        "B": "0",
-        "C": "38",
-        "D": "19"
+        "B": "$0$",
+        "C": "$38$",
+        "D": "$19$"
       },
       "correct_answer": "D",
-      "explanation": "f(G) = g(G) + h(G) = 19 + 0 = 19."
+      "explanation": "f(G) = g(G) + h(G) = 19 + 0 = 19. $$f(G)=19+0=19$$"
     },
     {
       "id": "ai-on-tap-231",
@@ -3930,13 +3930,13 @@
       ],
       "question": "Câu 231. Cây trò chơi có gốc MAX và hai nút con MIN. Lá của MIN thứ nhất có utility 7 và 10; lá của MIN thứ hai có utility 4 và 12. Tính giá trị Minimax ở gốc.",
       "options": {
-        "A": "12",
-        "B": "4",
-        "C": "10",
-        "D": "7"
+        "A": "$12$",
+        "B": "$4$",
+        "C": "$10$",
+        "D": "$7$"
       },
       "correct_answer": "D",
-      "explanation": "Các nút MIN trả về 7 và 4. MAX lấy max(7, 4) = 7."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh A. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{7}\\\\[3pt]\\begin{array}{cc}\\nearrow&\\nwarrow\\\\A=7&B=4\\\\\\uparrow&\\uparrow\\\\\\scriptstyle (7, 10)&\\scriptstyle (4, 12)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-232",
@@ -3953,7 +3953,7 @@
         "D": "B"
       },
       "correct_answer": "D",
-      "explanation": "Các giá trị MIN của A, B, C là 2, 5, 3. MAX chọn B với giá trị 5."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh B. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{5}\\\\[3pt]\\begin{array}{ccc}\\nearrow&\\uparrow&\\nwarrow\\\\A=2&B=5&C=3\\\\\\uparrow&\\uparrow&\\uparrow\\\\\\scriptstyle (2, 8)&\\scriptstyle (5, 7)&\\scriptstyle (3, 9)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-233",
@@ -3964,13 +3964,13 @@
       ],
       "question": "Câu 233. Một nút MIN có ba lá mang utility 6, −3 và 1. Giá trị Minimax của nút MIN là bao nhiêu?",
       "options": {
-        "A": "0",
-        "B": "−3",
-        "C": "1",
-        "D": "6"
+        "A": "$0$",
+        "B": "$-3$",
+        "C": "$1$",
+        "D": "$6$"
       },
       "correct_answer": "B",
-      "explanation": "MIN chọn lá có utility nhỏ nhất: min(6, −3, 1) = −3."
+      "explanation": "MIN chọn lá có utility nhỏ nhất: min(6, −3, 1) = −3. $$\\min(6,-3,1)=\\boxed{-3}$$"
     },
     {
       "id": "ai-on-tap-234",
@@ -3981,13 +3981,13 @@
       ],
       "question": "Câu 234. Gốc MIN có hai con MAX. Utility các lá của MAX thứ nhất là (−2, 4), của MAX thứ hai là (1, 3). Tính giá trị Minimax ở gốc MIN.",
       "options": {
-        "A": "3",
-        "B": "1",
-        "C": "−2",
-        "D": "4"
+        "A": "$3$",
+        "B": "$1$",
+        "C": "$-2$",
+        "D": "$4$"
       },
       "correct_answer": "A",
-      "explanation": "Hai nút MAX trả về max(−2, 4) = 4 và max(1, 3) = 3. Gốc MIN chọn 3."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MAX chọn giá trị lớn nhất trong nhóm lá. Gốc MIN chọn nhánh B. $$\\begin{gathered}\\mathrm{MIN}=\\boxed{3}\\\\[3pt]\\begin{array}{cc}\\nearrow&\\nwarrow\\\\A=4&B=3\\\\\\uparrow&\\uparrow\\\\\\scriptstyle (-2, 4)&\\scriptstyle (1, 3)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-235",
@@ -3998,13 +3998,13 @@
       ],
       "question": "Câu 235. Gốc MAX có hai con MIN A và B. A có lá (−5, −2); B có lá (−4, 1). Tính giá trị Minimax ở gốc.",
       "options": {
-        "A": "−2",
-        "B": "−4",
-        "C": "1",
-        "D": "−5"
+        "A": "$-2$",
+        "B": "$-4$",
+        "C": "$1$",
+        "D": "$-5$"
       },
       "correct_answer": "B",
-      "explanation": "MIN tại A trả −5 và MIN tại B trả −4. MAX chọn max(−5, −4) = −4."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh B. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{-4}\\\\[3pt]\\begin{array}{cc}\\nearrow&\\nwarrow\\\\A=-5&B=-4\\\\\\uparrow&\\uparrow\\\\\\scriptstyle (-5, -2)&\\scriptstyle (-4, 1)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-236",
@@ -4021,7 +4021,7 @@
         "D": "Hai nhánh bằng nhau"
       },
       "correct_answer": "C",
-      "explanation": "Giá trị ở L là min(9, 1, 5) = 1. Giá trị ở R là min(4, 6, 8) = 4, nên MAX chọn R."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh R. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{4}\\\\[3pt]\\begin{array}{cc}\\nearrow&\\nwarrow\\\\L=1&R=4\\\\\\uparrow&\\uparrow\\\\\\scriptstyle (9, 1, 5)&\\scriptstyle (4, 6, 8)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-237",
@@ -4032,13 +4032,13 @@
       ],
       "question": "Câu 237. Gốc MAX có ba con MIN. Giá trị lá của ba nút lần lượt là (0, 2), (−1, 7), (3, 4). Tính utility mà MAX có thể đảm bảo theo Minimax.",
       "options": {
-        "A": "7",
-        "B": "3",
-        "C": "−1",
-        "D": "0"
+        "A": "$7$",
+        "B": "$3$",
+        "C": "$-1$",
+        "D": "$0$"
       },
       "correct_answer": "B",
-      "explanation": "Ba nút MIN trả về 0, −1, 3. MAX chọn lớn nhất và đảm bảo utility 3."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh C. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{3}\\\\[3pt]\\begin{array}{ccc}\\nearrow&\\uparrow&\\nwarrow\\\\A=0&B=-1&C=3\\\\\\uparrow&\\uparrow&\\uparrow\\\\\\scriptstyle (0, 2)&\\scriptstyle (-1, 7)&\\scriptstyle (3, 4)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-238",
@@ -4055,7 +4055,7 @@
         "D": "C"
       },
       "correct_answer": "B",
-      "explanation": "Ba nút MAX có giá trị 8, 6, 7. MIN chọn B vì 6 nhỏ nhất."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MAX chọn giá trị lớn nhất trong nhóm lá. Gốc MIN chọn nhánh B. $$\\begin{gathered}\\mathrm{MIN}=\\boxed{6}\\\\[3pt]\\begin{array}{ccc}\\nearrow&\\uparrow&\\nwarrow\\\\A=8&B=6&C=7\\\\\\uparrow&\\uparrow&\\uparrow\\\\\\scriptstyle (8, 3)&\\scriptstyle (6, 2)&\\scriptstyle (7, 5)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-239",
@@ -4066,13 +4066,13 @@
       ],
       "question": "Câu 239. Cây có gốc MAX. Con MIN A có hai lá 4 và 9; con MIN B có hai lá 6 và 7. Nếu MAX chọn nhánh A, utility thấp nhất mà MIN có thể buộc MAX nhận là bao nhiêu?",
       "options": {
-        "A": "9",
-        "B": "7",
-        "C": "6",
-        "D": "4"
+        "A": "$9$",
+        "B": "$7$",
+        "C": "$6$",
+        "D": "$4$"
       },
       "correct_answer": "D",
-      "explanation": "Trong nhánh A, MIN chọn lá nhỏ hơn giữa 4 và 9, tức 4."
+      "explanation": "Trong nhánh A, MIN chọn lá nhỏ hơn giữa 4 và 9, tức 4. $$\\min(4,9)=\\boxed4$$"
     },
     {
       "id": "ai-on-tap-240",
@@ -4083,13 +4083,13 @@
       ],
       "question": "Câu 240. Gốc MAX có ba con MIN A, B, C. A có utility lá (10, 2), B có (8, 5), C có (6, 4). Tính giá trị Minimax ở gốc.",
       "options": {
-        "A": "10",
-        "B": "2",
-        "C": "4",
-        "D": "5"
+        "A": "$10$",
+        "B": "$2$",
+        "C": "$4$",
+        "D": "$5$"
       },
       "correct_answer": "D",
-      "explanation": "Giá trị MIN của A, B, C là 2, 5, 4. Gốc MAX chọn giá trị 5."
+      "explanation": "Đọc từ dưới lên. Mỗi nút MIN chọn giá trị nhỏ nhất trong nhóm lá. Gốc MAX chọn nhánh B. $$\\begin{gathered}\\mathrm{MAX}=\\boxed{5}\\\\[3pt]\\begin{array}{ccc}\\nearrow&\\uparrow&\\nwarrow\\\\A=2&B=5&C=4\\\\\\uparrow&\\uparrow&\\uparrow\\\\\\scriptstyle (10, 2)&\\scriptstyle (8, 5)&\\scriptstyle (6, 4)\\end{array}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-241",
@@ -4100,13 +4100,13 @@
       ],
       "question": "Câu 241. Cho P(A ∩ B) = 0,15 và P(B) = 0,25. Tính P(A | B).",
       "options": {
-        "A": "0,40",
-        "B": "0,60",
-        "C": "0,375",
-        "D": "0,0375"
+        "A": "$0{,}40$",
+        "B": "$0{,}60$",
+        "C": "$0{,}375$",
+        "D": "$0{,}0375$"
       },
       "correct_answer": "B",
-      "explanation": "P(A∣B) = P(A ∩ B) / P(B) = 0,15 / 0,25 = 0,60."
+      "explanation": "Mẫu số là xác suất của biến cố đứng sau dấu điều kiện. Tử số là xác suất hai biến cố cùng xảy ra. $$P(A\\mid B)=\\frac{0{,}15}{0{,}25}=0{,}60$$"
     },
     {
       "id": "ai-on-tap-242",
@@ -4117,13 +4117,13 @@
       ],
       "question": "Câu 242. Trong 80 email có từ khóa K, có 24 email là thư rác. Tính xác suất email là thư rác khi biết email có từ khóa K, theo tần suất quan sát.",
       "options": {
-        "A": "0,24",
-        "B": "0,30",
-        "C": "0,4286",
-        "D": "0,70"
+        "A": "$0{,}24$",
+        "B": "$0{,}30$",
+        "C": "$0{,}4286$",
+        "D": "$0{,}70$"
       },
       "correct_answer": "B",
-      "explanation": "Giới hạn mẫu số ở 80 email có K. Tần suất spam tương ứng là 24 / 80 = 0,30."
+      "explanation": "Giới hạn mẫu số ở 80 email có K. Tần suất spam tương ứng là 24 / 80 = 0,30. $$\\frac{24}{80}=0{,}30$$"
     },
     {
       "id": "ai-on-tap-243",
@@ -4134,13 +4134,13 @@
       ],
       "question": "Câu 243. Cho P(A | B) = 0,7 và P(B) = 0,4. Tính P(A ∩ B).",
       "options": {
-        "A": "0,175",
-        "B": "0,30",
-        "C": "0,70",
-        "D": "0,28"
+        "A": "$0{,}175$",
+        "B": "$0{,}30$",
+        "C": "$0{,}70$",
+        "D": "$0{,}28$"
       },
       "correct_answer": "D",
-      "explanation": "P(A ∩ B) = P(A∣B) × P(B) = 0,7 × 0,4 = 0,28."
+      "explanation": "Nhân xác suất có điều kiện với xác suất của điều kiện để tìm xác suất giao. $$P(A\\cap B)=0{,}7\\times0{,}4=0{,}28$$"
     },
     {
       "id": "ai-on-tap-244",
@@ -4151,13 +4151,13 @@
       ],
       "question": "Câu 244. Trong 50 sản phẩm được kiểm tra bằng cảm biến, 20 sản phẩm phát cảnh báo; trong số đó có 14 sản phẩm thực sự lỗi. Tính xác suất sản phẩm lỗi khi biết có cảnh báo theo tần suất quan sát.",
       "options": {
-        "A": "0,40",
-        "B": "0,30",
-        "C": "0,28",
-        "D": "0,70"
+        "A": "$0{,}40$",
+        "B": "$0{,}30$",
+        "C": "$0{,}28$",
+        "D": "$0{,}70$"
       },
       "correct_answer": "D",
-      "explanation": "Trong 20 sản phẩm phát cảnh báo, 14 sản phẩm lỗi, nên xác suất cần tìm là 14 / 20 = 0,70."
+      "explanation": "Trong 20 sản phẩm phát cảnh báo, 14 sản phẩm lỗi, nên xác suất cần tìm là 14 / 20 = 0,70. $$\\frac{14}{20}=0{,}70$$"
     },
     {
       "id": "ai-on-tap-245",
@@ -4168,13 +4168,13 @@
       ],
       "question": "Câu 245. Cho P(A ∩ B) = 0,21 và P(A) = 0,35. Tính P(B | A).",
       "options": {
-        "A": "0,14",
-        "B": "0,35",
-        "C": "0,60",
-        "D": "0,0735"
+        "A": "$0{,}14$",
+        "B": "$0{,}35$",
+        "C": "$0{,}60$",
+        "D": "$0{,}0735$"
       },
       "correct_answer": "C",
-      "explanation": "P(B∣A) = P(A ∩ B) / P(A) = 0,21 / 0,35 = 0,60."
+      "explanation": "Mẫu số là xác suất của biến cố đứng sau dấu điều kiện. Tử số là xác suất hai biến cố cùng xảy ra. $$P(B\\mid A)=\\frac{0{,}21}{0{,}35}=0{,}60$$"
     },
     {
       "id": "ai-on-tap-246",
@@ -4185,13 +4185,13 @@
       ],
       "question": "Câu 246. Biết P(X | Y) = 0,25 và P(X ∩ Y) = 0,10. Tính P(Y).",
       "options": {
-        "A": "0,025",
-        "B": "0,35",
-        "C": "0,15",
-        "D": "0,40"
+        "A": "$0{,}025$",
+        "B": "$0{,}35$",
+        "C": "$0{,}15$",
+        "D": "$0{,}40$"
       },
       "correct_answer": "D",
-      "explanation": "P(Y) = P(X ∩ Y) / P(X∣Y) = 0,10 / 0,25 = 0,40."
+      "explanation": "Từ công thức xác suất có điều kiện, chia xác suất giao cho P(X|Y) để tìm P(Y) = 0,40. $$P(Y)=\\frac{P(X\\cap Y)}{P(X\\mid Y)}=\\frac{0{,}10}{0{,}25}$$"
     },
     {
       "id": "ai-on-tap-247",
@@ -4202,13 +4202,13 @@
       ],
       "question": "Câu 247. Một bộ dữ liệu có 120 bản ghi, trong đó 40 bản ghi thuộc nhóm B; 18 bản ghi thuộc đồng thời nhóm A và B. Tính P(A | B) theo tần suất quan sát.",
       "options": {
-        "A": "0,15",
-        "B": "0,55",
-        "C": "0,45",
-        "D": "0,3333"
+        "A": "$0{,}15$",
+        "B": "$0{,}55$",
+        "C": "$0{,}45$",
+        "D": "$0{,}3333$"
       },
       "correct_answer": "C",
-      "explanation": "Trong 40 bản ghi thuộc B có 18 bản ghi cũng thuộc A, nên P(A∣B) = 18 / 40 = 0,45."
+      "explanation": "Trong 40 bản ghi thuộc B có 18 bản ghi cũng thuộc A, nên P(A∣B) = 18 / 40 = 0,45. $$\\frac{18}{40}=0{,}45$$"
     },
     {
       "id": "ai-on-tap-248",
@@ -4219,13 +4219,13 @@
       ],
       "question": "Câu 248. Cho P(A) = 0,5, P(B) = 0,2 và P(A ∩ B) = 0,08. Tính P(B | A).",
       "options": {
-        "A": "0,16",
-        "B": "0,08",
-        "C": "0,10",
-        "D": "0,40"
+        "A": "$0{,}16$",
+        "B": "$0{,}08$",
+        "C": "$0{,}10$",
+        "D": "$0{,}40$"
       },
       "correct_answer": "A",
-      "explanation": "Điều kiện là A, nên P(B∣A) = P(A ∩ B) / P(A) = 0,08 / 0,5 = 0,16."
+      "explanation": "Mẫu số là xác suất của biến cố đứng sau dấu điều kiện. Tử số là xác suất hai biến cố cùng xảy ra. $$P(B\\mid A)=\\frac{0{,}08}{0{,}5}=0{,}16$$"
     },
     {
       "id": "ai-on-tap-249",
@@ -4236,13 +4236,13 @@
       ],
       "question": "Câu 249. Trong 60 lần hệ thống phát hiện tín hiệu E, có 15 lần giả thuyết H đúng. Tính P(H | E) theo tần suất quan sát.",
       "options": {
-        "A": "0,40",
-        "B": "0,75",
-        "C": "0,25",
-        "D": "0,15"
+        "A": "$0{,}40$",
+        "B": "$0{,}75$",
+        "C": "$0{,}25$",
+        "D": "$0{,}15$"
       },
       "correct_answer": "C",
-      "explanation": "Trong 60 lần có E, H đúng 15 lần. Tần suất có điều kiện là 15 / 60 = 0,25."
+      "explanation": "Trong 60 lần có E, H đúng 15 lần. Tần suất có điều kiện là 15 / 60 = 0,25. $$P(H\\mid E)=\\frac{15}{60}=0{,}25$$"
     },
     {
       "id": "ai-on-tap-250",
@@ -4253,13 +4253,13 @@
       ],
       "question": "Câu 250. Cho P(M | N) = 0,8 và P(N) = 0,3. Tính P(M ∩ N).",
       "options": {
-        "A": "0,30",
-        "B": "0,50",
-        "C": "0,24",
-        "D": "0,80"
+        "A": "$0{,}30$",
+        "B": "$0{,}50$",
+        "C": "$0{,}24$",
+        "D": "$0{,}80$"
       },
       "correct_answer": "C",
-      "explanation": "P(M ∩ N) = P(M∣N) × P(N) = 0,8 × 0,3 = 0,24."
+      "explanation": "Nhân xác suất có điều kiện với xác suất của điều kiện để tìm xác suất giao. $$P(M\\cap N)=0{,}8\\times0{,}3=0{,}24$$"
     },
     {
       "id": "ai-on-tap-251",
@@ -4270,13 +4270,13 @@
       ],
       "question": "Câu 251. Agent nhận hai reward liên tiếp R₁ = 8 và R₂ = 6, hệ số chiết khấu γ = 0,5. Tính return G = R₁ + γR₂.",
       "options": {
-        "A": "10",
-        "B": "7",
-        "C": "14",
-        "D": "11"
+        "A": "$10$",
+        "B": "$7$",
+        "C": "$14$",
+        "D": "$11$"
       },
       "correct_answer": "D",
-      "explanation": "G = 8 + 0,5 × 6 = 11."
+      "explanation": "Giữ nguyên thưởng đầu tiên. Thưởng thứ hai được nhân với γ. $$G=8+0{,}5\\times6=11$$"
     },
     {
       "id": "ai-on-tap-252",
@@ -4287,13 +4287,13 @@
       ],
       "question": "Câu 252. Agent nhận các reward lần lượt là 2, 4, 8 trong ba bước; γ = 0,5. Tính return có chiết khấu.",
       "options": {
-        "A": "8",
-        "B": "6",
-        "C": "4",
-        "D": "14"
+        "A": "$8$",
+        "B": "$6$",
+        "C": "$4$",
+        "D": "$14$"
       },
       "correct_answer": "B",
-      "explanation": "G = 2 + 0,5 × 4 + 0,5² × 8 = 2 + 2 + 2 = 6."
+      "explanation": "Ba phần thưởng lần lượt có trọng số 1, γ và γ². $$\\begin{gathered}G=2+0{,}5\\times4+0{,}5^2\\times8\\\\[3pt]=2+2+2=\\boxed6\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-253",
@@ -4304,13 +4304,13 @@
       ],
       "question": "Câu 253. Một episode hữu hạn có reward lần lượt −3, 4, 9. Với γ = 1, tính return.",
       "options": {
-        "A": "10",
-        "B": "9",
-        "C": "16",
-        "D": "6"
+        "A": "$10$",
+        "B": "$9$",
+        "C": "$16$",
+        "D": "$6$"
       },
       "correct_answer": "A",
-      "explanation": "Với γ = 1, mọi hệ số chiết khấu đều bằng 1. G = −3 + 4 + 9 = 10."
+      "explanation": "Với γ = 1, mọi hệ số chiết khấu đều bằng 1. G = −3 + 4 + 9 = 10. $$G=-3+4+9=10$$"
     },
     {
       "id": "ai-on-tap-254",
@@ -4321,13 +4321,13 @@
       ],
       "question": "Câu 254. Agent nhận R₁ = 5 và R₂ = −4, γ = 0,25. Tính return có chiết khấu.",
       "options": {
-        "A": "1",
-        "B": "0,25",
-        "C": "4",
-        "D": "6"
+        "A": "$1$",
+        "B": "$0{,}25$",
+        "C": "$4$",
+        "D": "$6$"
       },
       "correct_answer": "C",
-      "explanation": "G = 5 + 0,25 × (−4) = 5 − 1 = 4."
+      "explanation": "Giữ nguyên thưởng đầu tiên. Thưởng thứ hai được nhân với γ. $$G=5+0{,}25(-4)=4$$"
     },
     {
       "id": "ai-on-tap-255",
@@ -4338,13 +4338,13 @@
       ],
       "question": "Câu 255. Hai bước hành động mang lại reward R₁ = −2 và R₂ = 12, γ = 0,75. Return bằng bao nhiêu?",
       "options": {
-        "A": "10",
-        "B": "7",
-        "C": "9",
-        "D": "11"
+        "A": "$10$",
+        "B": "$7$",
+        "C": "$9$",
+        "D": "$11$"
       },
       "correct_answer": "B",
-      "explanation": "G = −2 + 0,75 × 12 = −2 + 9 = 7."
+      "explanation": "Giữ nguyên thưởng đầu tiên. Thưởng thứ hai được nhân với γ. $$G=-2+0{,}75\\times12=7$$"
     },
     {
       "id": "ai-on-tap-256",
@@ -4355,13 +4355,13 @@
       ],
       "question": "Câu 256. Agent nhận reward lần lượt 0, −2, 16 trong ba bước, γ = 0,5. Tính return có chiết khấu.",
       "options": {
-        "A": "7",
-        "B": "14",
-        "C": "4",
-        "D": "3"
+        "A": "$7$",
+        "B": "$14$",
+        "C": "$4$",
+        "D": "$3$"
       },
       "correct_answer": "D",
-      "explanation": "G = 0 + 0,5 × (−2) + 0,5² × 16 = −1 + 4 = 3."
+      "explanation": "Ba phần thưởng lần lượt có trọng số 1, γ và γ². $$\\begin{gathered}G=0+0{,}5(-2)+0{,}5^2\\times16\\\\[3pt]=-1+4=\\boxed3\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-257",
@@ -4378,7 +4378,7 @@
         "D": "Hai phương án có return bằng nhau"
       },
       "correct_answer": "A",
-      "explanation": "G(A) = 6 + 0,5 × 0 = 6. G(B) = 2 + 0,5 × 10 = 7, nên B lớn hơn."
+      "explanation": "G(A) = 6 + 0,5 × 0 = 6. G(B) = 2 + 0,5 × 10 = 7, nên B lớn hơn. $$\\begin{gathered}G_A=6+0{,}5\\times0=6\\\\[3pt]G_B=2+0{,}5\\times10=7\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-258",
@@ -4389,13 +4389,13 @@
       ],
       "question": "Câu 258. Một episode ba bước có reward 4, 6, −2. Với γ = 0, tính return.",
       "options": {
-        "A": "8",
-        "B": "4",
-        "C": "6",
-        "D": "0"
+        "A": "$8$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$0$"
       },
       "correct_answer": "B",
-      "explanation": "Với γ = 0 chỉ giữ phần thưởng đầu tiên. G = 4 + 0 × 6 + 0² × (−2) = 4."
+      "explanation": "Khi γ bằng 0, chỉ phần thưởng đầu tiên đóng góp vào return. $$G=4+0+0=4$$"
     },
     {
       "id": "ai-on-tap-259",
@@ -4412,7 +4412,7 @@
         "D": "Không đủ dữ kiện"
       },
       "correct_answer": "C",
-      "explanation": "Kỳ vọng của A là 5. Kỳ vọng của B là 0,6 × 10 + 0,4 × (−5) = 4, nên A lớn hơn."
+      "explanation": "Kỳ vọng của A là 5. Kỳ vọng của B là 0,6 × 10 + 0,4 × (−5) = 4, nên A lớn hơn. $$\\begin{gathered}E_A=5\\\\[3pt]E_B=0{,}6\\times10+0{,}4(-5)=4\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-260",
@@ -4423,13 +4423,13 @@
       ],
       "question": "Câu 260. Một hành động có hai kết quả: nhận reward 8 với xác suất 0,75 hoặc −4 với xác suất 0,25. Tính reward kỳ vọng.",
       "options": {
-        "A": "6",
-        "B": "4",
-        "C": "7",
-        "D": "5"
+        "A": "$6$",
+        "B": "$4$",
+        "C": "$7$",
+        "D": "$5$"
       },
       "correct_answer": "D",
-      "explanation": "Kỳ vọng là 0,75 × 8 + 0,25 × (−4) = 6 − 1 = 5."
+      "explanation": "Kỳ vọng là 0,75 × 8 + 0,25 × (−4) = 6 − 1 = 5. $$0{,}75\\times8+0{,}25(-4)=5$$"
     },
     {
       "id": "ai-on-tap-261",
@@ -4440,13 +4440,13 @@
       ],
       "question": "Câu 261. Trên tập kiểm tra 40 mẫu, mô hình dự đoán đúng 34 mẫu. Tính Accuracy theo phần trăm.",
       "options": {
-        "A": "85%",
-        "B": "80%",
-        "C": "15%",
-        "D": "90%"
+        "A": "$85\\%$",
+        "B": "$80\\%$",
+        "C": "$15\\%$",
+        "D": "$90\\%$"
       },
       "correct_answer": "A",
-      "explanation": "Accuracy = 34 / 40 × 100% = 85%."
+      "explanation": "Accuracy là số dự đoán đúng chia cho tổng số mẫu. $$\\frac{34}{40}=85\\%$$"
     },
     {
       "id": "ai-on-tap-262",
@@ -4457,13 +4457,13 @@
       ],
       "question": "Câu 262. Tập test có 75 mẫu, trong đó 15 mẫu bị dự đoán sai. Tính Accuracy theo phần trăm.",
       "options": {
-        "A": "80%",
-        "B": "20%",
-        "C": "60%",
-        "D": "75%"
+        "A": "$80\\%$",
+        "B": "$20\\%$",
+        "C": "$60\\%$",
+        "D": "$75\\%$"
       },
       "correct_answer": "A",
-      "explanation": "Có 75 − 15 = 60 mẫu dự đoán đúng. Accuracy = 60 / 75 × 100% = 80%."
+      "explanation": "Accuracy là số dự đoán đúng chia cho tổng số mẫu. $$\\frac{75-15}{75}=80\\%$$"
     },
     {
       "id": "ai-on-tap-263",
@@ -4480,7 +4480,7 @@
         "D": "184 mẫu"
       },
       "correct_answer": "D",
-      "explanation": "Số mẫu đúng = 0,92 × 200 = 184."
+      "explanation": "Lấy 92% của 200 mẫu để tìm số dự đoán đúng. $$200\\times\\frac{92}{100}=184$$"
     },
     {
       "id": "ai-on-tap-264",
@@ -4491,13 +4491,13 @@
       ],
       "question": "Câu 264. Một mô hình phân loại nhị phân có TP = 16, TN = 20, FP = 2, FN = 2. Tính Accuracy theo phần trăm.",
       "options": {
-        "A": "80%",
-        "B": "95%",
-        "C": "90%",
-        "D": "40%"
+        "A": "$80\\%$",
+        "B": "$95\\%$",
+        "C": "$90\\%$",
+        "D": "$40\\%$"
       },
       "correct_answer": "C",
-      "explanation": "Có 16 + 20 = 36 dự đoán đúng trên 40 mẫu. Accuracy = 36 / 40 × 100% = 90%."
+      "explanation": "Accuracy là số dự đoán đúng chia cho tổng số mẫu. $$\\begin{gathered}\\frac{TP+TN}{TP+TN+FP+FN}\\\\[3pt]=\\frac{16+20}{40}=90\\%\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-265",
@@ -4508,13 +4508,13 @@
       ],
       "question": "Câu 265. Một mô hình có TP = 18, FP = 6, FN = 2, TN = 14. Tính Precision theo phần trăm.",
       "options": {
-        "A": "45%",
-        "B": "90%",
-        "C": "80%",
-        "D": "75%"
+        "A": "$45\\%$",
+        "B": "$90\\%$",
+        "C": "$80\\%$",
+        "D": "$75\\%$"
       },
       "correct_answer": "D",
-      "explanation": "Precision dùng tổng số dự đoán dương tính: 18 / (18 + 6) × 100% = 75%."
+      "explanation": "Precision xét các mẫu được dự đoán dương tính. Trong nhóm này, TP là số dự đoán đúng. $$\\frac{TP}{TP+FP}=\\frac{18}{24}=75\\%$$"
     },
     {
       "id": "ai-on-tap-266",
@@ -4525,13 +4525,13 @@
       ],
       "question": "Câu 266. Cho confusion matrix nhị phân có TP = 21, FN = 9, FP = 5, TN = 15. Tính Recall theo phần trăm.",
       "options": {
-        "A": "42%",
-        "B": "72%",
-        "C": "70%",
-        "D": "≈ 80,77%"
+        "A": "$42\\%$",
+        "B": "$72\\%$",
+        "C": "$70\\%$",
+        "D": "$\\approx 80{,}77\\%$"
       },
       "correct_answer": "C",
-      "explanation": "Recall dùng tổng số mẫu thực sự dương tính: 21 / (21 + 9) × 100% = 70%."
+      "explanation": "Recall xét các mẫu dương tính thật. TP là số phát hiện được, FN là số bỏ sót. $$\\frac{TP}{TP+FN}=\\frac{21}{30}=70\\%$$"
     },
     {
       "id": "ai-on-tap-267",
@@ -4542,13 +4542,13 @@
       ],
       "question": "Câu 267. Một bộ lọc thư rác dự đoán 25 email là spam, trong đó 20 email thực sự là spam. Tính Precision theo phần trăm (spam là lớp dương tính).",
       "options": {
-        "A": "125%",
-        "B": "20%",
-        "C": "80%",
-        "D": "75%"
+        "A": "$125\\%$",
+        "B": "$20\\%$",
+        "C": "$80\\%$",
+        "D": "$75\\%$"
       },
       "correct_answer": "C",
-      "explanation": "Trong 25 email được dự đoán là spam, có 20 email là spam thật. Precision = 20 / 25 × 100% = 80%."
+      "explanation": "Precision xét các mẫu được dự đoán dương tính. Trong nhóm này, TP là số dự đoán đúng. $$\\frac{TP}{TP+FP}=\\frac{20}{25}=80\\%$$"
     },
     {
       "id": "ai-on-tap-268",
@@ -4559,13 +4559,13 @@
       ],
       "question": "Câu 268. Trong 60 email thực sự là spam, bộ lọc phát hiện đúng 48 email. Tính Recall theo phần trăm (spam là lớp dương tính).",
       "options": {
-        "A": "48%",
-        "B": "60%",
-        "C": "80%",
-        "D": "20%"
+        "A": "$48\\%$",
+        "B": "$60\\%$",
+        "C": "$80\\%$",
+        "D": "$20\\%$"
       },
       "correct_answer": "C",
-      "explanation": "Trong 60 email spam thật, bộ lọc phát hiện đúng 48. Recall = 48 / 60 × 100% = 80%."
+      "explanation": "Recall xét các mẫu dương tính thật. TP là số phát hiện được, FN là số bỏ sót. $$\\frac{TP}{TP+FN}=\\frac{48}{60}=80\\%$$"
     },
     {
       "id": "ai-on-tap-269",
@@ -4582,7 +4582,7 @@
         "D": "B"
       },
       "correct_answer": "D",
-      "explanation": "A đúng 66 / 80 = 82,5%. B đúng 68 / 80 = 85%, vì B chỉ sai 12 mẫu."
+      "explanation": "A đúng 66 / 80 = 82,5%. B đúng 68 / 80 = 85%, vì B chỉ sai 12 mẫu. $$\\begin{gathered}A:\\frac{66}{80}=82{,}5\\%\\\\[3pt]B:\\frac{80-12}{80}=85\\%\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-270",
@@ -4599,7 +4599,7 @@
         "D": "60 dự đoán"
       },
       "correct_answer": "C",
-      "explanation": "Số dự đoán sai bằng tổng số mẫu trừ số dự đoán đúng: 60 − 57 = 3."
+      "explanation": "Trừ số dự đoán đúng khỏi tổng số mẫu. $$60-57=3$$"
     },
     {
       "id": "ai-on-tap-271",
@@ -4610,13 +4610,13 @@
       ],
       "question": "Câu 271. Một neuron có x₁ = 4, x₂ = 3, w₁ = 0,5, w₂ = −1 và bias b = 2. Tính z = w₁x₁ + w₂x₂ + b.",
       "options": {
-        "A": "−1",
-        "B": "1",
-        "C": "3",
-        "D": "7"
+        "A": "$-1$",
+        "B": "$1$",
+        "C": "$3$",
+        "D": "$7$"
       },
       "correct_answer": "B",
-      "explanation": "z = 0,5 × 4 + (−1) × 3 + 2 = 2 − 3 + 2 = 1."
+      "explanation": "Nhân từng đầu vào với trọng số tương ứng, cộng các tích rồi cộng bias. $$z=0{,}5\\times4-3+2=1$$"
     },
     {
       "id": "ai-on-tap-272",
@@ -4627,13 +4627,13 @@
       ],
       "question": "Câu 272. Neuron nhận x₁ = 5, x₂ = 2, có w₁ = 0,4, w₂ = 1,5, b = −2. Tính tổng có trọng số z.",
       "options": {
-        "A": "7",
-        "B": "5",
-        "C": "1",
-        "D": "3"
+        "A": "$7$",
+        "B": "$5$",
+        "C": "$1$",
+        "D": "$3$"
       },
       "correct_answer": "D",
-      "explanation": "z = 0,4 × 5 + 1,5 × 2 − 2 = 2 + 3 − 2 = 3."
+      "explanation": "Nhân từng đầu vào với trọng số tương ứng, cộng các tích rồi cộng bias. $$z=0{,}4\\times5+1{,}5\\times2-2=3$$"
     },
     {
       "id": "ai-on-tap-273",
@@ -4644,13 +4644,13 @@
       ],
       "question": "Câu 273. Neuron có ba đầu vào (1, 2, 3), trọng số tương ứng (2, −1, 0,5) và bias 1. Tính z trước activation.",
       "options": {
-        "A": "1,5",
-        "B": "3,5",
-        "C": "4,5",
-        "D": "2,5"
+        "A": "$1{,}5$",
+        "B": "$3{,}5$",
+        "C": "$4{,}5$",
+        "D": "$2{,}5$"
       },
       "correct_answer": "D",
-      "explanation": "z = 2 × 1 + (−1) × 2 + 0,5 × 3 + 1 = 2,5."
+      "explanation": "Nhân từng đầu vào với trọng số tương ứng, cộng các tích rồi cộng bias. $$z=2-2+0{,}5\\times3+1=2{,}5$$"
     },
     {
       "id": "ai-on-tap-274",
@@ -4661,13 +4661,13 @@
       ],
       "question": "Câu 274. Neuron có đầu vào x₁ = 2, x₂ = 6, trọng số w₁ = −1, w₂ = 0,5, b = −3. Tính output khi dùng ReLU.",
       "options": {
-        "A": "2",
-        "B": "0",
-        "C": "−2",
-        "D": "1"
+        "A": "$2$",
+        "B": "$0$",
+        "C": "$-2$",
+        "D": "$1$"
       },
       "correct_answer": "B",
-      "explanation": "z = (−1) × 2 + 0,5 × 6 − 3 = −2. ReLU(−2) = 0."
+      "explanation": "Tính tổng có trọng số và bias trước. ReLU giữ giá trị dương và trả 0 nếu tổng không dương. $$\\begin{gathered}z=-2+3-3=-2\\\\[3pt]\\max(0,-2)=\\boxed0\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-275",
@@ -4678,13 +4678,13 @@
       ],
       "question": "Câu 275. Neuron dùng ReLU, có x₁ = 3, x₂ = 4, w₁ = 2, w₂ = −0,5 và b = 1. Tính output.",
       "options": {
-        "A": "5",
-        "B": "0",
-        "C": "4",
-        "D": "9"
+        "A": "$5$",
+        "B": "$0$",
+        "C": "$4$",
+        "D": "$9$"
       },
       "correct_answer": "A",
-      "explanation": "z = 2 × 3 + (−0,5) × 4 + 1 = 5. Vì z dương, ReLU trả 5."
+      "explanation": "Tính tổng có trọng số và bias trước. ReLU giữ giá trị dương và trả 0 nếu tổng không dương. $$\\begin{gathered}z=6-2+1=5\\\\[3pt]\\max(0,5)=\\boxed5\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-276",
@@ -4695,13 +4695,13 @@
       ],
       "question": "Câu 276. Một neuron có tổng trước activation z = −0,8. Tính output khi sử dụng ReLU.",
       "options": {
-        "A": "−0,8",
-        "B": "0,8",
-        "C": "0",
-        "D": "1"
+        "A": "$-0{,}8$",
+        "B": "$0{,}8$",
+        "C": "$0$",
+        "D": "$1$"
       },
       "correct_answer": "C",
-      "explanation": "ReLU lấy max(0, z), nên giá trị âm −0,8 cho đầu ra 0."
+      "explanation": "ReLU lấy max(0, z), nên giá trị âm −0,8 cho đầu ra 0. $$\\mathrm{ReLU}(-0{,}8)=0$$"
     },
     {
       "id": "ai-on-tap-277",
@@ -4712,13 +4712,13 @@
       ],
       "question": "Câu 277. Neuron có x₁ = 2, x₂ = 4, w₁ = 1,5, w₂ = 0,5. Biết z = 8. Tính bias b.",
       "options": {
-        "A": "8",
-        "B": "3",
-        "C": "5",
-        "D": "13"
+        "A": "$8$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$13$"
       },
       "correct_answer": "B",
-      "explanation": "Phần tổng có trọng số là 1,5 × 2 + 0,5 × 4 = 5. Để z = 8, cần b = 8 − 5 = 3."
+      "explanation": "Trừ phần đóng góp của hai đầu vào khỏi z để tìm bias. $$\\begin{gathered}b=z-(w_1x_1+w_2x_2)\\\\[3pt]=8-(3+2)=3\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-278",
@@ -4729,13 +4729,13 @@
       ],
       "question": "Câu 278. Neuron có x₁ = 2, x₂ = 1, w₂ = 3, b = 1 và z = 12. Tính trọng số w₁.",
       "options": {
-        "A": "4",
-        "B": "8",
-        "C": "6",
-        "D": "5"
+        "A": "$4$",
+        "B": "$8$",
+        "C": "$6$",
+        "D": "$5$"
       },
       "correct_answer": "A",
-      "explanation": "Thế số được 12 = 2w₁ + 3 × 1 + 1. Do đó 2w₁ = 8 và w₁ = 4."
+      "explanation": "Tách phần đóng góp của đầu vào thứ nhất, rồi chia cho giá trị đầu vào đó. $$\\begin{gathered}w_1=\\frac{z-w_2x_2-b}{x_1}\\\\[3pt]=\\frac{12-3-1}{2}=\\boxed4\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-279",
@@ -4746,13 +4746,13 @@
       ],
       "question": "Câu 279. Neuron dùng ReLU có x₁ = 1, x₂ = 2, w₁ = 2, w₂ = −1 và bias 0. Tính output.",
       "options": {
-        "A": "2",
-        "B": "−2",
-        "C": "4",
-        "D": "0"
+        "A": "$2$",
+        "B": "$-2$",
+        "C": "$4$",
+        "D": "$0$"
       },
       "correct_answer": "D",
-      "explanation": "z = 2 × 1 + (−1) × 2 + 0 = 0. ReLU(0) = 0."
+      "explanation": "Tính tổng có trọng số và bias trước. ReLU giữ giá trị dương và trả 0 nếu tổng không dương. $$\\begin{gathered}z=2-2=0\\\\[3pt]\\mathrm{ReLU}(0)=0\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-280",
@@ -4769,7 +4769,7 @@
         "D": "P có output lớn hơn"
       },
       "correct_answer": "A",
-      "explanation": "P cho ReLU(2 × 3 − 1) = 5. Q cho ReLU(1 × 3 + 2) = 5."
+      "explanation": "P cho ReLU(2 × 3 − 1) = 5. Q cho ReLU(1 × 3 + 2) = 5. $$\\begin{gathered}P:\\ 2\\times3-1=5\\\\[3pt]Q:\\ 1\\times3+2=5\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-281",
@@ -4786,7 +4786,7 @@
         "D": "Vàng"
       },
       "correct_answer": "D",
-      "explanation": "C kề cả A lẫn B nên không dùng đỏ hay xanh. Miền màu còn vàng."
+      "explanation": "C kề cả A lẫn B nên không dùng đỏ hay xanh. Miền màu còn vàng. $$\\begin{array}{ccc}&C&\\\\\\diagup&&\\diagdown\\\\A&-&B\\end{array}$$"
     },
     {
       "id": "ai-on-tap-282",
@@ -4797,13 +4797,13 @@
       ],
       "question": "Câu 282. Ba biến X, Y, Z có cùng domain {1, 2, 3}, với X ≠ Y và Y ≠ Z. Biết X = 1, Z = 2. Domain còn lại của Y gồm những giá trị nào?",
       "options": {
-        "A": "{3}",
-        "B": "{1, 2}",
-        "C": "{1, 3}",
-        "D": "{2, 3}"
+        "A": "$\\{3\\}$",
+        "B": "$\\{1, 2\\}$",
+        "C": "$\\{1, 3\\}$",
+        "D": "$\\{2, 3\\}$"
       },
       "correct_answer": "A",
-      "explanation": "X = 1 loại 1 khỏi miền Y, còn Z = 2 loại 2. Chỉ còn {3}."
+      "explanation": "X = 1 loại 1 khỏi miền Y, còn Z = 2 loại 2. Chỉ còn {3}. $$\\{1,2,3\\}\\setminus\\{1,2\\}=\\{3\\}$$"
     },
     {
       "id": "ai-on-tap-283",
@@ -4814,13 +4814,13 @@
       ],
       "question": "Câu 283. Hai môn M và N không được thi cùng ca; N chỉ có thể thi ca 2. Nếu M có domain {1, 2, 3}, hãy ghi domain còn lại của M.",
       "options": {
-        "A": "{2, 3}",
-        "B": "{1, 3}",
-        "C": "{1, 2}",
-        "D": "{2}"
+        "A": "$\\{2, 3\\}$",
+        "B": "$\\{1, 3\\}$",
+        "C": "$\\{1, 2\\}$",
+        "D": "$\\{2\\}$"
       },
       "correct_answer": "B",
-      "explanation": "N phải thi ca 2, nên M bỏ ca 2 và còn hai ca 1, 3."
+      "explanation": "N phải thi ca 2, nên M bỏ ca 2 và còn hai ca 1, 3. $$\\{1,2,3\\}\\setminus\\{2\\}=\\{1,3\\}$$"
     },
     {
       "id": "ai-on-tap-284",
@@ -4831,13 +4831,13 @@
       ],
       "question": "Câu 284. CSP có A, B, C với domain {1, 2}, ràng buộc A ≠ B và B ≠ C. Nếu A = 2, hãy ghi bộ giá trị (A, B, C) thỏa mãn.",
       "options": {
-        "A": "(2, 2, 2)",
-        "B": "(2, 1, 1)",
-        "C": "(2, 2, 1)",
-        "D": "(2, 1, 2)"
+        "A": "$(2, 2, 2)$",
+        "B": "$(2, 1, 1)$",
+        "C": "$(2, 2, 1)$",
+        "D": "$(2, 1, 2)$"
       },
       "correct_answer": "D",
-      "explanation": "A = 2 buộc B = 1. B = 1 lại buộc C = 2. Không có ràng buộc A ≠ C."
+      "explanation": "A = 2 buộc B = 1. B = 1 lại buộc C = 2. Không có ràng buộc A ≠ C. $$A=2\\Rightarrow B=1\\Rightarrow C=2$$"
     },
     {
       "id": "ai-on-tap-285",
@@ -4854,7 +4854,7 @@
         "D": "1 ràng buộc"
       },
       "correct_answer": "D",
-      "explanation": "P = Q = 1 vi phạm P ≠ Q. R = 3 khác cả P và Q nên hai ràng buộc kia đều thỏa."
+      "explanation": "P = Q = 1 vi phạm P ≠ Q. R = 3 khác cả P và Q nên hai ràng buộc kia đều thỏa. $$P=Q,\\quad Q\\ne R,\\quad P\\ne R$$"
     },
     {
       "id": "ai-on-tap-286",
@@ -4871,7 +4871,7 @@
         "D": "Đúng, vì kéo theo tương đương phép tuyển P ∨ Q"
       },
       "correct_answer": "C",
-      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai ở trường hợp tiền đề đúng và hậu đề sai, đúng như phép gán này."
+      "explanation": "Trong logic mệnh đề, kéo theo chỉ sai ở trường hợp tiền đề đúng và hậu đề sai, đúng như phép gán này. Quy ước 1 là đúng, 0 là sai. $$(1\\to0)\\equiv0$$"
     },
     {
       "id": "ai-on-tap-287",
@@ -4888,7 +4888,7 @@
         "D": "Sai, vì cả P và Q đều sai"
       },
       "correct_answer": "A",
-      "explanation": "P sai nên ¬P đúng. Phép tuyển của đúng với sai cho đúng."
+      "explanation": "P sai nên ¬P đúng. Phép tuyển của đúng với sai cho đúng. Quy ước 1 là đúng, 0 là sai. $$\\neg0\\lor0=1\\lor0=1$$"
     },
     {
       "id": "ai-on-tap-288",
@@ -4905,7 +4905,7 @@
         "D": "Đúng, vì P ∨ Q đúng và R đúng"
       },
       "correct_answer": "D",
-      "explanation": "P đúng nên P ∨ Q đúng. Hội với R đúng cho kết quả đúng."
+      "explanation": "P đúng nên P ∨ Q đúng. Hội với R đúng cho kết quả đúng. Quy ước 1 là đúng, 0 là sai. $$(1\\lor0)\\land1=1\\land1=1$$"
     },
     {
       "id": "ai-on-tap-289",
@@ -4922,7 +4922,7 @@
         "D": "Đúng, vì P sai"
       },
       "correct_answer": "A",
-      "explanation": "Q đúng nên P ∨ Q đúng. Lấy phủ định thu được sai."
+      "explanation": "Q đúng nên P ∨ Q đúng. Lấy phủ định thu được sai. Quy ước 1 là đúng, 0 là sai. $$\\neg(0\\lor1)=\\neg1=0$$"
     },
     {
       "id": "ai-on-tap-290",
@@ -4939,7 +4939,7 @@
         "D": "Đúng, vì Q sai làm P → Q đúng"
       },
       "correct_answer": "B",
-      "explanation": "P đúng và Q sai nên P → Q sai. Tuyển với R sai cho kết quả sai."
+      "explanation": "P đúng và Q sai nên P → Q sai. Tuyển với R sai cho kết quả sai. Quy ước 1 là đúng, 0 là sai. $$(1\\to0)\\lor0=0\\lor0=0$$"
     },
     {
       "id": "ai-on-tap-291",
@@ -4950,13 +4950,13 @@
       ],
       "question": "Câu 291. Cho P(H) = 0,2, P(E | H) = 0,6 và P(E) = 0,3. Tính P(H | E).",
       "options": {
-        "A": "0,60",
-        "B": "0,30",
-        "C": "0,40",
-        "D": "0,12"
+        "A": "$0{,}60$",
+        "B": "$0{,}30$",
+        "C": "$0{,}40$",
+        "D": "$0{,}12$"
       },
       "correct_answer": "C",
-      "explanation": "Theo Bayes, P(H∣E) = 0,2 × 0,6 / 0,3 = 0,40."
+      "explanation": "Theo Bayes, tử số là xác suất giả thuyết và bằng chứng cùng xảy ra. Mẫu số là xác suất bằng chứng. $$P(H\\mid E)=\\frac{0{,}2\\times0{,}6}{0{,}3}=0{,}4$$"
     },
     {
       "id": "ai-on-tap-292",
@@ -4967,13 +4967,13 @@
       ],
       "question": "Câu 292. Cho P(A) = 0,4, P(B | A) = 0,5 và P(B) = 0,25. Tính P(A | B).",
       "options": {
-        "A": "0,50",
-        "B": "0,80",
-        "C": "0,20",
-        "D": "0,625"
+        "A": "$0{,}50$",
+        "B": "$0{,}80$",
+        "C": "$0{,}20$",
+        "D": "$0{,}625$"
       },
       "correct_answer": "B",
-      "explanation": "Theo Bayes, P(A∣B) = 0,4 × 0,5 / 0,25 = 0,80."
+      "explanation": "Theo Bayes, tử số là xác suất giả thuyết và bằng chứng cùng xảy ra. Mẫu số là xác suất bằng chứng. $$P(A\\mid B)=\\frac{0{,}4\\times0{,}5}{0{,}25}=0{,}8$$"
     },
     {
       "id": "ai-on-tap-293",
@@ -4984,13 +4984,13 @@
       ],
       "question": "Câu 293. Một máy có xác suất lỗi P(L) = 0,1. Xác suất phát cảnh báo E khi máy lỗi là 0,8 và khi máy không lỗi là 0,2. Tính P(E).",
       "options": {
-        "A": "0,08",
-        "B": "0,50",
-        "C": "0,26",
-        "D": "0,18"
+        "A": "$0{,}08$",
+        "B": "$0{,}50$",
+        "C": "$0{,}26$",
+        "D": "$0{,}18$"
       },
       "correct_answer": "C",
-      "explanation": "Theo xác suất toàn phần, P(E) = 0,8 × 0,1 + 0,2 × 0,9 = 0,08 + 0,18 = 0,26."
+      "explanation": "Hai trường hợp loại trừ nhau và bao quát mọi khả năng. Cộng hai phần đóng góp để có xác suất toàn phần. $$\\begin{gathered}\\underbrace{0{,}8\\times0{,}1}_{L}+\\underbrace{0{,}2\\times0{,}9}_{\\neg L}\\\\[3pt]=0{,}08+0{,}18=0{,}26\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-294",
@@ -5001,13 +5001,13 @@
       ],
       "question": "Câu 294. Cho P(H) = 0,25, P(E | H) = 0,8, P(E | ¬H) = 0,4. Tính P(H | E) theo phần trăm.",
       "options": {
-        "A": "80%",
-        "B": "50%",
-        "C": "20%",
-        "D": "40%"
+        "A": "$80\\%$",
+        "B": "$50\\%$",
+        "C": "$20\\%$",
+        "D": "$40\\%$"
       },
       "correct_answer": "D",
-      "explanation": "P(E) = 0,8 × 0,25 + 0,4 × 0,75 = 0,50. Theo Bayes, P(H∣E) = 0,20 / 0,50 = 40%."
+      "explanation": "Cộng hai trường hợp có E để được mẫu số. Tử số chỉ tính trường hợp H đúng và có E. $$\\begin{gathered}P(E\\cap H)=0{,}8\\times0{,}25=0{,}2\\\\[3pt]P(E\\cap\\neg H)=0{,}4\\times0{,}75=0{,}3\\\\[3pt]P(H\\mid E)=\\frac{0{,}2}{0{,}2+0{,}3}=\\boxed{40\\%}\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-295",
@@ -5018,13 +5018,13 @@
       ],
       "question": "Câu 295. Một hệ thống lọc email có P(S) = 0,2 (S là spam), P(K | S) = 0,9 và P(K | ¬S) = 0,15 (K là có từ khóa). Tính P(K).",
       "options": {
-        "A": "0,21",
-        "B": "0,30",
-        "C": "0,12",
-        "D": "0,18"
+        "A": "$0{,}21$",
+        "B": "$0{,}30$",
+        "C": "$0{,}12$",
+        "D": "$0{,}18$"
       },
       "correct_answer": "B",
-      "explanation": "Theo xác suất toàn phần, P(K) = 0,9 × 0,2 + 0,15 × 0,8 = 0,18 + 0,12 = 0,30."
+      "explanation": "Hai trường hợp loại trừ nhau và bao quát mọi khả năng. Cộng hai phần đóng góp để có xác suất toàn phần. $$\\begin{gathered}\\underbrace{0{,}9\\times0{,}2}_{S}+\\underbrace{0{,}15\\times0{,}8}_{\\neg S}\\\\[3pt]=0{,}18+0{,}12=0{,}30\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-296",
@@ -5041,7 +5041,7 @@
         "D": "Thiếu dữ kiện để bỏ phiếu"
       },
       "correct_answer": "C",
-      "explanation": "A có 2 phiếu và B có 1 phiếu trong ba hàng xóm. Nhãn dự đoán là A."
+      "explanation": "A có 2 phiếu và B có 1 phiếu trong ba hàng xóm. Nhãn dự đoán là A. $$\\boxed A,\\ B,\\ \\boxed A$$"
     },
     {
       "id": "ai-on-tap-297",
@@ -5058,7 +5058,7 @@
         "D": "Thiếu dữ kiện để bỏ phiếu"
       },
       "correct_answer": "A",
-      "explanation": "Chỉ xét A, B, C, với khoảng cách 1, 2, 3. Hai trong ba mẫu mang nhãn Không đạt."
+      "explanation": "Chỉ xét A, B, C, với khoảng cách 1, 2, 3. Hai trong ba mẫu mang nhãn Không đạt. $$\\underbrace{A,B,C}_{k=3},\\ D,E$$"
     },
     {
       "id": "ai-on-tap-298",
@@ -5069,13 +5069,13 @@
       ],
       "question": "Câu 298. Hai điểm X = (2, 3) và Y = (5, 7). Tính khoảng cách Euclid giữa X và Y.",
       "options": {
-        "A": "5",
-        "B": "7",
-        "C": "25",
-        "D": "1"
+        "A": "$5$",
+        "B": "$7$",
+        "C": "$25$",
+        "D": "$1$"
       },
       "correct_answer": "A",
-      "explanation": "Khoảng cách Euclid là √((5 − 2)² + (7 − 3)²) = √(9 + 16) = 5."
+      "explanation": "Hai tọa độ chênh nhau 3 và 4 đơn vị. Dùng định lý Pythagoras để tính khoảng cách. $$\\begin{gathered}d=\\sqrt{(5-2)^2+(7-3)^2}\\\\[3pt]=\\sqrt{9+16}=\\boxed5\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-299",
@@ -5092,7 +5092,7 @@
         "D": "Thiếu dữ kiện để xác định nhãn"
       },
       "correct_answer": "B",
-      "explanation": "Mẫu mới cách A 3 đơn vị và cách B 1 đơn vị. Với k = 1, lấy nhãn Xanh của B."
+      "explanation": "Mẫu mới cách A 3 đơn vị và cách B 1 đơn vị. Với k = 1, lấy nhãn Xanh của B. $$\\begin{gathered}d_A=\\sqrt{0^2+3^2}=3\\\\[3pt]d_B=\\sqrt{1^2+0^2}=1\\end{gathered}$$"
     },
     {
       "id": "ai-on-tap-300",
@@ -5109,7 +5109,7 @@
         "D": "X"
       },
       "correct_answer": "A",
-      "explanation": "Y có 3 phiếu và X có 2 phiếu trong năm hàng xóm. Nhãn đa số là Y."
+      "explanation": "Y có 3 phiếu và X có 2 phiếu trong năm hàng xóm. Nhãn đa số là Y. $$X,\\ \\boxed Y,\\ X,\\ \\boxed Y,\\ \\boxed Y$$"
     }
   ]
 }
